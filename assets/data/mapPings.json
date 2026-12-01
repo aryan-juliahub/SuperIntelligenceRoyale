@@ -1,0 +1,68 @@
+[
+ {
+  "idString": "airdrop_ping",
+  "name": "airdrop_ping",
+  "defType": 11,
+  "showInGame": false,
+  "ignoreExpiration": true,
+  "lifetime": 20,
+  "isPlayerPing": false,
+  "color": 65535,
+  "sound": "airdrop_ping"
+ },
+ {
+  "idString": "unlock_ping",
+  "name": "unlock_ping",
+  "defType": 11,
+  "showInGame": false,
+  "ignoreExpiration": true,
+  "lifetime": 20,
+  "isPlayerPing": false,
+  "color": 16711680,
+  "sound": "unlock_ping"
+ },
+ {
+  "idString": "arrow_ping",
+  "name": "arrow_ping",
+  "defType": 11,
+  "showInGame": true,
+  "ignoreExpiration": true,
+  "lifetime": 120,
+  "isPlayerPing": true,
+  "color": 16777215,
+  "sound": "arrow_ping"
+ },
+ {
+  "idString": "gift_ping",
+  "name": "gift_ping",
+  "defType": 11,
+  "showInGame": true,
+  "ignoreExpiration": false,
+  "lifetime": 120,
+  "isPlayerPing": true,
+  "color": 16777215,
+  "sound": "gift_ping"
+ },
+ {
+  "idString": "heal_ping",
+  "name": "heal_ping",
+  "defType": 11,
+  "showInGame": true,
+  "ignoreExpiration": false,
+  "lifetime": 120,
+  "isPlayerPing": true,
+  "color": 16777215,
+  "sound": "heal_ping"
+ },
+ {
+  "idString": "warning_ping",
+  "name": "warning_ping",
+  "defType": 11,
+  "showInGame": true,
+  "ignoreExpiration": false,
+  "lifetime": 120,
+  "isPlayerPing": true,
+  "color": 16777215,
+  "sound": "warning_ping"
+ }
+]

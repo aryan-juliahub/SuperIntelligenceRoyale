@@ -1,0 +1,13 @@
+name = "SuperIntelligenceRoyale"
+uuid = "8262b017-f1a0-4ca8-8bb0-56e06c066253"
+version = "0.1.0"
+
+[deps]
+JSON3 = "0f8b85d8-7281-11e9-16c2-39a750bddbf1"
+JulGame = "4850f9bb-d191-4a1e-9f97-ee64062927c3"
+Printf = "de0858da-6303-5e67-8744-51eddeeeb8d7"
+Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[sources]
+JulGame = {rev = "f3282611e3c735b5b3beea22e4733a4af3d3e149", url = "https://github.com/Kyjor/JulGame.jl.git"}

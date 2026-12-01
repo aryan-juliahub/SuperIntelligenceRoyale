@@ -1,0 +1,2411 @@
+[
+ {
+  "idString": "fists",
+  "name": "Fists",
+  "defType": 13,
+  "tier": 4,
+  "damage": 20,
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 1,
+  "iceMultiplier": 0.01,
+  "radius": 1.5,
+  "offset": {
+   "x": 2.5,
+   "y": 0
+  },
+  "cooldown": 250,
+  "noDrop": true,
+  "fists": {
+   "animationDuration": 125,
+   "randomFist": true,
+   "left": {
+    "x": 38,
+    "y": -35
+   },
+   "right": {
+    "x": 38,
+    "y": 35
+   }
+  },
+  "animation": [
+   {
+    "duration": 125,
+    "fists": {
+     "left": {
+      "x": 75,
+      "y": -10
+     },
+     "right": {
+      "x": 75,
+      "y": 10
+     }
+    }
+   },
+   {
+    "duration": 125,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 38,
+      "y": 35
+     }
+    }
+   }
+  ]
+ },
+ {
+  "idString": "baseball_bat",
+  "name": "Baseball Bat",
+  "defType": 13,
+  "tier": 3,
+  "swingSound": "heavy_swing",
+  "damage": 34,
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 1.5,
+  "radius": 4,
+  "offset": {
+   "x": 3.8,
+   "y": 2.2
+  },
+  "cooldown": 450,
+  "maxTargets": {
+   "$number": "Infinity"
+  },
+  "fists": {
+   "animationDuration": 150,
+   "left": {
+    "x": 55,
+    "y": -15
+   },
+   "right": {
+    "x": 45,
+    "y": 0
+   }
+  },
+  "animation": [
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 28,
+      "y": -15
+     },
+     "right": {
+      "x": 50,
+      "y": -15
+     }
+    },
+    "image": {
+     "position": {
+      "x": 115,
+      "y": -14
+     },
+     "angle": 45
+    }
+   },
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 55,
+      "y": -15
+     },
+     "right": {
+      "x": 45,
+      "y": 0
+     }
+    },
+    "image": {
+     "position": {
+      "x": 35,
+      "y": 45
+     },
+     "angle": 155
+    }
+   }
+  ],
+  "image": {
+   "position": {
+    "x": 35,
+    "y": 45
+   },
+   "angle": 155,
+   "lootScale": 0.55
+  }
+ },
+ {
+  "idString": "hatchet",
+  "name": "Hatchet",
+  "defType": 13,
+  "tier": 2,
+  "damage": 40,
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 2,
+  "piercingMultiplier": 1.5,
+  "radius": 2,
+  "swingSound": "heavy_swing",
+  "translationString": "hatchet",
+  "switchSound": "hatchet",
+  "killfeedFrame": "hatchet",
+  "offset": {
+   "x": 5.2,
+   "y": -0.5
+  },
+  "cooldown": 420,
+  "hitDelay": 180,
+  "fists": {
+   "animationDuration": 150,
+   "left": {
+    "x": 40,
+    "y": -25
+   },
+   "right": {
+    "x": 40,
+    "y": 15
+   }
+  },
+  "image": {
+   "position": {
+    "x": 42,
+    "y": 20
+   },
+   "angle": 135,
+   "lootScale": 0.6
+  },
+  "animation": [
+   {
+    "duration": 100,
+    "fists": {
+     "left": {
+      "x": 40,
+      "y": 25
+     },
+     "right": {
+      "x": 0,
+      "y": 50
+     }
+    },
+    "image": {
+     "angle": 210,
+     "position": {
+      "x": -10,
+      "y": 45
+     }
+    }
+   },
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 0,
+      "y": -50
+     },
+     "right": {
+      "x": 40,
+      "y": -25
+     }
+    },
+    "image": {
+     "position": {
+      "x": 42,
+      "y": -25
+     },
+     "angle": 65
+    }
+   },
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 40,
+      "y": -25
+     },
+     "right": {
+      "x": 40,
+      "y": 15
+     }
+    },
+    "image": {
+     "position": {
+      "x": 42,
+      "y": 20
+     },
+     "angle": 135
+    }
+   }
+  ]
+ },
+ {
+  "idString": "hatchet_bloodstained",
+  "name": "Hatchet Bloodstained",
+  "defType": 13,
+  "tier": 2,
+  "damage": 40,
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 2,
+  "piercingMultiplier": 1.5,
+  "radius": 2,
+  "swingSound": "heavy_swing",
+  "translationString": "hatchet",
+  "switchSound": "hatchet",
+  "killfeedFrame": "hatchet",
+  "offset": {
+   "x": 5.2,
+   "y": -0.5
+  },
+  "cooldown": 420,
+  "hitDelay": 180,
+  "fists": {
+   "animationDuration": 150,
+   "left": {
+    "x": 40,
+    "y": -25
+   },
+   "right": {
+    "x": 40,
+    "y": 15
+   }
+  },
+  "image": {
+   "position": {
+    "x": 42,
+    "y": 20
+   },
+   "angle": 135,
+   "lootScale": 0.6
+  },
+  "animation": [
+   {
+    "duration": 100,
+    "fists": {
+     "left": {
+      "x": 40,
+      "y": 25
+     },
+     "right": {
+      "x": 0,
+      "y": 50
+     }
+    },
+    "image": {
+     "angle": 210,
+     "position": {
+      "x": -10,
+      "y": 45
+     }
+    }
+   },
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 0,
+      "y": -50
+     },
+     "right": {
+      "x": 40,
+      "y": -25
+     }
+    },
+    "image": {
+     "position": {
+      "x": 42,
+      "y": -25
+     },
+     "angle": 65
+    }
+   },
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 40,
+      "y": -25
+     },
+     "right": {
+      "x": 40,
+      "y": 15
+     }
+    },
+    "image": {
+     "position": {
+      "x": 42,
+      "y": 20
+     },
+     "angle": 135
+    }
+   }
+  ]
+ },
+ {
+  "idString": "fire_hatchet",
+  "name": "Fire Hatchet",
+  "defType": 13,
+  "tier": 1,
+  "damage": 50,
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 2,
+  "piercingMultiplier": 2,
+  "iceMultiplier": 5,
+  "radius": 2.05,
+  "swingSound": "heavy_swing",
+  "offset": {
+   "x": 5.2,
+   "y": -0.5
+  },
+  "cooldown": 420,
+  "hitDelay": 180,
+  "fists": {
+   "animationDuration": 150,
+   "left": {
+    "x": 40,
+    "y": -25
+   },
+   "right": {
+    "x": 40,
+    "y": 15
+   }
+  },
+  "image": {
+   "position": {
+    "x": 42,
+    "y": 20
+   },
+   "angle": 135,
+   "lootScale": 0.7
+  },
+  "animation": [
+   {
+    "duration": 100,
+    "fists": {
+     "left": {
+      "x": 40,
+      "y": 25
+     },
+     "right": {
+      "x": 0,
+      "y": 50
+     }
+    },
+    "image": {
+     "angle": 210,
+     "position": {
+      "x": -10,
+      "y": 45
+     }
+    }
+   },
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 0,
+      "y": -50
+     },
+     "right": {
+      "x": 40,
+      "y": -25
+     }
+    },
+    "image": {
+     "position": {
+      "x": 42,
+      "y": -25
+     },
+     "angle": 65
+    }
+   },
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 40,
+      "y": -25
+     },
+     "right": {
+      "x": 40,
+      "y": 15
+     }
+    },
+    "image": {
+     "position": {
+      "x": 42,
+      "y": 20
+     },
+     "angle": 135
+    }
+   }
+  ]
+ },
+ {
+  "idString": "crowbar",
+  "name": "Crowbar",
+  "defType": 13,
+  "tier": 1,
+  "swingSound": "heavy_swing",
+  "switchSound": "crowbar",
+  "killfeedFrame": "crowbar",
+  "translationString": "crowbar",
+  "damage": 40,
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 2.2,
+  "piercingMultiplier": 2,
+  "radius": 2.58,
+  "offset": {
+   "x": 5.9,
+   "y": 1.7
+  },
+  "cooldown": 560,
+  "fists": {
+   "animationDuration": 200,
+   "left": {
+    "x": 38,
+    "y": -35
+   },
+   "right": {
+    "x": 38,
+    "y": 35
+   }
+  },
+  "image": {
+   "position": {
+    "x": 31,
+    "y": 41
+   },
+   "angle": 190,
+   "lootScale": 0.65
+  },
+  "animation": [
+   {
+    "duration": 200,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 100,
+      "y": 35
+     }
+    },
+    "image": {
+     "position": {
+      "x": 110,
+      "y": 33
+     },
+     "angle": 40
+    }
+   },
+   {
+    "duration": 200,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 38,
+      "y": 35
+     }
+    },
+    "image": {
+     "position": {
+      "x": 31,
+      "y": 41
+     },
+     "angle": 190
+    }
+   }
+  ]
+ },
+ {
+  "idString": "crowbar_rusted",
+  "name": "Crowbar Rusted",
+  "defType": 13,
+  "tier": 1,
+  "swingSound": "heavy_swing",
+  "switchSound": "crowbar",
+  "killfeedFrame": "crowbar",
+  "translationString": "crowbar",
+  "damage": 40,
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 2.2,
+  "piercingMultiplier": 2,
+  "radius": 2.58,
+  "offset": {
+   "x": 5.9,
+   "y": 1.7
+  },
+  "cooldown": 560,
+  "fists": {
+   "animationDuration": 200,
+   "left": {
+    "x": 38,
+    "y": -35
+   },
+   "right": {
+    "x": 38,
+    "y": 35
+   }
+  },
+  "image": {
+   "position": {
+    "x": 31,
+    "y": 41
+   },
+   "angle": 190,
+   "lootScale": 0.65
+  },
+  "animation": [
+   {
+    "duration": 200,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 100,
+      "y": 35
+     }
+    },
+    "image": {
+     "position": {
+      "x": 110,
+      "y": 33
+     },
+     "angle": 40
+    }
+   },
+   {
+    "duration": 200,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 38,
+      "y": 35
+     }
+    },
+    "image": {
+     "position": {
+      "x": 31,
+      "y": 41
+     },
+     "angle": 190
+    }
+   }
+  ]
+ },
+ {
+  "idString": "crowbar_halloween",
+  "name": "Crowbar Halloween",
+  "defType": 13,
+  "tier": 1,
+  "swingSound": "heavy_swing",
+  "switchSound": "crowbar",
+  "killfeedFrame": "crowbar",
+  "translationString": "crowbar",
+  "damage": 40,
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 2.2,
+  "piercingMultiplier": 2,
+  "radius": 2.58,
+  "offset": {
+   "x": 5.9,
+   "y": 1.7
+  },
+  "cooldown": 560,
+  "fists": {
+   "animationDuration": 200,
+   "left": {
+    "x": 38,
+    "y": -35
+   },
+   "right": {
+    "x": 38,
+    "y": 35
+   }
+  },
+  "image": {
+   "position": {
+    "x": 31,
+    "y": 41
+   },
+   "angle": 190,
+   "lootScale": 0.65
+  },
+  "animation": [
+   {
+    "duration": 200,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 100,
+      "y": 35
+     }
+    },
+    "image": {
+     "position": {
+      "x": 110,
+      "y": 33
+     },
+     "angle": 40
+    }
+   },
+   {
+    "duration": 200,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 38,
+      "y": 35
+     }
+    },
+    "image": {
+     "position": {
+      "x": 31,
+      "y": 41
+     },
+     "angle": 190
+    }
+   }
+  ]
+ },
+ {
+  "idString": "kbar",
+  "name": "K-bar",
+  "defType": 13,
+  "tier": 3,
+  "swingSound": "soft_swing",
+  "damage": 25,
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 1.25,
+  "radius": 2.7,
+  "iceMultiplier": 0.1,
+  "offset": {
+   "x": 3.1,
+   "y": 0.9
+  },
+  "cooldown": 225,
+  "fists": {
+   "animationDuration": 100,
+   "left": {
+    "x": 38,
+    "y": -35
+   },
+   "right": {
+    "x": 38,
+    "y": 35
+   }
+  },
+  "image": {
+   "position": {
+    "x": 62,
+    "y": 42
+   },
+   "angle": 60,
+   "lootScale": 0.8
+  },
+  "animation": [
+   {
+    "duration": 100,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 70,
+      "y": 20
+     }
+    },
+    "image": {
+     "position": {
+      "x": 90,
+      "y": 8
+     },
+     "angle": 5
+    }
+   },
+   {
+    "duration": 100,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 38,
+      "y": 35
+     }
+    },
+    "image": {
+     "position": {
+      "x": 62,
+      "y": 42
+     },
+     "angle": 60
+    }
+   }
+  ]
+ },
+ {
+  "idString": "sickle",
+  "name": "Sickle",
+  "defType": 13,
+  "tier": 2,
+  "damage": 20,
+  "swingSound": "soft_swing",
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 1.3,
+  "radius": 2.7,
+  "offset": {
+   "x": 4,
+   "y": 0
+  },
+  "cooldown": 160,
+  "attackCooldown": 140,
+  "killfeedFrame": "sickle",
+  "translationString": "sickle",
+  "hitSound": "scythe_hit",
+  "fireMode": 2,
+  "fists": {
+   "animationDuration": 70,
+   "left": {
+    "x": 29,
+    "y": -39
+   },
+   "right": {
+    "x": 44,
+    "y": 35
+   }
+  },
+  "image": {
+   "position": {
+    "x": 42,
+    "y": 66
+   },
+   "angle": 135,
+   "lootScale": 0.85
+  },
+  "animation": [
+   {
+    "duration": 65,
+    "fists": {
+     "left": {
+      "x": 29,
+      "y": -39
+     },
+     "right": {
+      "x": 44,
+      "y": -25
+     }
+    },
+    "image": {
+     "position": {
+      "x": 82,
+      "y": -34
+     },
+     "angle": 30
+    }
+   },
+   {
+    "duration": 85,
+    "fists": {
+     "left": {
+      "x": 29,
+      "y": -39
+     },
+     "right": {
+      "x": 44,
+      "y": 35
+     }
+    },
+    "image": {
+     "position": {
+      "x": 42,
+      "y": 66
+     },
+     "angle": 135
+    }
+   }
+  ]
+ },
+ {
+  "idString": "vaibhav_sickle",
+  "name": "Vaibhav Sickle",
+  "defType": 13,
+  "tier": 2,
+  "damage": 20,
+  "swingSound": "soft_swing",
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 1.3,
+  "radius": 2.7,
+  "offset": {
+   "x": 4,
+   "y": 0
+  },
+  "cooldown": 160,
+  "attackCooldown": 140,
+  "killfeedFrame": "sickle",
+  "translationString": "sickle",
+  "hitSound": "scythe_hit",
+  "fireMode": 2,
+  "fists": {
+   "animationDuration": 70,
+   "left": {
+    "x": 29,
+    "y": -39
+   },
+   "right": {
+    "x": 44,
+    "y": 35
+   }
+  },
+  "image": {
+   "position": {
+    "x": 42,
+    "y": 66
+   },
+   "angle": 135,
+   "lootScale": 0.85
+  },
+  "animation": [
+   {
+    "duration": 65,
+    "fists": {
+     "left": {
+      "x": 29,
+      "y": -39
+     },
+     "right": {
+      "x": 44,
+      "y": -25
+     }
+    },
+    "image": {
+     "position": {
+      "x": 82,
+      "y": -34
+     },
+     "angle": 30
+    }
+   },
+   {
+    "duration": 85,
+    "fists": {
+     "left": {
+      "x": 29,
+      "y": -39
+     },
+     "right": {
+      "x": 44,
+      "y": 35
+     }
+    },
+    "image": {
+     "position": {
+      "x": 42,
+      "y": 66
+     },
+     "angle": 135
+    }
+   }
+  ]
+ },
+ {
+  "idString": "maul",
+  "name": "Maul",
+  "defType": 13,
+  "tier": 0,
+  "maxHardness": 5,
+  "damage": 54,
+  "speedMultiplier": 1,
+  "iceMultiplier": 5,
+  "swingSound": "heavy_swing",
+  "obstacleMultiplier": 2,
+  "stonePiercing": true,
+  "piercingMultiplier": 1,
+  "radius": 2.7,
+  "offset": {
+   "x": 5.4,
+   "y": -0.5
+  },
+  "cooldown": 450,
+  "hitDelay": 180,
+  "fists": {
+   "animationDuration": 150,
+   "left": {
+    "x": 40,
+    "y": -25
+   },
+   "right": {
+    "x": 40,
+    "y": 15
+   }
+  },
+  "image": {
+   "angle": 135,
+   "position": {
+    "x": 40,
+    "y": 20
+   },
+   "lootScale": 0.6
+  },
+  "animation": [
+   {
+    "duration": 100,
+    "fists": {
+     "left": {
+      "x": 40,
+      "y": 25
+     },
+     "right": {
+      "x": 0,
+      "y": 50
+     }
+    },
+    "image": {
+     "angle": 210,
+     "position": {
+      "x": -10,
+      "y": 45
+     }
+    }
+   },
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 0,
+      "y": -50
+     },
+     "right": {
+      "x": 40,
+      "y": -25
+     }
+    },
+    "image": {
+     "angle": 65,
+     "position": {
+      "x": 40,
+      "y": -25
+     }
+    }
+   },
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 40,
+      "y": -25
+     },
+     "right": {
+      "x": 40,
+      "y": 15
+     }
+    },
+    "image": {
+     "angle": 135,
+     "position": {
+      "x": 40,
+      "y": 20
+     }
+    }
+   }
+  ]
+ },
+ {
+  "idString": "steelfang",
+  "name": "Steelfang",
+  "defType": 13,
+  "tier": 0,
+  "devItem": true,
+  "noSwap": true,
+  "damage": 40,
+  "stonePiercing": true,
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 1,
+  "piercingMultiplier": 1,
+  "radius": 2.7,
+  "offset": {
+   "x": 3.1,
+   "y": 0.9
+  },
+  "cooldown": 200,
+  "wearerAttributes": {
+   "passive": {
+    "speedBoost": 1.1
+   }
+  },
+  "fists": {
+   "animationDuration": 150,
+   "left": {
+    "x": 38,
+    "y": -35
+   },
+   "right": {
+    "x": 30,
+    "y": 40
+   }
+  },
+  "image": {
+   "position": {
+    "x": 55,
+    "y": 55
+   },
+   "angle": -120,
+   "lootScale": 0.9
+  },
+  "animation": [
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 35,
+      "y": -40
+     },
+     "right": {
+      "x": 75,
+      "y": -20
+     }
+    },
+    "image": {
+     "angle": -800,
+     "position": {
+      "x": 80,
+      "y": -25
+     }
+    }
+   },
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 30,
+      "y": 40
+     }
+    },
+    "image": {
+     "angle": -120,
+     "position": {
+      "x": 55,
+      "y": 55
+     }
+    }
+   }
+  ]
+ },
+ {
+  "idString": "gas_can",
+  "name": "Gas Can",
+  "defType": 13,
+  "tier": 0,
+  "damage": 22,
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 1,
+  "radius": 1.75,
+  "offset": {
+   "x": 3.1,
+   "y": 0.5
+  },
+  "cooldown": 250,
+  "image": {
+   "position": {
+    "x": 54,
+    "y": 35
+   },
+   "lootScale": 0.8,
+   "separateWorldImage": true
+  },
+  "fists": {
+   "animationDuration": 125,
+   "left": {
+    "x": 38,
+    "y": -35
+   },
+   "right": {
+    "x": 38,
+    "y": 35
+   }
+  },
+  "animation": [
+   {
+    "duration": 125,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 75,
+      "y": 10
+     }
+    },
+    "image": {
+     "angle": 0,
+     "position": {
+      "x": 91,
+      "y": 10
+     }
+    }
+   },
+   {
+    "duration": 125,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 38,
+      "y": 35
+     }
+    },
+    "image": {
+     "angle": 0,
+     "position": {
+      "x": 54,
+      "y": 35
+     }
+    }
+   }
+  ]
+ },
+ {
+  "idString": "heap_sword",
+  "name": "HE-AP sword",
+  "defType": 13,
+  "tier": 0,
+  "devItem": true,
+  "noSwap": true,
+  "damage": 75,
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 2.5,
+  "piercingMultiplier": 1,
+  "killstreak": true,
+  "stonePiercing": true,
+  "radius": 4,
+  "offset": {
+   "x": 5,
+   "y": 0
+  },
+  "cooldown": 300,
+  "maxTargets": {
+   "$number": "Infinity"
+  },
+  "fists": {
+   "animationDuration": 150,
+   "left": {
+    "x": 38,
+    "y": -35
+   },
+   "right": {
+    "x": 38,
+    "y": 35
+   }
+  },
+  "image": {
+   "position": {
+    "x": 102,
+    "y": 35
+   },
+   "angle": 50,
+   "lootScale": 0.6
+  },
+  "animation": [
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 120,
+      "y": 20
+     }
+    },
+    "image": {
+     "angle": -20,
+     "position": {
+      "x": 140,
+      "y": -30
+     }
+    }
+   },
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 38,
+      "y": 35
+     }
+    },
+    "image": {
+     "angle": 50,
+     "position": {
+      "x": 102,
+      "y": 35
+     }
+    }
+   }
+  ]
+ },
+ {
+  "idString": "ice_pick",
+  "name": "Ice Pick",
+  "defType": 13,
+  "tier": 0,
+  "swingSound": "heavy_swing",
+  "damage": 40,
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 1.9,
+  "piercingMultiplier": 1,
+  "iceMultiplier": 5,
+  "radius": 2.8,
+  "offset": {
+   "x": 5.4,
+   "y": -0.5
+  },
+  "cooldown": 350,
+  "hitDelay": 180,
+  "fists": {
+   "animationDuration": 150,
+   "left": {
+    "x": 40,
+    "y": -30
+   },
+   "right": {
+    "x": 40,
+    "y": 10
+   }
+  },
+  "image": {
+   "position": {
+    "x": 47,
+    "y": 25
+   },
+   "angle": 130,
+   "lootScale": 0.6
+  },
+  "animation": [
+   {
+    "duration": 100,
+    "fists": {
+     "left": {
+      "x": 40,
+      "y": 25
+     },
+     "right": {
+      "x": 0,
+      "y": 50
+     }
+    },
+    "image": {
+     "angle": 210,
+     "position": {
+      "x": -10,
+      "y": 45
+     }
+    }
+   },
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 0,
+      "y": -50
+     },
+     "right": {
+      "x": 40,
+      "y": -25
+     }
+    },
+    "image": {
+     "position": {
+      "x": 47,
+      "y": -25
+     },
+     "angle": 65
+    }
+   },
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 40,
+      "y": -30
+     },
+     "right": {
+      "x": 40,
+      "y": 10
+     }
+    },
+    "image": {
+     "position": {
+      "x": 47,
+      "y": 25
+     },
+     "angle": 135
+    }
+   }
+  ]
+ },
+ {
+  "idString": "seax",
+  "name": "Seax",
+  "defType": 13,
+  "tier": 1,
+  "damage": 45,
+  "swingSound": "heavy_swing",
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 1.5,
+  "radius": 2.7,
+  "offset": {
+   "x": 5.4,
+   "y": -0.5
+  },
+  "cooldown": 410,
+  "maxTargets": {
+   "$number": "Infinity"
+  },
+  "fists": {
+   "animationDuration": 150,
+   "left": {
+    "x": 38,
+    "y": -35
+   },
+   "right": {
+    "x": 38,
+    "y": 35
+   }
+  },
+  "image": {
+   "position": {
+    "x": 80,
+    "y": 32
+   },
+   "angle": 35,
+   "lootScale": 0.7
+  },
+  "animation": [
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 95,
+      "y": 20
+     }
+    },
+    "image": {
+     "angle": 0,
+     "position": {
+      "x": 130,
+      "y": -9
+     }
+    }
+   },
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 38,
+      "y": 35
+     }
+    },
+    "image": {
+     "angle": 35,
+     "position": {
+      "x": 80,
+      "y": 32
+     }
+    }
+   }
+  ]
+ },
+ {
+  "idString": "falchion",
+  "name": "Falchion",
+  "defType": 13,
+  "tier": 2,
+  "damage": 41,
+  "swingSound": "falchion_swing",
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 1.1,
+  "radius": 4.1,
+  "maxTargets": {
+   "$number": "Infinity"
+  },
+  "offset": {
+   "x": 7.2,
+   "y": 0.5
+  },
+  "piercingMultiplier": 0.95,
+  "cooldown": 450,
+  "fists": {
+   "animationDuration": 150,
+   "left": {
+    "x": 38,
+    "y": -35
+   },
+   "right": {
+    "x": 43.5,
+    "y": 41.5
+   }
+  },
+  "image": {
+   "position": {
+    "x": 5,
+    "y": 90
+   },
+   "angle": 170,
+   "lootScale": 0.6
+  },
+  "animation": [
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 0,
+      "y": -50
+     },
+     "right": {
+      "x": 43.5,
+      "y": -25
+     }
+    },
+    "image": {
+     "angle": 25,
+     "position": {
+      "x": 108,
+      "y": -25
+     }
+    }
+   },
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 43.5,
+      "y": 41.5
+     }
+    },
+    "image": {
+     "angle": 170,
+     "position": {
+      "x": 5,
+      "y": 90
+     }
+    }
+   }
+  ]
+ },
+ {
+  "idString": "pan",
+  "name": "Pan",
+  "defType": 13,
+  "tier": 0,
+  "damage": 42,
+  "swingSound": "heavy_swing",
+  "hitSound": "pan_hit",
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 1.5,
+  "radius": 2.7,
+  "offset": {
+   "x": 5.5,
+   "y": 2
+  },
+  "cooldown": 500,
+  "reflectiveSurface": {
+   "pointA": {
+    "x": 3.55,
+    "y": -2
+   },
+   "pointB": {
+    "x": 2.6,
+    "y": 0.66
+   }
+  },
+  "onBack": {
+   "angle": 35,
+   "position": {
+    "x": -45,
+    "y": 30
+   },
+   "reflectiveSurface": {
+    "pointA": {
+     "x": -2.83,
+     "y": 0.96
+    },
+    "pointB": {
+     "x": -0.35,
+     "y": 2.62
+    }
+   }
+  },
+  "fists": {
+   "animationDuration": 200,
+   "left": {
+    "x": 38,
+    "y": -35
+   },
+   "right": {
+    "x": 45,
+    "y": 35
+   }
+  },
+  "image": {
+   "separateWorldImage": true,
+   "angle": -70,
+   "position": {
+    "x": 60,
+    "y": 4
+   },
+   "lootScale": 0.9
+  },
+  "animation": [
+   {
+    "duration": 175,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 65,
+      "y": 55
+     }
+    },
+    "image": {
+     "angle": 15,
+     "position": {
+      "x": 105,
+      "y": 65
+     }
+    }
+   },
+   {
+    "duration": 175,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 45,
+      "y": 35
+     }
+    },
+    "image": {
+     "angle": -70,
+     "position": {
+      "x": 60,
+      "y": 4
+     }
+    }
+   }
+  ]
+ },
+ {
+  "idString": "kukri",
+  "name": "Kukri",
+  "defType": 13,
+  "tier": 1,
+  "swingSound": "soft_swing",
+  "hitSound": "kukri_stab",
+  "damage": 40,
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 1,
+  "radius": 2.5,
+  "iceMultiplier": 0.1,
+  "offset": {
+   "x": 4.25,
+   "y": -0.8
+  },
+  "cooldown": 350,
+  "maxTargets": {
+   "$number": "Infinity"
+  },
+  "fists": {
+   "animationDuration": 150,
+   "left": {
+    "x": 38,
+    "y": -35
+   },
+   "right": {
+    "x": 0,
+    "y": 45
+   }
+  },
+  "image": {
+   "position": {
+    "x": 45,
+    "y": 45
+   },
+   "angle": 50,
+   "lootScale": 0.75
+  },
+  "hitDelay": 100,
+  "animation": [
+   {
+    "duration": 100,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": -5,
+      "y": 48
+     }
+    },
+    "image": {
+     "position": {
+      "x": 24,
+      "y": 76
+     },
+     "angle": 95
+    }
+   },
+   {
+    "duration": 95,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 60,
+      "y": 10
+     }
+    },
+    "image": {
+     "position": {
+      "x": 85,
+      "y": -25
+     },
+     "angle": -5
+    }
+   },
+   {
+    "duration": 95,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 0,
+      "y": 45
+     }
+    },
+    "image": {
+     "position": {
+      "x": 45,
+      "y": 45
+     },
+     "angle": 50
+    }
+   }
+  ]
+ },
+ {
+  "idString": "pipe_wrench",
+  "name": "Pipe Wrench",
+  "defType": 13,
+  "tier": 1,
+  "damage": 36,
+  "obstacleMultiplier": 1.5,
+  "radius": 2.6,
+  "offset": {
+   "x": 4.25,
+   "y": -0.05
+  },
+  "cooldown": 450,
+  "speedMultiplier": 1,
+  "swingSound": "heavy_swing",
+  "fists": {
+   "animationDuration": 200,
+   "left": {
+    "x": 38,
+    "y": -40
+   },
+   "right": {
+    "x": 47,
+    "y": 0
+   }
+  },
+  "image": {
+   "position": {
+    "x": 40,
+    "y": -40
+   },
+   "angle": -60,
+   "lootScale": 0.7
+  },
+  "animation": [
+   {
+    "duration": 200,
+    "fists": {
+     "left": {
+      "x": 48,
+      "y": -33
+     },
+     "right": {
+      "x": 65,
+      "y": 20
+     }
+    },
+    "image": {
+     "position": {
+      "x": 85,
+      "y": 10
+     },
+     "angle": 10
+    }
+   },
+   {
+    "duration": 200,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -40
+     },
+     "right": {
+      "x": 47,
+      "y": 0
+     }
+    },
+    "image": {
+     "position": {
+      "x": 40,
+      "y": -40
+     },
+     "angle": -60
+    }
+   }
+  ]
+ },
+ {
+  "idString": "hand_saw",
+  "name": "Hand Saw",
+  "defType": 13,
+  "tier": 1,
+  "damage": 23,
+  "speedMultiplier": 1,
+  "iceMultiplier": 2,
+  "maxTargets": {
+   "$number": "Infinity"
+  },
+  "swingSound": "soft_swing",
+  "killfeedFrame": "hand_saw",
+  "translationString": "hand_saw",
+  "switchSound": "hand_saw",
+  "obstacleMultiplier": 2,
+  "piercingMultiplier": 1.2,
+  "radius": 2.9,
+  "offset": {
+   "x": 6.4,
+   "y": -0.5
+  },
+  "cooldown": 725,
+  "numberOfHits": 2,
+  "hitDelay": 250,
+  "delayBetweenHits": 415,
+  "hitSound": "hand_saw_hit",
+  "fists": {
+   "animationDuration": 150,
+   "left": {
+    "x": 47,
+    "y": -35
+   },
+   "right": {
+    "x": 28,
+    "y": 54
+   }
+  },
+  "image": {
+   "position": {
+    "x": 88,
+    "y": 36
+   },
+   "angle": -145,
+   "lootScale": 0.8
+  },
+  "animation": [
+   {
+    "duration": 130,
+    "fists": {
+     "left": {
+      "x": 47,
+      "y": -35
+     },
+     "right": {
+      "x": 10,
+      "y": 72
+     }
+    },
+    "image": {
+     "angle": -80,
+     "position": {
+      "x": 50,
+      "y": 120
+     }
+    }
+   },
+   {
+    "duration": 160,
+    "fists": {
+     "left": {
+      "x": 47,
+      "y": -35
+     },
+     "right": {
+      "x": 90,
+      "y": 8
+     }
+    },
+    "image": {
+     "angle": -165,
+     "position": {
+      "x": 140,
+      "y": -30
+     }
+    }
+   },
+   {
+    "duration": 175,
+    "fists": {
+     "left": {
+      "x": 47,
+      "y": -35
+     },
+     "right": {
+      "x": 90,
+      "y": 8
+     }
+    }
+   },
+   {
+    "duration": 50,
+    "fists": {
+     "left": {
+      "x": 47,
+      "y": -35
+     },
+     "right": {
+      "x": -16,
+      "y": 70
+     }
+    },
+    "image": {
+     "angle": -145,
+     "position": {
+      "x": 44,
+      "y": 52
+     }
+    }
+   },
+   {
+    "duration": 125,
+    "fists": {
+     "left": {
+      "x": 47,
+      "y": -35
+     },
+     "right": {
+      "x": -16,
+      "y": 70
+     }
+    }
+   },
+   {
+    "duration": 175,
+    "fists": {
+     "left": {
+      "x": 47,
+      "y": -35
+     },
+     "right": {
+      "x": 28,
+      "y": 54
+     }
+    },
+    "image": {
+     "angle": -145,
+     "position": {
+      "x": 88,
+      "y": 36
+     }
+    }
+   }
+  ]
+ },
+ {
+  "idString": "tenon_saw",
+  "name": "Tenon Saw",
+  "defType": 13,
+  "tier": 1,
+  "damage": 23,
+  "speedMultiplier": 1,
+  "iceMultiplier": 2,
+  "maxTargets": {
+   "$number": "Infinity"
+  },
+  "swingSound": "soft_swing",
+  "killfeedFrame": "hand_saw",
+  "translationString": "hand_saw",
+  "switchSound": "hand_saw",
+  "obstacleMultiplier": 2,
+  "piercingMultiplier": 1.2,
+  "radius": 2.9,
+  "offset": {
+   "x": 6.4,
+   "y": -0.5
+  },
+  "cooldown": 725,
+  "numberOfHits": 2,
+  "hitDelay": 250,
+  "delayBetweenHits": 415,
+  "hitSound": "hand_saw_hit",
+  "fists": {
+   "animationDuration": 150,
+   "left": {
+    "x": 47,
+    "y": -35
+   },
+   "right": {
+    "x": 28,
+    "y": 54
+   }
+  },
+  "image": {
+   "position": {
+    "x": 88,
+    "y": 36
+   },
+   "angle": -145,
+   "lootScale": 0.8
+  },
+  "animation": [
+   {
+    "duration": 130,
+    "fists": {
+     "left": {
+      "x": 47,
+      "y": -35
+     },
+     "right": {
+      "x": 10,
+      "y": 72
+     }
+    },
+    "image": {
+     "angle": -80,
+     "position": {
+      "x": 50,
+      "y": 120
+     }
+    }
+   },
+   {
+    "duration": 160,
+    "fists": {
+     "left": {
+      "x": 47,
+      "y": -35
+     },
+     "right": {
+      "x": 90,
+      "y": 8
+     }
+    },
+    "image": {
+     "angle": -165,
+     "position": {
+      "x": 140,
+      "y": -30
+     }
+    }
+   },
+   {
+    "duration": 175,
+    "fists": {
+     "left": {
+      "x": 47,
+      "y": -35
+     },
+     "right": {
+      "x": 90,
+      "y": 8
+     }
+    }
+   },
+   {
+    "duration": 50,
+    "fists": {
+     "left": {
+      "x": 47,
+      "y": -35
+     },
+     "right": {
+      "x": -16,
+      "y": 70
+     }
+    },
+    "image": {
+     "angle": -145,
+     "position": {
+      "x": 44,
+      "y": 52
+     }
+    }
+   },
+   {
+    "duration": 125,
+    "fists": {
+     "left": {
+      "x": 47,
+      "y": -35
+     },
+     "right": {
+      "x": -16,
+      "y": 70
+     }
+    }
+   },
+   {
+    "duration": 175,
+    "fists": {
+     "left": {
+      "x": 47,
+      "y": -35
+     },
+     "right": {
+      "x": 28,
+      "y": 54
+     }
+    },
+    "image": {
+     "angle": -145,
+     "position": {
+      "x": 88,
+      "y": 36
+     }
+    }
+   }
+  ]
+ },
+ {
+  "idString": "chainsaw",
+  "name": "Chain Saw",
+  "defType": 13,
+  "tier": 0,
+  "fireMode": 2,
+  "noSwap": true,
+  "damage": 8,
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 4,
+  "piercingMultiplier": 4,
+  "radius": 2.7,
+  "switchSound": "chainsaw",
+  "swingSound": "chainsaw",
+  "stopSound": "chainsaw_stop",
+  "killfeedFrame": "chainsaw",
+  "translationString": "chainsaw",
+  "maxTargets": {
+   "$number": "Infinity"
+  },
+  "hitSound": "scythe_hit",
+  "offset": {
+   "x": 6.8,
+   "y": 0.5
+  },
+  "cooldown": 10,
+  "fists": {
+   "animationDuration": 0,
+   "left": {
+    "x": 61,
+    "y": 10
+   },
+   "right": {
+    "x": 35,
+    "y": 70
+   }
+  },
+  "image": {
+   "position": {
+    "x": 106,
+    "y": 27
+   },
+   "angle": 10,
+   "lootScale": 0.5,
+   "animated": true
+  },
+  "animation": [
+   {
+    "duration": 10,
+    "fists": {
+     "left": {
+      "x": 57,
+      "y": 10
+     },
+     "right": {
+      "x": 31,
+      "y": 70
+     }
+    },
+    "image": {
+     "angle": 10,
+     "position": {
+      "x": 103,
+      "y": 27
+     }
+    }
+   },
+   {
+    "duration": 10,
+    "fists": {
+     "left": {
+      "x": 61,
+      "y": 10
+     },
+     "right": {
+      "x": 35,
+      "y": 70
+     }
+    },
+    "image": {
+     "angle": 10,
+     "position": {
+      "x": 106,
+      "y": 27
+     }
+    }
+   }
+  ]
+ },
+ {
+  "idString": "chainsaw_leatherfaced",
+  "name": "Chain Saw",
+  "defType": 13,
+  "tier": 0,
+  "fireMode": 2,
+  "noSwap": true,
+  "damage": 8,
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 4,
+  "piercingMultiplier": 4,
+  "radius": 2.7,
+  "switchSound": "chainsaw",
+  "swingSound": "chainsaw",
+  "stopSound": "chainsaw_stop",
+  "killfeedFrame": "chainsaw",
+  "translationString": "chainsaw",
+  "maxTargets": {
+   "$number": "Infinity"
+  },
+  "hitSound": "scythe_hit",
+  "offset": {
+   "x": 6.8,
+   "y": 0.5
+  },
+  "cooldown": 10,
+  "fists": {
+   "animationDuration": 0,
+   "left": {
+    "x": 61,
+    "y": 10
+   },
+   "right": {
+    "x": 35,
+    "y": 70
+   }
+  },
+  "image": {
+   "position": {
+    "x": 106,
+    "y": 27
+   },
+   "angle": 10,
+   "lootScale": 0.5,
+   "animated": true
+  },
+  "animation": [
+   {
+    "duration": 10,
+    "fists": {
+     "left": {
+      "x": 57,
+      "y": 10
+     },
+     "right": {
+      "x": 31,
+      "y": 70
+     }
+    },
+    "image": {
+     "angle": 10,
+     "position": {
+      "x": 103,
+      "y": 27
+     }
+    }
+   },
+   {
+    "duration": 10,
+    "fists": {
+     "left": {
+      "x": 61,
+      "y": 10
+     },
+     "right": {
+      "x": 35,
+      "y": 70
+     }
+    },
+    "image": {
+     "angle": 10,
+     "position": {
+      "x": 106,
+      "y": 27
+     }
+    }
+   }
+  ]
+ },
+ {
+  "idString": "scythe",
+  "name": "Scythe",
+  "defType": 13,
+  "tier": 1,
+  "damage": 45,
+  "speedMultiplier": 1,
+  "iceMultiplier": 2,
+  "swingSound": "heavy_swing",
+  "obstacleMultiplier": 2.25,
+  "piercingMultiplier": 0.8,
+  "radius": 3,
+  "offset": {
+   "x": 6,
+   "y": -0.8
+  },
+  "cooldown": 725,
+  "hitDelay": 250,
+  "hitSound": "scythe_hit",
+  "fists": {
+   "animationDuration": 150,
+   "left": {
+    "x": 66,
+    "y": -6
+   },
+   "right": {
+    "x": 18,
+    "y": 54
+   }
+  },
+  "image": {
+   "position": {
+    "x": 30,
+    "y": 56
+   },
+   "angle": 175,
+   "lootScale": 0.425
+  },
+  "animation": [
+   {
+    "duration": 100,
+    "fists": {
+     "left": {
+      "x": 67,
+      "y": 21
+     },
+     "right": {
+      "x": 2,
+      "y": 61
+     }
+    },
+    "image": {
+     "angle": 195,
+     "position": {
+      "x": 14,
+      "y": 68
+     }
+    }
+   },
+   {
+    "duration": 300,
+    "fists": {
+     "left": {
+      "x": 10,
+      "y": -60
+     },
+     "right": {
+      "x": 70,
+      "y": -12
+     }
+    },
+    "image": {
+     "position": {
+      "x": 70,
+      "y": -26
+     },
+     "angle": 85
+    }
+   },
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 66,
+      "y": -6
+     },
+     "right": {
+      "x": 18,
+      "y": 54
+     }
+    },
+    "image": {
+     "position": {
+      "x": 30,
+      "y": 56
+     },
+     "angle": 175
+    }
+   }
+  ]
+ }
+]

@@ -1,0 +1,736 @@
+[
+ {
+  "idString": "hasanger",
+  "name": "Hasanger",
+  "defType": 17,
+  "backpackTint": 6553600,
+  "rolesRequired": [
+   "hasanger"
+  ]
+ },
+ {
+  "idString": "pap",
+  "name": "Pap",
+  "defType": 17,
+  "backpackTint": 13931,
+  "rolesRequired": [
+   "pap"
+  ]
+ },
+ {
+  "idString": "developr_swag",
+  "name": "Developr Swag",
+  "defType": 17,
+  "backpackTint": 31359,
+  "rolesRequired": [
+   "developr",
+   "pap",
+   "hasanger"
+  ]
+ },
+ {
+  "idString": "designr_swag",
+  "name": "Designr Swag",
+  "defType": 17,
+  "backpackTint": 6803200,
+  "rolesRequired": [
+   "designr",
+   "vip_designr"
+  ]
+ },
+ {
+  "idString": "sound_designr_swag",
+  "name": "Sound Designr Swag",
+  "defType": 17,
+  "backpackTint": 4097142,
+  "rolesRequired": [
+   "sound_designr"
+  ]
+ },
+ {
+  "idString": "hazel_jumpsuit",
+  "name": "HAZEL Jumpsuit",
+  "defType": 17,
+  "baseImage": "plain_base",
+  "fistImage": "plain_fist",
+  "baseTint": 9930347,
+  "fistTint": 11839636,
+  "backpackTint": 11839636
+ },
+ {
+  "idString": "the_amateur",
+  "name": "The Amateur",
+  "defType": 17,
+  "baseImage": "plain_base",
+  "fistImage": "plain_fist",
+  "baseTint": 10318636,
+  "fistTint": 10192743,
+  "backpackTint": 10192743
+ },
+ {
+  "idString": "the_pro",
+  "name": "The Pro",
+  "defType": 17,
+  "baseImage": "plain_base",
+  "fistImage": "plain_fist",
+  "baseTint": 10192743,
+  "fistTint": 10318636,
+  "backpackTint": 10318636
+ },
+ {
+  "idString": "forest_camo",
+  "name": "Forest Camo",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 9997677,
+  "backpackTint": 6505505
+ },
+ {
+  "idString": "desert_camo",
+  "name": "Desert Camo",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 13415280,
+  "backpackTint": 14469523
+ },
+ {
+  "idString": "arctic_camo",
+  "name": "Arctic Camo",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 14277081,
+  "backpackTint": 15527148
+ },
+ {
+  "idString": "bloodlust",
+  "name": "Bloodlust",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 11010101,
+  "backpackTint": 5658198
+ },
+ {
+  "idString": "red_tomato",
+  "name": "Red Tomato",
+  "defType": 17,
+  "baseImage": "plain_base",
+  "fistImage": "plain_fist",
+  "baseTint": 15405072,
+  "fistTint": 13831694,
+  "backpackTint": 16711680
+ },
+ {
+  "idString": "greenhorn",
+  "name": "Greenhorn",
+  "defType": 17,
+  "baseImage": "plain_base",
+  "fistImage": "plain_fist",
+  "baseTint": 1108752,
+  "fistTint": 900109,
+  "backpackTint": 65280
+ },
+ {
+  "idString": "blue_blood",
+  "name": "Blue Blood",
+  "defType": 17,
+  "baseImage": "plain_base",
+  "fistImage": "plain_fist",
+  "baseTint": 1052907,
+  "fistTint": 855484,
+  "backpackTint": 255
+ },
+ {
+  "idString": "silver_lining",
+  "name": "Silver Lining",
+  "defType": 17,
+  "backpackTint": 14803425
+ },
+ {
+  "idString": "pot_o_gold",
+  "name": "Pot o' Gold",
+  "defType": 17,
+  "backpackTint": 16767058
+ },
+ {
+  "idString": "gunmetal",
+  "name": "Gunmetal",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 5066061,
+  "backpackTint": 5000268
+ },
+ {
+  "idString": "algae",
+  "name": "Algae",
+  "defType": 17,
+  "backpackTint": 57571
+ },
+ {
+  "idString": "twilight_zone",
+  "name": "Twilight Zone",
+  "defType": 17,
+  "backpackTint": 2863358
+ },
+ {
+  "idString": "bubblegum",
+  "name": "Bubblegum",
+  "defType": 17,
+  "backpackTint": 15373567
+ },
+ {
+  "idString": "sunrise",
+  "name": "Sunrise",
+  "defType": 17,
+  "backpackTint": 4808588
+ },
+ {
+  "idString": "sunset",
+  "name": "Sunset",
+  "defType": 17,
+  "backpackTint": 16560197
+ },
+ {
+  "idString": "stratosphere",
+  "name": "Stratosphere",
+  "defType": 17,
+  "backpackTint": 31231
+ },
+ {
+  "idString": "mango",
+  "name": "Mango",
+  "defType": 17,
+  "backpackTint": 16743424
+ },
+ {
+  "idString": "snow_cone",
+  "name": "Snow Cone",
+  "defType": 17,
+  "backpackTint": 60415
+ },
+ {
+  "idString": "aquatic",
+  "name": "Aquatic",
+  "defType": 17,
+  "backpackTint": 12906
+ },
+ {
+  "idString": "floral",
+  "name": "Floral",
+  "defType": 17,
+  "backpackTint": 14447549
+ },
+ {
+  "idString": "sunny",
+  "name": "Sunny",
+  "defType": 17,
+  "backpackTint": 16573808
+ },
+ {
+  "idString": "volcanic",
+  "name": "Volcanic",
+  "defType": 17,
+  "backpackTint": 16603392
+ },
+ {
+  "idString": "ashfall",
+  "name": "Ashfall",
+  "defType": 17,
+  "backpackTint": 4565756
+ },
+ {
+  "idString": "solar_flare",
+  "name": "Solar Flare",
+  "defType": 17,
+  "backpackTint": 16753920
+ },
+ {
+  "idString": "beacon",
+  "name": "Beacon",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 4669523,
+  "backpackTint": 4669523
+ },
+ {
+  "idString": "wave_jumpsuit",
+  "name": "Wave Jumpsuit",
+  "defType": 17,
+  "backpackTint": 11508799
+ },
+ {
+  "idString": "toadstool",
+  "name": "Toadstool",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 12472400,
+  "backpackTint": 14079702
+ },
+ {
+  "idString": "full_moon",
+  "name": "Full Moon",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 10197915,
+  "backpackTint": 12698049
+ },
+ {
+  "idString": "swiss_cheese",
+  "name": "Swiss Cheese",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 16764160,
+  "backpackTint": 16764160
+ },
+ {
+  "idString": "target_practice",
+  "name": "Target Practice",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 16777215,
+  "backpackTint": 16711680
+ },
+ {
+  "idString": "zebra",
+  "name": "Zebra",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 15198183,
+  "backpackTint": 4868682
+ },
+ {
+  "idString": "tiger",
+  "name": "Tiger",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 15369745,
+  "backpackTint": 4868682
+ },
+ {
+  "idString": "bee",
+  "name": "Bee",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 16628001,
+  "backpackTint": 4868682
+ },
+ {
+  "idString": "armadillo",
+  "name": "Armadillo",
+  "defType": 17,
+  "backpackTint": 10914910
+ },
+ {
+  "idString": "printer",
+  "name": "Printer",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 16777215,
+  "backpackTint": 16777215
+ },
+ {
+  "idString": "distant_shores",
+  "name": "Distant Shores",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 8309379,
+  "backpackTint": 8309379
+ },
+ {
+  "idString": "celestial",
+  "name": "Celestial",
+  "defType": 17,
+  "backpackTint": 13820923
+ },
+ {
+  "idString": "fireball",
+  "name": "Fireball",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 16762714,
+  "backpackTint": 16762714
+ },
+ {
+  "idString": "blueberry_smoothie",
+  "name": "Blueberry Smoothie",
+  "defType": 17,
+  "backpackTint": 5439743
+ },
+ {
+  "idString": "lemon",
+  "name": "Lemon",
+  "defType": 17,
+  "baseImage": "plain_base",
+  "fistImage": "plain_fist",
+  "baseTint": 15125053,
+  "fistTint": 15458450,
+  "backpackTint": 15458450,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "flamingo",
+  "name": "Flamingo",
+  "defType": 17,
+  "baseImage": "plain_base",
+  "fistImage": "plain_fist",
+  "baseTint": 15288928,
+  "fistTint": 15828093,
+  "backpackTint": 15828093,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "peachy_breeze",
+  "name": "Peachy Breeze",
+  "defType": 17,
+  "baseImage": "plain_base",
+  "fistImage": "plain_fist",
+  "baseTint": 15101523,
+  "fistTint": 15901283,
+  "backpackTint": 15901283,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "deep_sea",
+  "name": "Deep Sea",
+  "defType": 17,
+  "baseImage": "plain_base",
+  "fistImage": "plain_fist",
+  "baseTint": 2639187,
+  "fistTint": 4090495,
+  "backpackTint": 2639187,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "ancestral_garb",
+  "name": "Ancestral Garb",
+  "defType": 17,
+  "baseImage": "plain_base",
+  "baseTint": 16303476,
+  "backpackTint": 8480055,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "timeless",
+  "name": "Timeless",
+  "defType": 17,
+  "backpackTint": 1710618,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "peppermint",
+  "name": "Peppermint",
+  "defType": 17,
+  "backpackTint": 11796528,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "spearmint",
+  "name": "Spearmint",
+  "defType": 17,
+  "backpackTint": 1136420,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "coal",
+  "name": "Coal",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 3552822,
+  "backpackTint": 4342338,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "candy_cane",
+  "name": "Candy Cane",
+  "defType": 17,
+  "backpackTint": 16053492,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "holiday_tree",
+  "name": "Holiday Tree",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 15581996,
+  "backpackTint": 2328639,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "gingerbread",
+  "name": "Gingerbread",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 11229458,
+  "backpackTint": 11885586,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "light_choco",
+  "name": "Light Choco",
+  "defType": 17,
+  "backpackTint": 16767390,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "frosty",
+  "name": "Frosty",
+  "defType": 17,
+  "backpackTint": 10679295,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "verified",
+  "name": "Verified",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 6529535,
+  "backpackTint": 4690175,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "no_kil_pls",
+  "name": "no kil pls",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 9605778,
+  "backpackTint": 7039851,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "stardust",
+  "name": "Stardust",
+  "defType": 17,
+  "backpackTint": 1459339,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "aurora",
+  "name": "Aurora",
+  "defType": 17,
+  "backpackTint": 1912664,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "nebula",
+  "name": "Nebula",
+  "defType": 17,
+  "backpackTint": 2662583,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "1st_birthday",
+  "name": "1st Birthday",
+  "defType": 17,
+  "backpackTint": 15564928,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "lumberjack",
+  "name": "Lumberjack",
+  "defType": 17,
+  "backpackTint": 9587236,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "gold_tie_event",
+  "name": "Gold Tie Event",
+  "defType": 17,
+  "baseImage": "plain_base",
+  "baseTint": 1710618,
+  "backpackTint": 2828585,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "ship_carrier",
+  "name": "Ship Carrier",
+  "defType": 17,
+  "baseImage": "plain_base",
+  "baseTint": 16777215,
+  "backpackTint": 6790105,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "cargo_wave",
+  "name": "Cargo Wave",
+  "defType": 17,
+  "backpackTint": 13679575,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "military_camo",
+  "name": "Military Camo",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 5523514,
+  "backpackTint": 5523514,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "nsd_uniform",
+  "name": "NSD Uniform",
+  "defType": 17,
+  "baseImage": "plain_base",
+  "fistImage": "plain_fist",
+  "baseTint": 3163425,
+  "fistTint": 4665119,
+  "backpackTint": 5847846,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "pumpkified",
+  "name": "Pumpkified",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 14918223,
+  "backpackTint": 4202496,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "one_at_nsd",
+  "name": "One at NSD",
+  "defType": 17,
+  "backpackTint": 2568986,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "sky",
+  "name": "Sky",
+  "defType": 17,
+  "backpackTint": 8481,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "diseased",
+  "name": "Diseased",
+  "defType": 17,
+  "backpackTint": 2957087,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "deer_season",
+  "name": "Deer Season",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 16278814,
+  "backpackTint": 10106372,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "lobotomy",
+  "name": "LOBOTOMY",
+  "defType": 17,
+  "backpackTint": 65280,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "veteran",
+  "name": "Veteran",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 6513507,
+  "backpackTint": 3111234,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "carpenter_uniform",
+  "name": "Carpenter Uniform",
+  "defType": 17,
+  "baseImage": "plain_base",
+  "fistImage": "plain_fist",
+  "baseTint": 5335377,
+  "fistTint": 6778471,
+  "backpackTint": 2571559,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "medical_suit",
+  "name": "Medical Suit",
+  "defType": 17,
+  "baseImage": "plain_base",
+  "fistImage": "plain_fist",
+  "baseTint": 13092807,
+  "fistTint": 9700991,
+  "backpackTint": 9700991,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "groundskeeper",
+  "name": "Groundskeeper",
+  "defType": 17,
+  "baseImage": "plain_base",
+  "fistImage": "plain_fist",
+  "baseTint": 986639,
+  "fistTint": 8224125,
+  "backpackTint": 3881787,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "demon",
+  "name": "Demon",
+  "defType": 17,
+  "backpackTint": 983090,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "wounded",
+  "name": "Wounded",
+  "defType": 17,
+  "backpackTint": 0,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "failed_experiment",
+  "name": "Failed Experiment",
+  "defType": 17,
+  "backpackTint": 1186324,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "haunted",
+  "name": "Haunted",
+  "defType": 17,
+  "backpackTint": 10132122,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "overgrown",
+  "name": "Overgrown",
+  "defType": 17,
+  "backpackTint": 7619701,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "werewolf",
+  "name": "Werewolf",
+  "defType": 17,
+  "backpackTint": 3289650,
+  "hideFromLoadout": true,
+  "noSwap": true,
+  "noDrop": true
+ },
+ {
+  "idString": "ghillie_suit",
+  "name": "Ghillie Suit",
+  "defType": 17,
+  "baseImage": "plain_base",
+  "fistImage": "plain_fist",
+  "baseTint": 16777215,
+  "fistTint": 16777215,
+  "backpackTint": 16777215,
+  "hideFromLoadout": true,
+  "grassTint": true,
+  "hideEquipment": true,
+  "hideBlood": true
+ },
+ {
+  "idString": "henrys_little_helper",
+  "name": "Henry's Little Helper",
+  "defType": 17,
+  "baseImage": "plain_base",
+  "fistImage": "plain_fist",
+  "baseTint": 12779520,
+  "fistTint": 364800,
+  "backpackTint": 364800,
+  "hideFromLoadout": true,
+  "sound": true
+ }
+]

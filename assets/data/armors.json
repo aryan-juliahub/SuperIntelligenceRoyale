@@ -1,0 +1,100 @@
+[
+ {
+  "idString": "basic_helmet",
+  "name": "Basic Helmet",
+  "defType": 1,
+  "armorType": 0,
+  "level": 1,
+  "damageReduction": 0.1
+ },
+ {
+  "idString": "regular_helmet",
+  "name": "Regular Helmet",
+  "defType": 1,
+  "armorType": 0,
+  "level": 2,
+  "damageReduction": 0.15
+ },
+ {
+  "idString": "tactical_helmet",
+  "name": "Tactical Helmet",
+  "defType": 1,
+  "armorType": 0,
+  "level": 3,
+  "damageReduction": 0.2
+ },
+ {
+  "idString": "power_helmet",
+  "name": "NTK-11 Halycon",
+  "defType": 1,
+  "armorType": 0,
+  "level": 4,
+  "damageReduction": 0.25,
+  "positionOverride": 0,
+  "positionOverrideDowned": 0,
+  "perk": "thermal_goggles",
+  "mapIndicator": "helmet_indicator"
+ },
+ {
+  "idString": "basic_vest",
+  "name": "Basic Vest",
+  "defType": 1,
+  "armorType": 1,
+  "level": 1,
+  "damageReduction": 0.2,
+  "color": 13158598
+ },
+ {
+  "idString": "regular_vest",
+  "name": "Regular Vest",
+  "defType": 1,
+  "armorType": 1,
+  "level": 2,
+  "damageReduction": 0.35,
+  "color": 4214062
+ },
+ {
+  "idString": "tactical_vest",
+  "name": "Tactical Vest",
+  "defType": 1,
+  "armorType": 1,
+  "level": 3,
+  "damageReduction": 0.45,
+  "color": 855309
+ },
+ {
+  "idString": "power_vest",
+  "name": "ERV-3 Core",
+  "defType": 1,
+  "armorType": 1,
+  "level": 4,
+  "damageReduction": 0.35,
+  "color": 16777215,
+  "worldImage": "power_vest_world",
+  "perk": "experimental_forcefield",
+  "mapIndicator": "vest_indicator"
+ },
+ {
+  "idString": "developr_vest",
+  "name": "Developr Vest",
+  "defType": 1,
+  "armorType": 1,
+  "level": 99,
+  "devItem": true,
+  "damageReduction": 0.72,
+  "color": 3080192,
+  "noDrop": true
+ },
+ {
+  "idString": "werewolf_fur",
+  "name": "Werewolf Fur",
+  "defType": 1,
+  "armorType": 1,
+  "level": 5,
+  "damageReduction": 0.2,
+  "color": 5066061,
+  "noDrop": true,
+  "hideInHUD": true,
+  "emitSound": "werewolf"
+ }
+]

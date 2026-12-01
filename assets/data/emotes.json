@@ -1,0 +1,1568 @@
+[
+ {
+  "idString": "happy_face",
+  "name": "Happy Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "sad_face",
+  "name": "Sad Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "thumbs_up",
+  "name": "Thumbs Up",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "thumbs_down",
+  "name": "Thumbs Down",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "okay",
+  "name": "Okay",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "wave",
+  "name": "Wave",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "disappointed_face",
+  "name": "Disappointed Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "sobbing_face",
+  "name": "Sobbing Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "angry_face",
+  "name": "Angry Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "heart_face",
+  "name": "Heart Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "flushed_face",
+  "name": "Flushed Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "joyful_face",
+  "name": "Joyful Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "cool_face",
+  "name": "Cool Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "upside_down_face",
+  "name": "Upside Down Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "picasso_face",
+  "name": "Picasso Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "alien",
+  "name": "Alien",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "headshot",
+  "name": "Headshot",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "panned",
+  "name": "Panned",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "dab",
+  "name": "Dab",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "devil_face",
+  "name": "Devil Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "bandaged_face",
+  "name": "Bandaged Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "cold_face",
+  "name": "Cold Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "thinking_face",
+  "name": "Thinking Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "nervous_face",
+  "name": "Nervous Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "sweating_face",
+  "name": "Sweating Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "greedy_face",
+  "name": "Greedy Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "creepy_clown",
+  "name": "Creepy Clown",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "lying_face",
+  "name": "Lying Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "nerd_face",
+  "name": "Nerd Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "side_eye_face",
+  "name": "Side Eye Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "man_face",
+  "name": "Man Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "satisfied_face",
+  "name": "Satisfied Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "hot_face",
+  "name": "Hot Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "blindfolded_face",
+  "name": "Blindfolded Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "melting_face",
+  "name": "Melting Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "grimacing_face",
+  "name": "Grimacing Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "vomiting_face",
+  "name": "Vomiting Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "screaming_face",
+  "name": "Screaming Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "pleading_face",
+  "name": "Pleading Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "sad_smiling_face",
+  "name": "Sad Smiling Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "triumphant_face",
+  "name": "Triumphant Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "questioning_face",
+  "name": "Questioning Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "shrugging_face",
+  "name": "Shrugging Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "facepalm",
+  "name": "Facepalm",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "smirking_face",
+  "name": "Smirking Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "blushing_face",
+  "name": "Blushing Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "saluting_face",
+  "name": "Saluting Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "neutral_face",
+  "name": "Neutral Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "relieved_face",
+  "name": "Relieved Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "monocle_face",
+  "name": "Monocle Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "partying_face",
+  "name": "Partying Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "shushing_face",
+  "name": "Shushing Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "sighing_face",
+  "name": "Sighing Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "yawning_face",
+  "name": "Yawning Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "frustrated_face",
+  "name": "Frustrated Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "thousand_yard_stare",
+  "name": "Thousand Yard Stare",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "weary_face",
+  "name": "Weary Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "pensive_face",
+  "name": "Pensive Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "zipper_mouth_face",
+  "name": "Zipper Mouth Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "zombie_face",
+  "name": "Zombie Face",
+  "defType": 7,
+  "category": 0
+ },
+ {
+  "idString": "question_mark",
+  "name": "Question Mark",
+  "defType": 7,
+  "category": 1
+ },
+ {
+  "idString": "team_=_ban",
+  "name": "Team = Ban",
+  "defType": 7,
+  "category": 1
+ },
+ {
+  "idString": "hack_=_ban",
+  "name": "Hack = Ban",
+  "defType": 7,
+  "category": 1
+ },
+ {
+  "idString": "gg",
+  "name": "gg",
+  "defType": 7,
+  "category": 1
+ },
+ {
+  "idString": "ez",
+  "name": "ez",
+  "defType": 7,
+  "category": 1
+ },
+ {
+  "idString": "hi5",
+  "name": "Hi5",
+  "defType": 7,
+  "category": 1
+ },
+ {
+  "idString": "oof",
+  "name": "oof",
+  "defType": 7,
+  "category": 1
+ },
+ {
+  "idString": "real",
+  "name": "real",
+  "defType": 7,
+  "category": 1
+ },
+ {
+  "idString": "fake",
+  "name": "fake",
+  "defType": 7,
+  "category": 1
+ },
+ {
+  "idString": "colon_three",
+  "name": "Colon Three",
+  "defType": 7,
+  "category": 1
+ },
+ {
+  "idString": "lag",
+  "name": "Lag",
+  "defType": 7,
+  "category": 1
+ },
+ {
+  "idString": "troll_face",
+  "name": "Troll Face",
+  "defType": 7,
+  "category": 2
+ },
+ {
+  "idString": "clueless",
+  "name": "Clueless",
+  "defType": 7,
+  "category": 2
+ },
+ {
+  "idString": "pog",
+  "name": "Pog",
+  "defType": 7,
+  "category": 2
+ },
+ {
+  "idString": "froog",
+  "name": "Froog",
+  "defType": 7,
+  "category": 2
+ },
+ {
+  "idString": "bleh",
+  "name": "Bleh",
+  "defType": 7,
+  "category": 2
+ },
+ {
+  "idString": "muller",
+  "name": "Muller",
+  "defType": 7,
+  "category": 2
+ },
+ {
+  "idString": "suroi_general_chat",
+  "name": "Suroi General Chat",
+  "defType": 7,
+  "category": 2
+ },
+ {
+  "idString": "rip",
+  "name": "RIP",
+  "defType": 7,
+  "category": 2
+ },
+ {
+  "idString": "leosmug",
+  "name": "Leosmug",
+  "defType": 7,
+  "category": 2
+ },
+ {
+  "idString": "awhhmahgawd",
+  "name": "awhhmahgawd",
+  "defType": 7,
+  "category": 2
+ },
+ {
+  "idString": "emoji_50",
+  "name": "emoji_50",
+  "defType": 7,
+  "category": 2
+ },
+ {
+  "idString": "boykisser",
+  "name": "Boykisser",
+  "defType": 7,
+  "category": 2
+ },
+ {
+  "idString": "grr",
+  "name": "Grr",
+  "defType": 7,
+  "category": 2
+ },
+ {
+  "idString": "are_you_sure",
+  "name": "are you sure",
+  "defType": 7,
+  "category": 2
+ },
+ {
+  "idString": "suroi_logo",
+  "name": "Suroi Logo",
+  "defType": 7,
+  "category": 3
+ },
+ {
+  "idString": "aegis_logo",
+  "name": "AEGIS Logo",
+  "defType": 7,
+  "category": 3
+ },
+ {
+  "idString": "flint_logo",
+  "name": "Flint Logo",
+  "defType": 7,
+  "category": 3
+ },
+ {
+  "idString": "nsd_logo",
+  "name": "NSD Logo",
+  "defType": 7,
+  "category": 3
+ },
+ {
+  "idString": "skull",
+  "name": "Skull",
+  "defType": 7,
+  "category": 3
+ },
+ {
+  "idString": "duel",
+  "name": "Duel",
+  "defType": 7,
+  "category": 3
+ },
+ {
+  "idString": "chicken_dinner",
+  "name": "Chicken Dinner",
+  "defType": 7,
+  "category": 3
+ },
+ {
+  "idString": "trophy",
+  "name": "Trophy",
+  "defType": 7,
+  "category": 3
+ },
+ {
+  "idString": "fire",
+  "name": "Fire",
+  "defType": 7,
+  "category": 4
+ },
+ {
+  "idString": "heart",
+  "name": "Heart",
+  "defType": 7,
+  "category": 4
+ },
+ {
+  "idString": "penguin",
+  "name": "Penguin",
+  "defType": 7,
+  "category": 4
+ },
+ {
+  "idString": "squid",
+  "name": "Squid",
+  "defType": 7,
+  "category": 4
+ },
+ {
+  "idString": "eagle",
+  "name": "Eagle",
+  "defType": 7,
+  "category": 4
+ },
+ {
+  "idString": "whale",
+  "name": "Whale",
+  "defType": 7,
+  "category": 4
+ },
+ {
+  "idString": "carrot",
+  "name": "Carrot",
+  "defType": 7,
+  "category": 4
+ },
+ {
+  "idString": "egg",
+  "name": "Egg",
+  "defType": 7,
+  "category": 4
+ },
+ {
+  "idString": "wilted_rose",
+  "name": "Wilted Rose",
+  "defType": 7,
+  "category": 4
+ },
+ {
+  "idString": "plumpkin",
+  "name": "Plumpkin",
+  "defType": 7,
+  "category": 4
+ },
+ {
+  "idString": "leek",
+  "name": "Leek",
+  "defType": 7,
+  "category": 4
+ },
+ {
+  "idString": "tomato",
+  "name": "Tomato",
+  "defType": 7,
+  "category": 4
+ },
+ {
+  "idString": "logged",
+  "name": "Logged",
+  "defType": 7,
+  "category": 4
+ },
+ {
+  "idString": "sun_and_moon",
+  "name": "Sun and Moon",
+  "defType": 7,
+  "category": 4
+ },
+ {
+  "idString": "12g",
+  "name": "12 gauge",
+  "defType": 7,
+  "category": 5,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "556mm",
+  "name": "5.56mm",
+  "defType": 7,
+  "category": 5,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "762mm",
+  "name": "7.62mm",
+  "defType": 7,
+  "category": 5,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "9mm",
+  "name": "9mm",
+  "defType": 7,
+  "category": 5,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "50cal",
+  "name": ".50 Cal",
+  "defType": 7,
+  "category": 5,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "338lap",
+  "name": ".338 Lapua Magnum",
+  "defType": 7,
+  "category": 5,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "545mm",
+  "name": "5.45mm",
+  "defType": 7,
+  "category": 5,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "firework_rocket",
+  "name": "Firework Rocket",
+  "defType": 7,
+  "category": 5,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "seed",
+  "name": "Plumpkin Seed",
+  "defType": 7,
+  "category": 5,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "needle",
+  "name": "Needle",
+  "defType": 7,
+  "category": 5,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "plumpkin_ammo",
+  "name": "Plumpkin Ammo",
+  "defType": 7,
+  "category": 5,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "power_cell",
+  "name": "P.O.W.E.R. cell",
+  "defType": 7,
+  "category": 5,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "bb",
+  "name": "6mm BB",
+  "defType": 7,
+  "category": 5,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "icicle",
+  "name": "Icicle",
+  "defType": 7,
+  "category": 5,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "gauze",
+  "name": "Gauze",
+  "defType": 7,
+  "category": 5,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "medikit",
+  "name": "Medikit",
+  "defType": 7,
+  "category": 5,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "cola",
+  "name": "Cola",
+  "defType": 7,
+  "category": 5,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "tablets",
+  "name": "Tablets",
+  "defType": 7,
+  "category": 5,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "vaccine_syringe",
+  "name": "Vaccine Syringe",
+  "defType": 7,
+  "category": 5,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "g19",
+  "name": "G19",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "dual_g19",
+  "name": "Dual G19",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "cz75a",
+  "name": "CZ-75A",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "dual_cz75a",
+  "name": "Dual CZ-75A",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "m1895",
+  "name": "M1895",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "dual_m1895",
+  "name": "Dual M1895",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "deagle",
+  "name": "DEagle",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "dual_deagle",
+  "name": "Dual DEagle",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "rsh12",
+  "name": "RSh-12",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "dual_rsh12",
+  "name": "Dual RSh-12",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "mp5k",
+  "name": "MP5k",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "dual_mp5k",
+  "name": "Dual MP5k",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "psm",
+  "name": "PSM",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "dual_psm",
+  "name": "Dual PSM",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "ots23",
+  "name": "OTs-23",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "dual_ots23",
+  "name": "Dual OTs-23",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "yesaul",
+  "name": "Yesaul",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "dual_yesaul",
+  "name": "Dual Yesaul",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "saf200",
+  "name": "SAF-200",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "micro_uzi",
+  "name": "Micro Uzi",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "mpx",
+  "name": "MPX",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "vector",
+  "name": "Vector",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "pp19",
+  "name": "PP-19 Bizon",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "ak47",
+  "name": "AK-47",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "mcx_spear",
+  "name": "MCX Spear",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "svu",
+  "name": "SVU-A",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "m16a2",
+  "name": "M16A2",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "aug",
+  "name": "AUG",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "arx160",
+  "name": "ARX-160",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "acr",
+  "name": "ACR",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "shak12",
+  "name": "ShAK-12",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "aks74u",
+  "name": "AKs-74u",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "an94",
+  "name": "AN-94",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "as_val",
+  "name": "AS Val",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "fn_fal",
+  "name": "FN FAL",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "stoner_63",
+  "name": "Stoner 63",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "mg5",
+  "name": "MG5",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "negev",
+  "name": "Negev SF",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "mg36",
+  "name": "MG36",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "pk61",
+  "name": "PK-61",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "rpk74",
+  "name": "RPK-74",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "rpk16",
+  "name": "RPK-16",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "m3k",
+  "name": "M3K",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "model_37",
+  "name": "Model 37",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "hp18",
+  "name": "HP-18",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "badlander",
+  "name": "Badlander",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "usas12",
+  "name": "USAS-12",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "vepr12",
+  "name": "Vepr-12",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "stevens_555",
+  "name": "Stevens 555",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "m590m",
+  "name": "M590M",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "mp153",
+  "name": "MP-153",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "dp12",
+  "name": "DP-12",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "mosin_nagant",
+  "name": "Mosin-Nagant",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "tango_51",
+  "name": "Tango 51",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "cz600",
+  "name": "CZ-600",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "l115a1",
+  "name": "L115A1",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "rgs",
+  "name": "RG Scout",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "vks",
+  "name": "VKS Vykhlop",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "ulr338",
+  "name": "ULR-338",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "ssg82",
+  "name": "SSG 82",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "vss",
+  "name": "VSS Vintorez",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "sr25",
+  "name": "SR-25",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "mini14",
+  "name": "Mini-14",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "m1_garand",
+  "name": "M1 Garand",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "model_89",
+  "name": "Model 89",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "sks",
+  "name": "SKS",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "blr",
+  "name": "BLR 556",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "mk18",
+  "name": "Mk-18 Mjölnir",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "mk14",
+  "name": "Mk 14 EBR",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "m202",
+  "name": "M202-F",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "seedshot",
+  "name": "Seedshot",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "vaccinator",
+  "name": "Vaccinator",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "firework_launcher",
+  "name": "Firework Launcher",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "aged_seedshot",
+  "name": "booo very scary",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "icicle_bow",
+  "name": "Icicle Bow",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "g17_scoped",
+  "name": "G17 (scoped)",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "death_ray",
+  "name": "Death Ray",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "revitalizer",
+  "name": "Revitalizer",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "fists",
+  "name": "Fists",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "baseball_bat",
+  "name": "Baseball Bat",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "hatchet",
+  "name": "Hatchet",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "hatchet_bloodstained",
+  "name": "Hatchet Bloodstained",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "fire_hatchet",
+  "name": "Fire Hatchet",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "crowbar",
+  "name": "Crowbar",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "crowbar_rusted",
+  "name": "Crowbar Rusted",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "crowbar_halloween",
+  "name": "Crowbar Halloween",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "kbar",
+  "name": "K-bar",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "sickle",
+  "name": "Sickle",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "vaibhav_sickle",
+  "name": "Vaibhav Sickle",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "maul",
+  "name": "Maul",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "steelfang",
+  "name": "Steelfang",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "gas_can",
+  "name": "Gas Can",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "heap_sword",
+  "name": "HE-AP sword",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "ice_pick",
+  "name": "Ice Pick",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "seax",
+  "name": "Seax",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "falchion",
+  "name": "Falchion",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "pan",
+  "name": "Pan",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "kukri",
+  "name": "Kukri",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "pipe_wrench",
+  "name": "Pipe Wrench",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "hand_saw",
+  "name": "Hand Saw",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "tenon_saw",
+  "name": "Tenon Saw",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "chainsaw",
+  "name": "Chain Saw",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "chainsaw_leatherfaced",
+  "name": "Chain Saw",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "scythe",
+  "name": "Scythe",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "frag_grenade",
+  "name": "Frag Grenade",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "smoke_grenade",
+  "name": "Smoke Grenade",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "confetti_grenade",
+  "name": "Confetti Grenade",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "c4",
+  "name": "C4",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "flare",
+  "name": "Flare",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "sm56",
+  "name": "S.E.E.D.",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "proj_seed",
+  "name": "Seed",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "proj_seed_infected",
+  "name": "Seed",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ },
+ {
+  "idString": "proj_seed_infected_m202",
+  "name": "Seed",
+  "defType": 7,
+  "category": 6,
+  "hideInLoadout": true
+ }
+]

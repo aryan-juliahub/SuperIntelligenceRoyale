@@ -1,0 +1,36 @@
+[
+ {
+  "idString": "1x_scope",
+  "name": "1x Scope",
+  "defType": 16,
+  "noDrop": true,
+  "giveByDefault": true,
+  "zoomLevel": 70
+ },
+ {
+  "idString": "2x_scope",
+  "name": "2x Scope",
+  "defType": 16,
+  "noDrop": true,
+  "giveByDefault": true,
+  "zoomLevel": 100
+ },
+ {
+  "idString": "4x_scope",
+  "name": "4x Scope",
+  "defType": 16,
+  "zoomLevel": 130
+ },
+ {
+  "idString": "8x_scope",
+  "name": "8x Scope",
+  "defType": 16,
+  "zoomLevel": 160
+ },
+ {
+  "idString": "16x_scope",
+  "name": "16x Scope",
+  "defType": 16,
+  "zoomLevel": 220
+ }
+]

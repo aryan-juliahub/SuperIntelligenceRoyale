@@ -1,0 +1,32 @@
+[
+ {
+  "idString": "helmet_indicator",
+  "name": "helmet_indicator",
+  "defType": 12
+ },
+ {
+  "idString": "vest_indicator",
+  "name": "vest_indicator",
+  "defType": 12
+ },
+ {
+  "idString": "pack_indicator",
+  "name": "pack_indicator",
+  "defType": 12
+ },
+ {
+  "idString": "juggernaut_indicator",
+  "name": "juggernaut_indicator",
+  "defType": 12
+ },
+ {
+  "idString": "player_indicator",
+  "name": "player_indicator",
+  "defType": 12
+ },
+ {
+  "idString": "priority_target",
+  "name": "priority_target",
+  "defType": 12
+ }
+]

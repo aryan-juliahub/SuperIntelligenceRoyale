@@ -1,0 +1,10043 @@
+[
+ {
+  "idString": "g19",
+  "name": "G19",
+  "defType": 9,
+  "tier": 4,
+  "ammoType": "9mm",
+  "ammoSpawnAmount": 60,
+  "fireDelay": 110,
+  "switchDelay": 250,
+  "speedMultiplier": 0.9996799999999999,
+  "recoilMultiplier": 0.8,
+  "recoilDuration": 90,
+  "fireMode": 0,
+  "shotSpread": 4,
+  "moveSpread": 8,
+  "length": 4.8,
+  "fists": {
+   "left": {
+    "x": 40,
+    "y": 0
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "leftZIndex": 4,
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 65,
+    "y": 0
+   }
+  },
+  "inventoryScale": 0.8,
+  "casingParticles": [
+   {
+    "position": {
+     "x": 3.5,
+     "y": 0.5
+    },
+    "velocity": {
+     "y": {
+      "min": -6,
+      "max": 15
+     }
+    }
+   }
+  ],
+  "gasParticles": {
+   "amount": 2,
+   "spread": 60,
+   "minSize": 0.2,
+   "maxSize": 0.3,
+   "minLife": 1000,
+   "maxLife": 2000,
+   "minSpeed": 5,
+   "maxSpeed": 15
+  },
+  "capacity": 15,
+  "extendedCapacity": 24,
+  "reloadTime": 1.5,
+  "ballistics": {
+   "damage": 13,
+   "obstacleMultiplier": 1,
+   "speed": 0.22,
+   "range": 120
+  },
+  "dualVariant": "dual_g19"
+ },
+ {
+  "idString": "dual_g19",
+  "name": "Dual G19",
+  "defType": 9,
+  "tier": 3,
+  "ammoType": "9mm",
+  "ammoSpawnAmount": 60,
+  "fireDelay": 75,
+  "switchDelay": 250,
+  "speedMultiplier": 0.9996799999999999,
+  "recoilMultiplier": 0.8,
+  "recoilDuration": 90,
+  "fireMode": 0,
+  "shotSpread": 5,
+  "moveSpread": 10,
+  "length": 4.8,
+  "fists": {
+   "left": {
+    "x": 40,
+    "y": 0
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "leftZIndex": 4,
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "inventoryScale": 0.8,
+  "gasParticles": {
+   "amount": 2,
+   "spread": 60,
+   "minSize": 0.2,
+   "maxSize": 0.3,
+   "minLife": 1000,
+   "maxLife": 2000,
+   "minSpeed": 5,
+   "maxSpeed": 15
+  },
+  "capacity": 30,
+  "extendedCapacity": 48,
+  "reloadTime": 2.9,
+  "ballistics": {
+   "damage": 13,
+   "obstacleMultiplier": 1,
+   "speed": 0.22,
+   "range": 120
+  },
+  "leftRightOffset": 1.3,
+  "isDual": true,
+  "singleVariant": "g19"
+ },
+ {
+  "idString": "cz75a",
+  "name": "CZ-75A",
+  "defType": 9,
+  "tier": 4,
+  "ammoType": "9mm",
+  "ammoSpawnAmount": 64,
+  "fireDelay": 60,
+  "switchDelay": 250,
+  "speedMultiplier": 0.9996799999999999,
+  "recoilMultiplier": 0.8,
+  "recoilDuration": 90,
+  "fireMode": 2,
+  "shotSpread": 8,
+  "moveSpread": 14,
+  "length": 5.3,
+  "fists": {
+   "left": {
+    "x": 40,
+    "y": 0
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "leftZIndex": 4,
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 70,
+    "y": -1
+   }
+  },
+  "inventoryScale": 0.8,
+  "casingParticles": [
+   {
+    "position": {
+     "x": 3.5,
+     "y": 0.45
+    },
+    "velocity": {
+     "y": {
+      "min": 2,
+      "max": 18
+     }
+    }
+   }
+  ],
+  "gasParticles": {
+   "amount": 2,
+   "spread": 60,
+   "minSize": 0.2,
+   "maxSize": 0.3,
+   "minLife": 1000,
+   "maxLife": 2000,
+   "minSpeed": 5,
+   "maxSpeed": 15
+  },
+  "capacity": 16,
+  "extendedCapacity": 26,
+  "reloadTime": 1.9,
+  "ballistics": {
+   "damage": 9,
+   "obstacleMultiplier": 1,
+   "speed": 0.18,
+   "range": 70
+  },
+  "dualVariant": "dual_cz75a"
+ },
+ {
+  "idString": "dual_cz75a",
+  "name": "Dual CZ-75A",
+  "defType": 9,
+  "tier": 3,
+  "ammoType": "9mm",
+  "ammoSpawnAmount": 64,
+  "fireDelay": 30,
+  "switchDelay": 250,
+  "speedMultiplier": 0.9996799999999999,
+  "recoilMultiplier": 0.8,
+  "recoilDuration": 90,
+  "fireMode": 2,
+  "shotSpread": 8,
+  "moveSpread": 16,
+  "length": 5.3,
+  "fists": {
+   "left": {
+    "x": 40,
+    "y": 0
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "leftZIndex": 4,
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "inventoryScale": 0.8,
+  "gasParticles": {
+   "amount": 2,
+   "spread": 60,
+   "minSize": 0.2,
+   "maxSize": 0.3,
+   "minLife": 1000,
+   "maxLife": 2000,
+   "minSpeed": 5,
+   "maxSpeed": 15
+  },
+  "capacity": 32,
+  "extendedCapacity": 52,
+  "reloadTime": 3.7,
+  "ballistics": {
+   "damage": 9,
+   "obstacleMultiplier": 1,
+   "speed": 0.18,
+   "range": 70
+  },
+  "leftRightOffset": 1.3,
+  "isDual": true,
+  "singleVariant": "cz75a"
+ },
+ {
+  "idString": "m1895",
+  "name": "M1895",
+  "defType": 9,
+  "tier": 4,
+  "ammoType": "762mm",
+  "ammoSpawnAmount": 28,
+  "fireDelay": 375,
+  "switchDelay": 250,
+  "speedMultiplier": 0.9996799999999999,
+  "recoilMultiplier": 0.75,
+  "recoilDuration": 135,
+  "fireMode": 0,
+  "shotSpread": 2,
+  "moveSpread": 5,
+  "length": 5.35,
+  "fists": {
+   "left": {
+    "x": 40,
+    "y": 0
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "leftZIndex": 4,
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 70,
+    "y": 0
+   }
+  },
+  "inventoryScale": 0.85,
+  "casingParticles": [
+   {
+    "frame": "casing_762x38mmR",
+    "position": {
+     "x": 3.5,
+     "y": 0.5
+    },
+    "count": 7,
+    "velocity": {
+     "x": {
+      "min": -8,
+      "max": -2
+     },
+     "y": {
+      "min": 2,
+      "max": 9,
+      "randomSign": true
+     }
+    },
+    "on": "reload"
+   }
+  ],
+  "gasParticles": {
+   "amount": 2,
+   "spread": 60,
+   "minSize": 0.2,
+   "maxSize": 0.3,
+   "minLife": 1000,
+   "maxLife": 2000,
+   "minSpeed": 5,
+   "maxSpeed": 15
+  },
+  "capacity": 7,
+  "reloadTime": 2.1,
+  "ballistics": {
+   "damage": 24.5,
+   "obstacleMultiplier": 1.5,
+   "speed": 0.26,
+   "range": 160
+  },
+  "dualVariant": "dual_m1895"
+ },
+ {
+  "idString": "dual_m1895",
+  "name": "Dual M1895",
+  "defType": 9,
+  "tier": 3,
+  "ammoType": "762mm",
+  "ammoSpawnAmount": 42,
+  "fireDelay": 187.5,
+  "switchDelay": 250,
+  "speedMultiplier": 0.9996799999999999,
+  "recoilMultiplier": 0.75,
+  "recoilDuration": 135,
+  "fireMode": 0,
+  "shotSpread": 2,
+  "moveSpread": 7,
+  "length": 5.35,
+  "fists": {
+   "left": {
+    "x": 40,
+    "y": 0
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "leftZIndex": 4,
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "inventoryScale": 0.85,
+  "gasParticles": {
+   "amount": 2,
+   "spread": 60,
+   "minSize": 0.2,
+   "maxSize": 0.3,
+   "minLife": 1000,
+   "maxLife": 2000,
+   "minSpeed": 5,
+   "maxSpeed": 15
+  },
+  "capacity": 14,
+  "reloadTime": 4,
+  "ballistics": {
+   "damage": 24.5,
+   "obstacleMultiplier": 1.5,
+   "speed": 0.26,
+   "range": 160
+  },
+  "leftRightOffset": 1.3,
+  "isDual": true,
+  "singleVariant": "m1895"
+ },
+ {
+  "idString": "deagle",
+  "name": "DEagle",
+  "defType": 9,
+  "tier": 2,
+  "ammoType": "50cal",
+  "ammoSpawnAmount": 42,
+  "fireDelay": 200,
+  "switchDelay": 250,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.65,
+  "recoilDuration": 150,
+  "fireMode": 0,
+  "shotSpread": 3,
+  "moveSpread": 7,
+  "length": 5.4,
+  "fists": {
+   "left": {
+    "x": 40,
+    "y": 0
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "leftZIndex": 4,
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 75,
+    "y": 0
+   }
+  },
+  "inventoryScale": 0.85,
+  "casingParticles": [
+   {
+    "frame": "casing_50ae",
+    "position": {
+     "x": 3.5,
+     "y": 0.3
+    },
+    "velocity": {
+     "y": {
+      "min": -6,
+      "max": 15
+     }
+    }
+   }
+  ],
+  "gasParticles": {
+   "amount": 2,
+   "spread": 60,
+   "minSize": 0.2,
+   "maxSize": 0.3,
+   "minLife": 1000,
+   "maxLife": 2000,
+   "minSpeed": 5,
+   "maxSpeed": 15
+  },
+  "capacity": 7,
+  "extendedCapacity": 9,
+  "reloadTime": 2.3,
+  "ballistics": {
+   "damage": 37,
+   "obstacleMultiplier": 1.25,
+   "speed": 0.22,
+   "range": 130,
+   "tracer": {
+    "color": 14862608,
+    "saturatedColor": 16760576
+   }
+  },
+  "dualVariant": "dual_deagle"
+ },
+ {
+  "idString": "dual_deagle",
+  "name": "Dual DEagle",
+  "defType": 9,
+  "tier": 1,
+  "ammoType": "50cal",
+  "ammoSpawnAmount": 84,
+  "fireDelay": 115,
+  "switchDelay": 250,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.65,
+  "recoilDuration": 150,
+  "fireMode": 0,
+  "shotSpread": 3,
+  "moveSpread": 9,
+  "length": 5.4,
+  "fists": {
+   "left": {
+    "x": 40,
+    "y": 0
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "leftZIndex": 4,
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "inventoryScale": 0.85,
+  "gasParticles": {
+   "amount": 2,
+   "spread": 60,
+   "minSize": 0.2,
+   "maxSize": 0.3,
+   "minLife": 1000,
+   "maxLife": 2000,
+   "minSpeed": 5,
+   "maxSpeed": 15
+  },
+  "capacity": 14,
+  "extendedCapacity": 18,
+  "reloadTime": 3.8,
+  "ballistics": {
+   "damage": 37,
+   "obstacleMultiplier": 1.25,
+   "speed": 0.22,
+   "range": 130,
+   "tracer": {
+    "color": 14862608,
+    "saturatedColor": 16760576
+   }
+  },
+  "leftRightOffset": 1.4,
+  "isDual": true,
+  "singleVariant": "deagle"
+ },
+ {
+  "idString": "rsh12",
+  "name": "RSh-12",
+  "defType": 9,
+  "tier": 1,
+  "ammoType": "50cal",
+  "ammoSpawnAmount": 30,
+  "fireDelay": 600,
+  "switchDelay": 250,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.8,
+  "recoilDuration": 600,
+  "fsaReset": 800,
+  "fireMode": 0,
+  "shotSpread": 4,
+  "moveSpread": 6,
+  "length": 6.6,
+  "noMuzzleFlash": true,
+  "fists": {
+   "left": {
+    "x": 40,
+    "y": 0
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "leftZIndex": 4,
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 3.5,
+     "y": 0.3
+    },
+    "frame": "casing_127x55mm",
+    "on": "reload",
+    "count": 5,
+    "velocity": {
+     "x": {
+      "min": -8,
+      "max": -2
+     },
+     "y": {
+      "min": 2,
+      "max": 9,
+      "randomSign": true
+     }
+    }
+   }
+  ],
+  "image": {
+   "position": {
+    "x": 87,
+    "y": 0
+   }
+  },
+  "inventoryScale": 0.85,
+  "gasParticles": {
+   "amount": 2,
+   "spread": 60,
+   "minSize": 0.2,
+   "maxSize": 0.3,
+   "minLife": 1000,
+   "maxLife": 2000,
+   "minSpeed": 5,
+   "maxSpeed": 15
+  },
+  "capacity": 5,
+  "reloadTime": 2.4,
+  "ballistics": {
+   "damage": 60,
+   "obstacleMultiplier": 1,
+   "speed": 0.3,
+   "range": 120,
+   "tracer": {
+    "opacity": 0.3,
+    "width": 1.5
+   }
+  },
+  "dualVariant": "dual_rsh12"
+ },
+ {
+  "idString": "dual_rsh12",
+  "name": "Dual RSh-12",
+  "defType": 9,
+  "tier": 0,
+  "ammoType": "50cal",
+  "ammoSpawnAmount": 60,
+  "fireDelay": 300,
+  "switchDelay": 250,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.8,
+  "recoilDuration": 600,
+  "fsaReset": 800,
+  "fireMode": 0,
+  "shotSpread": 10,
+  "moveSpread": 14,
+  "length": 6.6,
+  "noMuzzleFlash": true,
+  "fists": {
+   "left": {
+    "x": 40,
+    "y": 0
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "leftZIndex": 4,
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "inventoryScale": 0.85,
+  "gasParticles": {
+   "amount": 2,
+   "spread": 60,
+   "minSize": 0.2,
+   "maxSize": 0.3,
+   "minLife": 1000,
+   "maxLife": 2000,
+   "minSpeed": 5,
+   "maxSpeed": 15
+  },
+  "capacity": 10,
+  "reloadTime": 4.2,
+  "ballistics": {
+   "damage": 60,
+   "obstacleMultiplier": 1,
+   "speed": 0.3,
+   "range": 120,
+   "tracer": {
+    "opacity": 0.3,
+    "width": 1.5
+   }
+  },
+  "leftRightOffset": 1.3,
+  "isDual": true,
+  "singleVariant": "rsh12"
+ },
+ {
+  "idString": "mp5k",
+  "name": "MP5k",
+  "defType": 9,
+  "tier": 4,
+  "ammoType": "9mm",
+  "ammoSpawnAmount": 80,
+  "speedMultiplier": 0.9996799999999999,
+  "capacity": 20,
+  "extendedCapacity": 30,
+  "reloadTime": 1.8,
+  "fireDelay": 62,
+  "burstProperties": {
+   "shotsPerBurst": 3,
+   "burstCooldown": 250
+  },
+  "switchDelay": 250,
+  "recoilMultiplier": 0.8,
+  "recoilDuration": 300,
+  "fireMode": 1,
+  "shotSpread": 4,
+  "moveSpread": 8,
+  "length": 5.6,
+  "fists": {
+   "left": {
+    "x": 85,
+    "y": -2
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 71,
+    "y": 0
+   }
+  },
+  "inventoryScale": 0.85,
+  "casingParticles": [
+   {
+    "position": {
+     "x": 4,
+     "y": 0.35
+    }
+   }
+  ],
+  "gasParticles": {
+   "amount": 2,
+   "spread": 30,
+   "minSize": 0.2,
+   "maxSize": 0.3,
+   "minLife": 1000,
+   "maxLife": 2000,
+   "minSpeed": 5,
+   "maxSpeed": 15
+  },
+  "ballistics": {
+   "damage": 12.75,
+   "obstacleMultiplier": 1.025,
+   "speed": 0.25,
+   "range": 100
+  },
+  "dualVariant": "dual_mp5k"
+ },
+ {
+  "idString": "dual_mp5k",
+  "name": "Dual MP5k",
+  "defType": 9,
+  "tier": 3,
+  "ammoType": "9mm",
+  "ammoSpawnAmount": 80,
+  "speedMultiplier": 0.9996799999999999,
+  "capacity": 40,
+  "extendedCapacity": 60,
+  "reloadTime": 3.2,
+  "fireDelay": 60,
+  "burstProperties": {
+   "shotsPerBurst": 3,
+   "burstCooldown": 125
+  },
+  "switchDelay": 250,
+  "recoilMultiplier": 0.8,
+  "recoilDuration": 300,
+  "fireMode": 1,
+  "shotSpread": 4,
+  "moveSpread": 10,
+  "length": 5.6,
+  "fists": {
+   "left": {
+    "x": 40,
+    "y": -1.3
+   },
+   "right": {
+    "x": 40,
+    "y": 1.3
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100,
+   "leftZIndex": 4
+  },
+  "inventoryScale": 0.85,
+  "gasParticles": {
+   "amount": 2,
+   "spread": 30,
+   "minSize": 0.2,
+   "maxSize": 0.3,
+   "minLife": 1000,
+   "maxLife": 2000,
+   "minSpeed": 5,
+   "maxSpeed": 15
+  },
+  "ballistics": {
+   "damage": 12.75,
+   "obstacleMultiplier": 1.025,
+   "speed": 0.25,
+   "range": 100
+  },
+  "leftRightOffset": 1.3,
+  "isDual": true,
+  "singleVariant": "mp5k"
+ },
+ {
+  "idString": "psm",
+  "name": "PSM",
+  "defType": 9,
+  "tier": 4,
+  "ammoType": "545mm",
+  "ammoSpawnAmount": 24,
+  "fireDelay": 200,
+  "switchDelay": 250,
+  "speedMultiplier": 0.9996799999999999,
+  "recoilMultiplier": 0.75,
+  "recoilDuration": 135,
+  "fireMode": 0,
+  "shotSpread": 2,
+  "moveSpread": 5,
+  "length": 4.8,
+  "fists": {
+   "left": {
+    "x": 40,
+    "y": 0
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "leftZIndex": 4,
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 70,
+    "y": 0
+   }
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 3.5,
+     "y": 0.5
+    }
+   }
+  ],
+  "inventoryScale": 0.95,
+  "gasParticles": {
+   "amount": 2,
+   "spread": 60,
+   "minSize": 0.2,
+   "maxSize": 0.3,
+   "minLife": 1000,
+   "maxLife": 2000,
+   "minSpeed": 5,
+   "maxSpeed": 15
+  },
+  "capacity": 8,
+  "extendedCapacity": 12,
+  "reloadTime": 2.1,
+  "ballistics": {
+   "damage": 17,
+   "obstacleMultiplier": 1.5,
+   "speed": 0.26,
+   "range": 160
+  },
+  "dualVariant": "dual_psm"
+ },
+ {
+  "idString": "dual_psm",
+  "name": "Dual PSM",
+  "defType": 9,
+  "tier": 3,
+  "ammoType": "545mm",
+  "ammoSpawnAmount": 48,
+  "fireDelay": 168,
+  "switchDelay": 250,
+  "speedMultiplier": 0.9996799999999999,
+  "recoilMultiplier": 0.75,
+  "recoilDuration": 135,
+  "fireMode": 0,
+  "shotSpread": 2,
+  "moveSpread": 7,
+  "length": 4.8,
+  "fists": {
+   "left": {
+    "x": 40,
+    "y": 0
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "leftZIndex": 4,
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "inventoryScale": 0.95,
+  "gasParticles": {
+   "amount": 2,
+   "spread": 60,
+   "minSize": 0.2,
+   "maxSize": 0.3,
+   "minLife": 1000,
+   "maxLife": 2000,
+   "minSpeed": 5,
+   "maxSpeed": 15
+  },
+  "capacity": 16,
+  "extendedCapacity": 24,
+  "reloadTime": 4,
+  "ballistics": {
+   "damage": 17,
+   "obstacleMultiplier": 1.5,
+   "speed": 0.26,
+   "range": 160
+  },
+  "leftRightOffset": 1.3,
+  "isDual": true,
+  "singleVariant": "psm"
+ },
+ {
+  "idString": "ots23",
+  "name": "OTs-23",
+  "defType": 9,
+  "tier": 2,
+  "ammoType": "545mm",
+  "ammoSpawnAmount": 45,
+  "fireDelay": 100,
+  "switchDelay": 250,
+  "speedMultiplier": 0.9996799999999999,
+  "recoilMultiplier": 0.75,
+  "recoilDuration": 135,
+  "fireMode": 2,
+  "shotSpread": 2,
+  "moveSpread": 5,
+  "length": 5.1,
+  "fists": {
+   "left": {
+    "x": 40,
+    "y": 0
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "leftZIndex": 4,
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 70,
+    "y": 0
+   }
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 3.5,
+     "y": 0.5
+    }
+   }
+  ],
+  "gasParticles": {
+   "amount": 2,
+   "spread": 60,
+   "minSize": 0.2,
+   "maxSize": 0.3,
+   "minLife": 1000,
+   "maxLife": 2000,
+   "minSpeed": 5,
+   "maxSpeed": 15
+  },
+  "capacity": 15,
+  "extendedCapacity": 20,
+  "reloadTime": 2.1,
+  "ballistics": {
+   "damage": 12.5,
+   "obstacleMultiplier": 1.5,
+   "speed": 0.26,
+   "range": 160
+  },
+  "dualVariant": "dual_ots23"
+ },
+ {
+  "idString": "dual_ots23",
+  "name": "Dual OTs-23",
+  "defType": 9,
+  "tier": 1,
+  "ammoType": "545mm",
+  "ammoSpawnAmount": 90,
+  "fireDelay": 75,
+  "switchDelay": 250,
+  "speedMultiplier": 0.9996799999999999,
+  "recoilMultiplier": 0.75,
+  "recoilDuration": 135,
+  "fireMode": 2,
+  "shotSpread": 2,
+  "moveSpread": 7,
+  "length": 5.1,
+  "fists": {
+   "left": {
+    "x": 40,
+    "y": 0
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "leftZIndex": 4,
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "gasParticles": {
+   "amount": 2,
+   "spread": 60,
+   "minSize": 0.2,
+   "maxSize": 0.3,
+   "minLife": 1000,
+   "maxLife": 2000,
+   "minSpeed": 5,
+   "maxSpeed": 15
+  },
+  "capacity": 30,
+  "extendedCapacity": 40,
+  "reloadTime": 4,
+  "ballistics": {
+   "damage": 12.5,
+   "obstacleMultiplier": 1.5,
+   "speed": 0.26,
+   "range": 160
+  },
+  "leftRightOffset": 1.4,
+  "isDual": true,
+  "singleVariant": "ots23"
+ },
+ {
+  "idString": "yesaul",
+  "name": "Yesaul",
+  "defType": 9,
+  "tier": 2,
+  "ammoType": "545mm",
+  "ammoSpawnAmount": 30,
+  "fireDelay": 350,
+  "switchDelay": 200,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.7,
+  "recoilDuration": 150,
+  "fireMode": 0,
+  "shotSpread": 3,
+  "moveSpread": 7,
+  "length": 6,
+  "fists": {
+   "left": {
+    "x": 40,
+    "y": 0
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "leftZIndex": 4,
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 3.5,
+     "y": 0.3
+    },
+    "on": "reload",
+    "count": 5,
+    "velocity": {
+     "x": {
+      "min": -8,
+      "max": -2
+     },
+     "y": {
+      "min": 2,
+      "max": 9,
+      "randomSign": true
+     }
+    }
+   }
+  ],
+  "image": {
+   "position": {
+    "x": 77,
+    "y": 0
+   }
+  },
+  "inventoryScale": 0.85,
+  "gasParticles": {
+   "amount": 2,
+   "spread": 60,
+   "minSize": 0.2,
+   "maxSize": 0.3,
+   "minLife": 1000,
+   "maxLife": 2000,
+   "minSpeed": 5,
+   "maxSpeed": 15
+  },
+  "capacity": 5,
+  "reloadTime": 2,
+  "ballistics": {
+   "damage": 35,
+   "obstacleMultiplier": 1,
+   "speed": 0.375,
+   "range": 170,
+   "tracer": {
+    "width": 1.1,
+    "length": 1.4
+   }
+  },
+  "dualVariant": "dual_yesaul"
+ },
+ {
+  "idString": "dual_yesaul",
+  "name": "Dual Yesaul",
+  "defType": 9,
+  "tier": 1,
+  "ammoType": "545mm",
+  "ammoSpawnAmount": 60,
+  "fireDelay": 175,
+  "switchDelay": 200,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.7,
+  "recoilDuration": 150,
+  "fireMode": 0,
+  "shotSpread": 5,
+  "moveSpread": 9,
+  "length": 6,
+  "fists": {
+   "left": {
+    "x": 40,
+    "y": 0
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "leftZIndex": 4,
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "inventoryScale": 0.85,
+  "gasParticles": {
+   "amount": 2,
+   "spread": 60,
+   "minSize": 0.2,
+   "maxSize": 0.3,
+   "minLife": 1000,
+   "maxLife": 2000,
+   "minSpeed": 5,
+   "maxSpeed": 15
+  },
+  "capacity": 10,
+  "reloadTime": 4,
+  "ballistics": {
+   "damage": 35,
+   "obstacleMultiplier": 1,
+   "speed": 0.375,
+   "range": 170,
+   "tracer": {
+    "width": 1.1,
+    "length": 1.4
+   }
+  },
+  "leftRightOffset": 1.3,
+  "isDual": true,
+  "singleVariant": "yesaul"
+ },
+ {
+  "idString": "saf200",
+  "name": "SAF-200",
+  "defType": 9,
+  "tier": 3,
+  "ammoType": "9mm",
+  "ammoSpawnAmount": 90,
+  "capacity": 30,
+  "extendedCapacity": 42,
+  "reloadTime": 1.8,
+  "fireDelay": 75,
+  "burstProperties": {
+   "shotsPerBurst": 3,
+   "burstCooldown": 300
+  },
+  "switchDelay": 300,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.75,
+  "recoilDuration": 300,
+  "fireMode": 1,
+  "shotSpread": 3,
+  "moveSpread": 4,
+  "length": 6.25,
+  "fists": {
+   "left": {
+    "x": 95,
+    "y": -3
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 71,
+    "y": 0
+   }
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 4,
+     "y": 0.35
+    }
+   }
+  ],
+  "gasParticles": {
+   "amount": 2,
+   "spread": 30,
+   "minSize": 0.2,
+   "maxSize": 0.3,
+   "minLife": 1000,
+   "maxLife": 2000,
+   "minSpeed": 5,
+   "maxSpeed": 15
+  },
+  "ballistics": {
+   "damage": 16,
+   "obstacleMultiplier": 1,
+   "speed": 0.28,
+   "range": 140
+  }
+ },
+ {
+  "idString": "micro_uzi",
+  "name": "Micro Uzi",
+  "defType": 9,
+  "tier": 3,
+  "ammoType": "9mm",
+  "ammoSpawnAmount": 96,
+  "capacity": 32,
+  "extendedCapacity": 50,
+  "reloadTime": 1.75,
+  "fireDelay": 40,
+  "switchDelay": 300,
+  "speedMultiplier": 0.9996799999999999,
+  "recoilMultiplier": 0.75,
+  "recoilDuration": 60,
+  "fireMode": 2,
+  "shotSpread": 9,
+  "moveSpread": 19,
+  "length": 5.07,
+  "fists": {
+   "left": {
+    "x": 70,
+    "y": -3
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 3.2,
+     "y": 0.4
+    }
+   }
+  ],
+  "gasParticles": {
+   "amount": 2,
+   "spread": 30,
+   "minSize": 0.2,
+   "maxSize": 0.3,
+   "minLife": 1000,
+   "maxLife": 2000,
+   "minSpeed": 5,
+   "maxSpeed": 15
+  },
+  "image": {
+   "position": {
+    "x": 68,
+    "y": 0
+   }
+  },
+  "inventoryScale": 0.85,
+  "ballistics": {
+   "damage": 7.75,
+   "obstacleMultiplier": 1,
+   "speed": 0.16,
+   "range": 85
+  }
+ },
+ {
+  "idString": "mpx",
+  "name": "MPX",
+  "defType": 9,
+  "tier": 3,
+  "ammoType": "9mm",
+  "ammoSpawnAmount": 96,
+  "capacity": 32,
+  "extendedCapacity": 40,
+  "reloadTime": 2.1,
+  "fireDelay": 90,
+  "switchDelay": 300,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.75,
+  "recoilDuration": 150,
+  "fireMode": 2,
+  "shotSpread": 2,
+  "moveSpread": 4,
+  "length": 6.65,
+  "fists": {
+   "left": {
+    "x": 103,
+    "y": -2
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 75,
+    "y": 1
+   }
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 3.5,
+     "y": 0.4
+    },
+    "velocity": {
+     "y": {
+      "min": 5,
+      "max": 10
+     }
+    }
+   }
+  ],
+  "gasParticles": {
+   "amount": 2,
+   "spread": 30,
+   "minSize": 0.2,
+   "maxSize": 0.3,
+   "minLife": 1000,
+   "maxLife": 2000,
+   "minSpeed": 5,
+   "maxSpeed": 15
+  },
+  "ballistics": {
+   "damage": 11,
+   "obstacleMultiplier": 1,
+   "speed": 0.25,
+   "range": 130
+  }
+ },
+ {
+  "idString": "vector",
+  "name": "Vector",
+  "defType": 9,
+  "tier": 1,
+  "ammoType": "9mm",
+  "ammoSpawnAmount": 99,
+  "capacity": 33,
+  "extendedCapacity": 50,
+  "reloadTime": 1.7,
+  "fireDelay": 40,
+  "switchDelay": 300,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.75,
+  "recoilDuration": 60,
+  "fireMode": 2,
+  "shotSpread": 3,
+  "moveSpread": 7,
+  "length": 6.1,
+  "fists": {
+   "left": {
+    "x": 100,
+    "y": -4
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 4.7,
+     "y": 0.3
+    }
+   }
+  ],
+  "gasParticles": {
+   "amount": 2,
+   "spread": 30,
+   "minSize": 0.2,
+   "maxSize": 0.3,
+   "minLife": 1000,
+   "maxLife": 2000,
+   "minSpeed": 5,
+   "maxSpeed": 15
+  },
+  "image": {
+   "position": {
+    "x": 70,
+    "y": -1
+   }
+  },
+  "ballistics": {
+   "damage": 9,
+   "obstacleMultiplier": 1,
+   "speed": 0.27,
+   "range": 80
+  }
+ },
+ {
+  "idString": "pp19",
+  "name": "PP-19 Bizon",
+  "defType": 9,
+  "tier": 0,
+  "ammoType": "9mm",
+  "ammoSpawnAmount": 128,
+  "capacity": 64,
+  "extendedCapacity": 96,
+  "reloadTime": 3.5,
+  "fireDelay": 82,
+  "switchDelay": 300,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.8,
+  "recoilDuration": 135,
+  "fireMode": 2,
+  "shotSpread": 2.75,
+  "moveSpread": 6.25,
+  "length": 7.3,
+  "fists": {
+   "left": {
+    "x": 100,
+    "y": -7
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 3.8,
+     "y": 0.4
+    }
+   }
+  ],
+  "image": {
+   "position": {
+    "x": 80,
+    "y": 1.3
+   }
+  },
+  "ballistics": {
+   "damage": 12.5,
+   "obstacleMultiplier": 1,
+   "speed": 0.25,
+   "range": 170
+  }
+ },
+ {
+  "idString": "ak47",
+  "name": "AK-47",
+  "defType": 9,
+  "tier": 3,
+  "ammoType": "762mm",
+  "ammoSpawnAmount": 90,
+  "capacity": 30,
+  "extendedCapacity": 40,
+  "reloadTime": 2.5,
+  "fireDelay": 100,
+  "switchDelay": 400,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.75,
+  "recoilDuration": 150,
+  "fireMode": 2,
+  "shotSpread": 2,
+  "moveSpread": 6,
+  "length": 7.75,
+  "fists": {
+   "left": {
+    "x": 115,
+    "y": -2
+   },
+   "right": {
+    "x": 45,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 85,
+    "y": 1
+   }
+  },
+  "casingParticles": [
+   {
+    "frame": "casing_762x39mm",
+    "position": {
+     "x": 4.2,
+     "y": 0.4
+    }
+   }
+  ],
+  "gasParticles": {
+   "amount": 2,
+   "spread": 30,
+   "minSize": 0.2,
+   "maxSize": 0.3,
+   "minLife": 1000,
+   "maxLife": 2000,
+   "minSpeed": 5,
+   "maxSpeed": 15
+  },
+  "ballistics": {
+   "damage": 14,
+   "obstacleMultiplier": 1.5,
+   "speed": 0.26,
+   "range": 160
+  }
+ },
+ {
+  "idString": "mcx_spear",
+  "name": "MCX Spear",
+  "defType": 9,
+  "tier": 1,
+  "ammoType": "762mm",
+  "ammoSpawnAmount": 80,
+  "capacity": 20,
+  "extendedCapacity": 30,
+  "reloadTime": 2.75,
+  "fireDelay": 87.5,
+  "switchDelay": 400,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.75,
+  "recoilDuration": 130,
+  "fireMode": 2,
+  "shotSpread": 2,
+  "moveSpread": 4,
+  "length": 7.9,
+  "fists": {
+   "left": {
+    "x": 115,
+    "y": -6
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 87,
+    "y": 1.5
+   }
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 4,
+     "y": 0.4
+    }
+   }
+  ],
+  "gasParticles": {
+   "amount": 2,
+   "spread": 30,
+   "minSize": 0.2,
+   "maxSize": 0.3,
+   "minLife": 1000,
+   "maxLife": 2000,
+   "minSpeed": 5,
+   "maxSpeed": 15
+  },
+  "ballistics": {
+   "damage": 16,
+   "obstacleMultiplier": 1.5,
+   "speed": 0.3,
+   "range": 180,
+   "tracer": {
+    "length": 1.4
+   }
+  }
+ },
+ {
+  "idString": "svu",
+  "name": "SVU-A",
+  "defType": 9,
+  "tier": 1,
+  "ammoType": "762mm",
+  "ammoSpawnAmount": 90,
+  "capacity": 30,
+  "extendedCapacity": 40,
+  "reloadTime": 3.2,
+  "fireDelay": 120,
+  "switchDelay": 400,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.725,
+  "recoilDuration": 150,
+  "fireMode": 2,
+  "shotSpread": 3,
+  "moveSpread": 8,
+  "length": 8.4,
+  "fists": {
+   "left": {
+    "x": 100,
+    "y": -8
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 90,
+    "y": 1.5
+   }
+  },
+  "casingParticles": [
+   {
+    "frame": "casing_762x54mmR",
+    "position": {
+     "x": 4,
+     "y": 0.4
+    }
+   }
+  ],
+  "noMuzzleFlash": true,
+  "ballistics": {
+   "damage": 19,
+   "obstacleMultiplier": 1.5,
+   "speed": 0.3,
+   "range": 180,
+   "tracer": {
+    "length": 1.4,
+    "opacity": 0.15
+   }
+  }
+ },
+ {
+  "idString": "m16a2",
+  "name": "M16A2",
+  "defType": 9,
+  "tier": 2,
+  "ammoType": "556mm",
+  "ammoSpawnAmount": 80,
+  "capacity": 20,
+  "extendedCapacity": 30,
+  "reloadTime": 2.2,
+  "fireDelay": 75,
+  "burstProperties": {
+   "shotsPerBurst": 3,
+   "burstCooldown": 325
+  },
+  "switchDelay": 400,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.75,
+  "recoilDuration": 350,
+  "fireMode": 1,
+  "shotSpread": 2,
+  "moveSpread": 4,
+  "length": 8.68,
+  "fists": {
+   "left": {
+    "x": 110,
+    "y": -3
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 92,
+    "y": 1.5
+   }
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 4,
+     "y": 0.4
+    }
+   }
+  ],
+  "gasParticles": {
+   "amount": 2,
+   "spread": 30,
+   "minSize": 0.2,
+   "maxSize": 0.3,
+   "minLife": 1000,
+   "maxLife": 2000,
+   "minSpeed": 5,
+   "maxSpeed": 15
+  },
+  "ballistics": {
+   "damage": 19,
+   "obstacleMultiplier": 1.5,
+   "speed": 0.3,
+   "range": 180
+  }
+ },
+ {
+  "idString": "aug",
+  "name": "AUG",
+  "defType": 9,
+  "tier": 3,
+  "ammoType": "556mm",
+  "ammoSpawnAmount": 90,
+  "fireDelay": 70,
+  "switchDelay": 400,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.75,
+  "recoilDuration": 120,
+  "fireMode": 2,
+  "shotSpread": 4,
+  "moveSpread": 11,
+  "length": 6.8,
+  "fists": {
+   "left": {
+    "x": 100,
+    "y": -2
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 75,
+    "y": -1
+   }
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 2.5,
+     "y": 0.4
+    }
+   }
+  ],
+  "gasParticles": {
+   "amount": 2,
+   "spread": 30,
+   "minSize": 0.2,
+   "maxSize": 0.3,
+   "minLife": 1000,
+   "maxLife": 2000,
+   "minSpeed": 5,
+   "maxSpeed": 15
+  },
+  "capacity": 30,
+  "extendedCapacity": 42,
+  "reloadTime": 2.25,
+  "ballistics": {
+   "damage": 10.5,
+   "obstacleMultiplier": 1.5,
+   "speed": 0.28,
+   "range": 160
+  }
+ },
+ {
+  "idString": "arx160",
+  "name": "ARX-160",
+  "defType": 9,
+  "tier": 3,
+  "ammoType": "762mm",
+  "ammoSpawnAmount": 90,
+  "capacity": 30,
+  "extendedCapacity": 40,
+  "reloadTime": 2.5,
+  "fireDelay": 75,
+  "switchDelay": 400,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.75,
+  "recoilDuration": 145,
+  "fireMode": 2,
+  "shotSpread": 5,
+  "moveSpread": 10,
+  "length": 7.3,
+  "fists": {
+   "left": {
+    "x": 103,
+    "y": -2
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 80,
+    "y": 0
+   }
+  },
+  "casingParticles": [
+   {
+    "frame": "casing_762x39mm",
+    "position": {
+     "x": 3.7,
+     "y": 0.4
+    }
+   }
+  ],
+  "gasParticles": {
+   "amount": 2,
+   "spread": 30,
+   "minSize": 0.2,
+   "maxSize": 0.3,
+   "minLife": 1000,
+   "maxLife": 2000,
+   "minSpeed": 5,
+   "maxSpeed": 15
+  },
+  "ballistics": {
+   "damage": 12.25,
+   "obstacleMultiplier": 1.5,
+   "speed": 0.26,
+   "range": 160
+  }
+ },
+ {
+  "idString": "acr",
+  "name": "ACR",
+  "defType": 9,
+  "tier": 0,
+  "ammoType": "556mm",
+  "ammoSpawnAmount": 90,
+  "fireDelay": 72.5,
+  "switchDelay": 400,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.75,
+  "recoilDuration": 130,
+  "fireMode": 2,
+  "shotSpread": 2,
+  "moveSpread": 7,
+  "noMuzzleFlash": true,
+  "length": 7.5,
+  "fists": {
+   "left": {
+    "x": 100,
+    "y": -2
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 78,
+    "y": 0
+   }
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 3.5,
+     "y": 0.4
+    }
+   }
+  ],
+  "capacity": 30,
+  "extendedCapacity": 45,
+  "reloadTime": 3,
+  "ballistics": {
+   "damage": 14.5,
+   "obstacleMultiplier": 1.5,
+   "speed": 0.28,
+   "range": 160,
+   "tracer": {
+    "opacity": 0.15
+   }
+  }
+ },
+ {
+  "idString": "shak12",
+  "name": "ShAK-12",
+  "defType": 9,
+  "ammoType": "50cal",
+  "ammoSpawnAmount": 50,
+  "speedMultiplier": 0.88,
+  "tier": 1,
+  "capacity": 10,
+  "extendedCapacity": 15,
+  "reloadTime": 3,
+  "fireDelay": 125,
+  "switchDelay": 400,
+  "recoilMultiplier": 0.75,
+  "recoilDuration": 400,
+  "fireMode": 2,
+  "shotSpread": 6,
+  "moveSpread": 6,
+  "bulletCount": 2,
+  "length": 7.2,
+  "fists": {
+   "left": {
+    "x": 85,
+    "y": -2
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 70,
+    "y": 0
+   }
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 3.53,
+     "y": 0.4
+    }
+   }
+  ],
+  "gasParticles": {
+   "amount": 3,
+   "spread": 30,
+   "minSize": 0.3,
+   "maxSize": 0.5,
+   "minLife": 1000,
+   "maxLife": 3000,
+   "minSpeed": 7,
+   "maxSpeed": 14
+  },
+  "ballistics": {
+   "damage": 17.5,
+   "obstacleMultiplier": 1.5,
+   "speed": 0.26,
+   "range": 60,
+   "tracer": {
+    "width": 1.3
+   }
+  }
+ },
+ {
+  "idString": "aks74u",
+  "name": "AKs-74u",
+  "defType": 9,
+  "tier": 2,
+  "ammoType": "545mm",
+  "ammoSpawnAmount": 90,
+  "capacity": 30,
+  "extendedCapacity": 40,
+  "reloadTime": 2.5,
+  "fireDelay": 85,
+  "switchDelay": 400,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.75,
+  "recoilDuration": 150,
+  "fireMode": 2,
+  "shotSpread": 2,
+  "moveSpread": 6,
+  "length": 7.3,
+  "fists": {
+   "left": {
+    "x": 105,
+    "y": -3
+   },
+   "right": {
+    "x": 45,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 85,
+    "y": 1
+   }
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 4.2,
+     "y": 0.4
+    }
+   }
+  ],
+  "gasParticles": {
+   "amount": 2,
+   "spread": 30,
+   "minSize": 0.2,
+   "maxSize": 0.3,
+   "minLife": 1000,
+   "maxLife": 2000,
+   "minSpeed": 5,
+   "maxSpeed": 15
+  },
+  "ballistics": {
+   "damage": 10.45,
+   "obstacleMultiplier": 1.5,
+   "speed": 0.26,
+   "range": 160
+  }
+ },
+ {
+  "idString": "an94",
+  "name": "AN-94",
+  "defType": 9,
+  "tier": 1,
+  "ammoType": "545mm",
+  "ammoSpawnAmount": 90,
+  "capacity": 45,
+  "extendedCapacity": 60,
+  "reloadTime": 2.5,
+  "fireDelay": 50,
+  "burstProperties": {
+   "shotsPerBurst": 2,
+   "burstCooldown": 250
+  },
+  "switchDelay": 400,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.75,
+  "recoilDuration": 150,
+  "fireMode": 1,
+  "shotSpread": 2,
+  "moveSpread": 6,
+  "length": 7.8,
+  "fists": {
+   "left": {
+    "x": 105,
+    "y": -3
+   },
+   "right": {
+    "x": 45,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 83,
+    "y": 1
+   }
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 4.2,
+     "y": 0.4
+    }
+   }
+  ],
+  "gasParticles": {
+   "amount": 2,
+   "spread": 30,
+   "minSize": 0.2,
+   "maxSize": 0.3,
+   "minLife": 1000,
+   "maxLife": 2000,
+   "minSpeed": 5,
+   "maxSpeed": 15
+  },
+  "ballistics": {
+   "damage": 24,
+   "obstacleMultiplier": 1.5,
+   "speed": 0.32,
+   "range": 160
+  }
+ },
+ {
+  "idString": "as_val",
+  "name": "AS Val",
+  "defType": 9,
+  "tier": 0,
+  "ammoType": "9mm",
+  "ammoSpawnAmount": 90,
+  "capacity": 30,
+  "extendedCapacity": 45,
+  "reloadTime": 2.5,
+  "fireDelay": 120,
+  "switchDelay": 400,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.7,
+  "recoilDuration": 140,
+  "fireMode": 2,
+  "shotSpread": 2.5,
+  "moveSpread": 6,
+  "length": 7.2,
+  "fists": {
+   "left": {
+    "x": 92,
+    "y": -2
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 82,
+    "y": 0
+   }
+  },
+  "casingParticles": [
+   {
+    "frame": "casing_9x39mm",
+    "position": {
+     "x": 3.7,
+     "y": 0.5
+    }
+   }
+  ],
+  "noMuzzleFlash": true,
+  "ballistics": {
+   "damage": 18,
+   "obstacleMultiplier": 1.5,
+   "speed": 0.25,
+   "range": 160,
+   "tracer": {
+    "opacity": 0.15,
+    "length": 1.5
+   }
+  }
+ },
+ {
+  "idString": "fn_fal",
+  "name": "FN FAL",
+  "defType": 9,
+  "tier": 3,
+  "ammoType": "762mm",
+  "ammoSpawnAmount": 100,
+  "capacity": 50,
+  "extendedCapacity": 100,
+  "reloadTime": 3.4,
+  "fireDelay": 115,
+  "switchDelay": 400,
+  "speedMultiplier": 0.7893600000000001,
+  "recoilMultiplier": 0.7,
+  "recoilDuration": 200,
+  "fireMode": 2,
+  "shotSpread": 3.5,
+  "moveSpread": 7.5,
+  "length": 9.47,
+  "fists": {
+   "left": {
+    "x": 120,
+    "y": -8
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 100,
+    "y": 3
+   }
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 3.5,
+     "y": 0.6
+    }
+   }
+  ],
+  "gasParticles": {
+   "amount": 2,
+   "spread": 30,
+   "minSize": 0.2,
+   "maxSize": 0.3,
+   "minLife": 1000,
+   "maxLife": 2000,
+   "minSpeed": 5,
+   "maxSpeed": 15
+  },
+  "ballistics": {
+   "damage": 16.5,
+   "obstacleMultiplier": 2,
+   "speed": 0.3,
+   "range": 180,
+   "tracer": {
+    "width": 1.1,
+    "length": 1.4
+   }
+  }
+ },
+ {
+  "idString": "stoner_63",
+  "name": "Stoner 63",
+  "defType": 9,
+  "tier": 1,
+  "ammoType": "556mm",
+  "ammoSpawnAmount": 150,
+  "capacity": 75,
+  "extendedCapacity": 125,
+  "reloadTime": 3.8,
+  "fireDelay": 90,
+  "switchDelay": 400,
+  "speedMultiplier": 0.86064,
+  "recoilMultiplier": 0.7,
+  "recoilDuration": 175,
+  "fireMode": 2,
+  "shotSpread": 3,
+  "moveSpread": 4.5,
+  "length": 8,
+  "fists": {
+   "left": {
+    "x": 100,
+    "y": -3
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 82,
+    "y": 0
+   }
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 3.7,
+     "y": -0.6
+    },
+    "velocity": {
+     "y": {
+      "min": -15,
+      "max": -10
+     }
+    }
+   },
+   {
+    "position": {
+     "x": 3.9,
+     "y": -0.6
+    },
+    "frame": "m13_link",
+    "velocity": {
+     "x": {
+      "min": -6,
+      "max": 8
+     },
+     "y": {
+      "min": -25,
+      "max": -10
+     }
+    }
+   }
+  ],
+  "gasParticles": {
+   "amount": 2,
+   "spread": 30,
+   "minSize": 0.2,
+   "maxSize": 0.3,
+   "minLife": 1000,
+   "maxLife": 2000,
+   "minSpeed": 5,
+   "maxSpeed": 15
+  },
+  "ballistics": {
+   "damage": 14.25,
+   "obstacleMultiplier": 2,
+   "speed": 0.28,
+   "range": 180,
+   "tracer": {
+    "width": 1.1,
+    "length": 1.4
+   }
+  }
+ },
+ {
+  "idString": "mg5",
+  "name": "MG5",
+  "defType": 9,
+  "tier": 0,
+  "ammoType": "762mm",
+  "ammoSpawnAmount": 240,
+  "capacity": 120,
+  "extendedCapacity": 160,
+  "reloadTime": 5.2,
+  "fireDelay": 95,
+  "switchDelay": 400,
+  "speedMultiplier": 0.7656,
+  "recoilMultiplier": 0.65,
+  "recoilDuration": 200,
+  "fireMode": 2,
+  "shotSpread": 2,
+  "moveSpread": 4.5,
+  "length": 8.6,
+  "fists": {
+   "left": {
+    "x": 110,
+    "y": -3
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 90,
+    "y": 1
+   }
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 4,
+     "y": 0.6
+    }
+   },
+   {
+    "position": {
+     "x": 4.2,
+     "y": 0.6
+    },
+    "frame": "m13_link",
+    "velocity": {
+     "x": {
+      "min": -6,
+      "max": 8
+     },
+     "y": {
+      "min": 10,
+      "max": 25
+     }
+    }
+   }
+  ],
+  "gasParticles": {
+   "amount": 2,
+   "spread": 30,
+   "minSize": 0.2,
+   "maxSize": 0.3,
+   "minLife": 1000,
+   "maxLife": 2000,
+   "minSpeed": 5,
+   "maxSpeed": 15
+  },
+  "ballistics": {
+   "damage": 16.5,
+   "obstacleMultiplier": 1.5,
+   "speed": 0.26,
+   "range": 180,
+   "tracer": {
+    "width": 1.1,
+    "length": 1.4
+   }
+  }
+ },
+ {
+  "idString": "negev",
+  "name": "Negev SF",
+  "defType": 9,
+  "tier": 0,
+  "ammoType": "556mm",
+  "ammoSpawnAmount": 200,
+  "capacity": 200,
+  "extendedCapacity": 250,
+  "reloadTime": 5.9,
+  "fireDelay": 70,
+  "switchDelay": 400,
+  "speedMultiplier": 0.8096,
+  "recoilMultiplier": 0.675,
+  "recoilDuration": 200,
+  "fireMode": 2,
+  "shotSpread": 5,
+  "moveSpread": 8,
+  "length": 7.15,
+  "fists": {
+   "left": {
+    "x": 109,
+    "y": -18
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 80,
+    "y": -3.6
+   }
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 4,
+     "y": 0.6
+    }
+   },
+   {
+    "position": {
+     "x": 4.2,
+     "y": 0.6
+    },
+    "frame": "m13_link",
+    "velocity": {
+     "x": {
+      "min": -6,
+      "max": 8
+     },
+     "y": {
+      "min": 10,
+      "max": 25
+     }
+    }
+   }
+  ],
+  "gasParticles": {
+   "amount": 2,
+   "spread": 30,
+   "minSize": 0.2,
+   "maxSize": 0.3,
+   "minLife": 1000,
+   "maxLife": 2000,
+   "minSpeed": 5,
+   "maxSpeed": 15
+  },
+  "ballistics": {
+   "damage": 13.25,
+   "obstacleMultiplier": 1.5,
+   "speed": 0.28,
+   "range": 160,
+   "tracer": {
+    "width": 1.1,
+    "length": 1.4
+   }
+  }
+ },
+ {
+  "idString": "mg36",
+  "name": "MG36",
+  "defType": 9,
+  "tier": 2,
+  "ammoType": "556mm",
+  "ammoSpawnAmount": 100,
+  "capacity": 50,
+  "extendedCapacity": 100,
+  "reloadTime": 2.75,
+  "fireDelay": 75,
+  "switchDelay": 400,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.75,
+  "recoilDuration": 140,
+  "fireMode": 2,
+  "shotSpread": 3.5,
+  "moveSpread": 8,
+  "length": 7.8,
+  "fists": {
+   "left": {
+    "x": 100,
+    "y": -4
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 83,
+    "y": 0
+   }
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 3.75,
+     "y": 0.45
+    }
+   }
+  ],
+  "gasParticles": {
+   "amount": 2,
+   "spread": 30,
+   "minSize": 0.2,
+   "maxSize": 0.3,
+   "minLife": 1000,
+   "maxLife": 2000,
+   "minSpeed": 5,
+   "maxSpeed": 15
+  },
+  "ballistics": {
+   "damage": 11,
+   "obstacleMultiplier": 2,
+   "speed": 0.28,
+   "range": 160
+  }
+ },
+ {
+  "idString": "pk61",
+  "name": "PK-61",
+  "defType": 9,
+  "tier": 1,
+  "ammoType": "762mm",
+  "ammoSpawnAmount": 200,
+  "capacity": 100,
+  "extendedCapacity": 150,
+  "reloadTime": 4.8,
+  "fireDelay": 110,
+  "switchDelay": 400,
+  "speedMultiplier": 0.8096,
+  "recoilMultiplier": 0.7,
+  "recoilDuration": 200,
+  "fireMode": 2,
+  "shotSpread": 2,
+  "moveSpread": 4,
+  "length": 9.45,
+  "fists": {
+   "left": {
+    "x": 120,
+    "y": -4
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 100,
+    "y": 0
+   }
+  },
+  "casingParticles": [
+   {
+    "frame": "casing_762x54mmR",
+    "position": {
+     "x": 4.6,
+     "y": -0.8
+    },
+    "velocity": {
+     "y": {
+      "min": -15,
+      "max": -10
+     }
+    }
+   }
+  ],
+  "gasParticles": {
+   "amount": 2,
+   "spread": 30,
+   "minSize": 0.2,
+   "maxSize": 0.3,
+   "minLife": 1000,
+   "maxLife": 2000,
+   "minSpeed": 5,
+   "maxSpeed": 15
+  },
+  "ballistics": {
+   "damage": 17,
+   "obstacleMultiplier": 2,
+   "speed": 0.32,
+   "range": 250,
+   "tracer": {
+    "width": 1.1,
+    "length": 1.4
+   }
+  }
+ },
+ {
+  "idString": "rpk74",
+  "name": "RPK-74",
+  "defType": 9,
+  "tier": 3,
+  "ammoType": "545mm",
+  "ammoSpawnAmount": 90,
+  "capacity": 45,
+  "extendedCapacity": 60,
+  "reloadTime": 3.8,
+  "fireDelay": 100,
+  "switchDelay": 400,
+  "speedMultiplier": 0.86064,
+  "recoilMultiplier": 0.7,
+  "recoilDuration": 175,
+  "fireMode": 2,
+  "shotSpread": 3,
+  "moveSpread": 4.5,
+  "length": 8.3,
+  "fists": {
+   "left": {
+    "x": 90,
+    "y": -3
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 85,
+    "y": 0
+   }
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 3.7,
+     "y": 0.6
+    }
+   }
+  ],
+  "gasParticles": {
+   "amount": 2,
+   "spread": 30,
+   "minSize": 0.2,
+   "maxSize": 0.3,
+   "minLife": 1000,
+   "maxLife": 2000,
+   "minSpeed": 5,
+   "maxSpeed": 15
+  },
+  "ballistics": {
+   "damage": 14,
+   "obstacleMultiplier": 2,
+   "speed": 0.28,
+   "range": 180,
+   "tracer": {
+    "width": 1.1,
+    "length": 1.4
+   }
+  }
+ },
+ {
+  "idString": "rpk16",
+  "name": "RPK-16",
+  "defType": 9,
+  "tier": 1,
+  "ammoType": "545mm",
+  "ammoSpawnAmount": 190,
+  "capacity": 95,
+  "extendedCapacity": 145,
+  "reloadTime": 3.8,
+  "fireDelay": 90,
+  "switchDelay": 400,
+  "speedMultiplier": 0.86064,
+  "recoilMultiplier": 0.7,
+  "recoilDuration": 175,
+  "fireMode": 2,
+  "shotSpread": 3,
+  "moveSpread": 4.5,
+  "length": 8.3,
+  "fists": {
+   "left": {
+    "x": 110,
+    "y": -3
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 88,
+    "y": 0
+   }
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 3.7,
+     "y": 0.6
+    }
+   }
+  ],
+  "gasParticles": {
+   "amount": 2,
+   "spread": 30,
+   "minSize": 0.2,
+   "maxSize": 0.3,
+   "minLife": 1000,
+   "maxLife": 2000,
+   "minSpeed": 5,
+   "maxSpeed": 15
+  },
+  "ballistics": {
+   "damage": 13,
+   "obstacleMultiplier": 2.25,
+   "speed": 0.35,
+   "range": 180,
+   "tracer": {
+    "width": 1.1,
+    "length": 1.4
+   }
+  }
+ },
+ {
+  "idString": "m3k",
+  "name": "M3K",
+  "defType": 9,
+  "tier": 3,
+  "ammoType": "12g",
+  "ammoSpawnAmount": 18,
+  "capacity": 9,
+  "extendedCapacity": 12,
+  "reloadTime": 0.55,
+  "fireDelay": 700,
+  "switchDelay": 700,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.5,
+  "recoilDuration": 500,
+  "fireMode": 0,
+  "shotSpread": 5,
+  "moveSpread": 7,
+  "jitterRadius": 0.5,
+  "bulletCount": 9,
+  "length": 8.5,
+  "fists": {
+   "left": {
+    "x": 95,
+    "y": -3
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 85,
+    "y": 2
+   }
+  },
+  "casingParticles": [
+   {
+    "frame": "casing_12ga_flechette",
+    "position": {
+     "x": 4,
+     "y": 0.6
+    }
+   }
+  ],
+  "gasParticles": {
+   "amount": 12,
+   "spread": 60,
+   "minSize": 0.3,
+   "maxSize": 0.5,
+   "minLife": 2000,
+   "maxLife": 5000,
+   "minSpeed": 5,
+   "maxSpeed": 10
+  },
+  "shotsPerReload": 1,
+  "ballistics": {
+   "damage": 9,
+   "obstacleMultiplier": 1,
+   "speed": 0.2,
+   "range": 80
+  }
+ },
+ {
+  "idString": "model_37",
+  "name": "Model 37",
+  "defType": 9,
+  "tier": 3,
+  "ammoType": "12g",
+  "ammoSpawnAmount": 15,
+  "capacity": 5,
+  "extendedCapacity": 8,
+  "reloadTime": 0.75,
+  "fireDelay": 900,
+  "switchDelay": 900,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.5,
+  "recoilDuration": 550,
+  "fireMode": 0,
+  "shotSpread": 11,
+  "moveSpread": 14,
+  "jitterRadius": 1.25,
+  "bulletCount": 10,
+  "length": 8.15,
+  "fists": {
+   "left": {
+    "x": 116,
+    "y": -3
+   },
+   "right": {
+    "x": 45,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 89,
+    "y": 0.5
+   }
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 4,
+     "y": 0.6
+    },
+    "ejectionDelay": 450,
+    "velocity": {
+     "y": {
+      "min": 2,
+      "max": 5,
+      "randomSign": true
+     }
+    }
+   }
+  ],
+  "gasParticles": {
+   "amount": 12,
+   "spread": 60,
+   "minSize": 0.3,
+   "maxSize": 0.5,
+   "minLife": 2000,
+   "maxLife": 5000,
+   "minSpeed": 5,
+   "maxSpeed": 10
+  },
+  "shotsPerReload": 1,
+  "ballistics": {
+   "damage": 10,
+   "obstacleMultiplier": 1,
+   "speed": 0.16,
+   "range": 48,
+   "tracer": {
+    "length": 0.7
+   }
+  }
+ },
+ {
+  "idString": "hp18",
+  "name": "HP-18",
+  "defType": 9,
+  "tier": 3,
+  "ammoType": "12g",
+  "ammoSpawnAmount": 15,
+  "capacity": 5,
+  "extendedCapacity": 8,
+  "reloadTime": 0.725,
+  "shotsPerReload": 1,
+  "fireDelay": 300,
+  "switchDelay": 400,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.6,
+  "recoilDuration": 600,
+  "fireMode": 0,
+  "bulletCount": 18,
+  "shotSpread": 18,
+  "moveSpread": 22,
+  "jitterRadius": 1.75,
+  "length": 7.4,
+  "fists": {
+   "left": {
+    "x": 95,
+    "y": -1
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 75,
+    "y": 2
+   }
+  },
+  "casingParticles": [
+   {
+    "frame": "casing_12ga_bird",
+    "position": {
+     "x": 4,
+     "y": 0.6
+    }
+   }
+  ],
+  "gasParticles": {
+   "amount": 12,
+   "spread": 60,
+   "minSize": 0.3,
+   "maxSize": 0.5,
+   "minLife": 2000,
+   "maxLife": 5000,
+   "minSpeed": 5,
+   "maxSpeed": 10
+  },
+  "ballistics": {
+   "damage": 4,
+   "obstacleMultiplier": 1,
+   "speed": 0.12,
+   "range": 40,
+   "tracer": {
+    "length": 0.5
+   }
+  }
+ },
+ {
+  "idString": "badlander",
+  "name": "Badlander",
+  "defType": 9,
+  "tier": 3,
+  "ammoType": "12g",
+  "ammoSpawnAmount": 10,
+  "capacity": 2,
+  "reloadTime": 2.6,
+  "fireDelay": 250,
+  "switchDelay": 250,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.5,
+  "recoilDuration": 550,
+  "fireMode": 0,
+  "bulletCount": 10,
+  "shotSpread": 11,
+  "moveSpread": 14,
+  "jitterRadius": 1.5,
+  "length": 6,
+  "fists": {
+   "left": {
+    "x": 95,
+    "y": -2
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 75,
+    "y": 0
+   }
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 4,
+     "y": 0.6
+    },
+    "count": 2,
+    "velocity": {
+     "y": {
+      "min": 8,
+      "max": 15,
+      "randomSign": true
+     }
+    },
+    "on": "reload"
+   }
+  ],
+  "gasParticles": {
+   "amount": 12,
+   "spread": 60,
+   "minSize": 0.3,
+   "maxSize": 0.5,
+   "minLife": 2000,
+   "maxLife": 5000,
+   "minSpeed": 5,
+   "maxSpeed": 10
+  },
+  "ballistics": {
+   "damage": 10,
+   "obstacleMultiplier": 1,
+   "speed": 0.16,
+   "range": 48,
+   "tracer": {
+    "length": 0.5
+   }
+  }
+ },
+ {
+  "idString": "usas12",
+  "name": "USAS-12",
+  "defType": 9,
+  "tier": 0,
+  "ammoType": "12g",
+  "ammoSpawnAmount": 30,
+  "capacity": 10,
+  "extendedCapacity": 20,
+  "reloadTime": 3,
+  "fireDelay": 525,
+  "switchDelay": 900,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.5,
+  "recoilDuration": 525,
+  "fireMode": 2,
+  "shotSpread": 2,
+  "moveSpread": 5,
+  "length": 7.35,
+  "fists": {
+   "left": {
+    "x": 105,
+    "y": -1
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 80,
+    "y": -1.5
+   }
+  },
+  "casingParticles": [
+   {
+    "frame": "casing_12ga_he",
+    "position": {
+     "x": 4.5,
+     "y": 0.6
+    }
+   }
+  ],
+  "ballistics": {
+   "damage": 5,
+   "obstacleMultiplier": 1,
+   "speed": 0.22,
+   "range": 50,
+   "onHitExplosion": "usas_explosion",
+   "explodeOnImpact": true,
+   "allowRangeOverride": true,
+   "tracer": {
+    "length": 0.5,
+    "color": 16711680,
+    "saturatedColor": 16079933
+   }
+  }
+ },
+ {
+  "idString": "vepr12",
+  "name": "Vepr-12",
+  "defType": 9,
+  "tier": 2,
+  "ammoType": "12g",
+  "ammoSpawnAmount": 20,
+  "capacity": 5,
+  "extendedCapacity": 8,
+  "reloadTime": 2.4,
+  "fireDelay": 400,
+  "switchDelay": 650,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.7,
+  "recoilDuration": 550,
+  "fireMode": 2,
+  "shotSpread": 11,
+  "moveSpread": 14,
+  "jitterRadius": 1.25,
+  "length": 7.3,
+  "bulletCount": 10,
+  "fists": {
+   "left": {
+    "x": 99,
+    "y": -2
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 79,
+    "y": 2
+   }
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 3.9,
+     "y": 0.6
+    }
+   }
+  ],
+  "gasParticles": {
+   "amount": 12,
+   "spread": 60,
+   "minSize": 0.3,
+   "maxSize": 0.5,
+   "minLife": 2000,
+   "maxLife": 5000,
+   "minSpeed": 5,
+   "maxSpeed": 10
+  },
+  "ballistics": {
+   "damage": 10,
+   "obstacleMultiplier": 1,
+   "speed": 0.16,
+   "range": 48,
+   "tracer": {
+    "length": 0.5
+   }
+  }
+ },
+ {
+  "idString": "stevens_555",
+  "name": "Stevens 555",
+  "defType": 9,
+  "tier": 3,
+  "ammoType": "12g",
+  "ammoSpawnAmount": 10,
+  "capacity": 2,
+  "reloadTime": 2.3,
+  "fireDelay": 300,
+  "switchDelay": 500,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.6,
+  "recoilDuration": 400,
+  "fireMode": 0,
+  "shotSpread": 5,
+  "moveSpread": 7,
+  "length": 7.95,
+  "jitterRadius": 0.5,
+  "bulletCount": 9,
+  "fists": {
+   "left": {
+    "x": 84,
+    "y": -3
+   },
+   "right": {
+    "x": 45,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 83,
+    "y": 0
+   }
+  },
+  "casingParticles": [
+   {
+    "frame": "casing_12ga_flechette",
+    "position": {
+     "x": 4,
+     "y": 0.6
+    },
+    "count": 2,
+    "velocity": {
+     "y": {
+      "min": 8,
+      "max": 12,
+      "randomSign": true
+     }
+    },
+    "on": "reload"
+   }
+  ],
+  "gasParticles": {
+   "amount": 12,
+   "spread": 60,
+   "minSize": 0.3,
+   "maxSize": 0.5,
+   "minLife": 2000,
+   "maxLife": 5000,
+   "minSpeed": 5,
+   "maxSpeed": 10
+  },
+  "ballistics": {
+   "damage": 9,
+   "obstacleMultiplier": 1,
+   "speed": 0.2,
+   "range": 80
+  }
+ },
+ {
+  "idString": "m590m",
+  "name": "M590M",
+  "defType": 9,
+  "tier": 1,
+  "ammoType": "12g",
+  "ammoSpawnAmount": 15,
+  "capacity": 5,
+  "extendedCapacity": 10,
+  "reloadTime": 2.8,
+  "fireDelay": 900,
+  "switchDelay": 900,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.5,
+  "recoilDuration": 500,
+  "fireMode": 0,
+  "shotSpread": 2,
+  "moveSpread": 5,
+  "length": 8,
+  "fists": {
+   "left": {
+    "x": 100,
+    "y": -3
+   },
+   "right": {
+    "x": 45,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 82,
+    "y": 0
+   }
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 4.2,
+     "y": 0.6
+    },
+    "ejectionDelay": 400,
+    "frame": "casing_12ga_he"
+   }
+  ],
+  "gasParticles": {
+   "amount": 12,
+   "spread": 60,
+   "minSize": 0.3,
+   "maxSize": 0.5,
+   "minLife": 2000,
+   "maxLife": 5000,
+   "minSpeed": 5,
+   "maxSpeed": 10
+  },
+  "ballistics": {
+   "damage": 5,
+   "obstacleMultiplier": 1,
+   "speed": 0.22,
+   "range": 50,
+   "onHitExplosion": "m590m_explosion",
+   "explodeOnImpact": true,
+   "allowRangeOverride": true,
+   "tracer": {
+    "length": 0.5,
+    "color": 16711680,
+    "saturatedColor": 16079933
+   }
+  }
+ },
+ {
+  "idString": "mp153",
+  "name": "MP-153",
+  "tier": 1,
+  "ammoType": "12g",
+  "speedMultiplier": 0.88,
+  "defType": 9,
+  "ammoSpawnAmount": 16,
+  "capacity": 8,
+  "extendedCapacity": 12,
+  "reloadTime": 0.45,
+  "shotsPerReload": 1,
+  "fireDelay": 400,
+  "switchDelay": 600,
+  "recoilMultiplier": 0.6,
+  "recoilDuration": 400,
+  "fireMode": 0,
+  "shotSpread": 2,
+  "moveSpread": 5,
+  "fsaReset": 600,
+  "length": 8.45,
+  "fists": {
+   "left": {
+    "x": 108,
+    "y": -3
+   },
+   "right": {
+    "x": 45,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 98,
+    "y": 0
+   }
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 4.5,
+     "y": 0.6
+    },
+    "frame": "casing_12ga_slug"
+   }
+  ],
+  "gasParticles": {
+   "amount": 12,
+   "spread": 60,
+   "minSize": 0.3,
+   "maxSize": 0.5,
+   "minLife": 2000,
+   "maxLife": 5000,
+   "minSpeed": 5,
+   "maxSpeed": 10
+  },
+  "ballistics": {
+   "damage": 78,
+   "obstacleMultiplier": 1,
+   "speed": 0.25,
+   "range": 120,
+   "tracer": {
+    "width": 2,
+    "length": 1.3
+   }
+  }
+ },
+ {
+  "idString": "dp12",
+  "name": "DP-12",
+  "defType": 9,
+  "fireMode": 0,
+  "tier": 2,
+  "ammoType": "12g",
+  "ammoSpawnAmount": 14,
+  "capacity": 14,
+  "reloadTime": 1.2,
+  "shotsPerReload": 2,
+  "fireDelay": 250,
+  "switchDelay": 250,
+  "speedMultiplier": 0.7040000000000001,
+  "recoilMultiplier": 0.5,
+  "recoilDuration": 550,
+  "bulletCount": 7,
+  "shotSpread": 7.5,
+  "moveSpread": 10.25,
+  "jitterRadius": 1,
+  "length": 7.7,
+  "cycle": {
+   "delay": 800,
+   "shotsRequired": 2
+  },
+  "fists": {
+   "left": {
+    "x": 110,
+    "y": -10
+   },
+   "right": {
+    "x": 52,
+    "y": 8
+   },
+   "animationDuration": 100,
+   "rightZIndex": 4
+  },
+  "image": {
+   "position": {
+    "x": 80,
+    "y": 0
+   }
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 4.25,
+     "y": 0
+    },
+    "velocity": {
+     "y": {
+      "min": 6,
+      "max": 9,
+      "randomSign": true
+     }
+    },
+    "count": 2,
+    "ejectionDelay": 400,
+    "on": "cycle"
+   }
+  ],
+  "gasParticles": {
+   "amount": 12,
+   "spread": 60,
+   "minSize": 0.3,
+   "maxSize": 0.5,
+   "minLife": 2000,
+   "maxLife": 5000,
+   "minSpeed": 5,
+   "maxSpeed": 10
+  },
+  "ballistics": {
+   "damage": 10,
+   "obstacleMultiplier": 1,
+   "speed": 0.165,
+   "range": 50,
+   "tracer": {
+    "length": 0.67
+   }
+  }
+ },
+ {
+  "idString": "mosin_nagant",
+  "name": "Mosin-Nagant",
+  "defType": 9,
+  "tier": 1,
+  "ammoType": "762mm",
+  "ammoSpawnAmount": 20,
+  "spawnScope": "4x_scope",
+  "capacity": 5,
+  "reloadTime": 0.85,
+  "shotsPerReload": 1,
+  "reloadFullOnEmpty": true,
+  "fullReloadTime": 2.9,
+  "fireDelay": 900,
+  "switchDelay": 900,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.45,
+  "recoilDuration": 750,
+  "fireMode": 0,
+  "shotSpread": 1,
+  "moveSpread": 2,
+  "length": 8.5,
+  "shootOnRelease": true,
+  "fists": {
+   "left": {
+    "x": 100,
+    "y": 0
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 86.5,
+    "y": 2.7
+   }
+  },
+  "casingParticles": [
+   {
+    "frame": "casing_762x54mmR",
+    "position": {
+     "x": 4,
+     "y": 0.6
+    },
+    "ejectionDelay": 700
+   }
+  ],
+  "gasParticles": {
+   "amount": 3,
+   "spread": 30,
+   "minSize": 0.3,
+   "maxSize": 0.5,
+   "minLife": 1000,
+   "maxLife": 3000,
+   "minSpeed": 7,
+   "maxSpeed": 14
+  },
+  "ballistics": {
+   "damage": 70,
+   "obstacleMultiplier": 1,
+   "speed": 0.33,
+   "range": 250,
+   "tracer": {
+    "width": 1.4,
+    "length": 2.5
+   }
+  }
+ },
+ {
+  "idString": "tango_51",
+  "name": "Tango 51",
+  "defType": 9,
+  "tier": 1,
+  "ammoType": "762mm",
+  "ammoSpawnAmount": 20,
+  "spawnScope": "8x_scope",
+  "capacity": 5,
+  "extendedCapacity": 10,
+  "reloadTime": 2.6,
+  "fireDelay": 900,
+  "switchDelay": 900,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.4,
+  "recoilDuration": 1000,
+  "fireMode": 0,
+  "shotSpread": 0.3,
+  "moveSpread": 0.6,
+  "length": 8.85,
+  "shootOnRelease": true,
+  "fists": {
+   "left": {
+    "x": 106,
+    "y": -1
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 87,
+    "y": 3
+   }
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 4,
+     "y": 0.6
+    },
+    "ejectionDelay": 450
+   }
+  ],
+  "gasParticles": {
+   "amount": 3,
+   "spread": 30,
+   "minSize": 0.3,
+   "maxSize": 0.5,
+   "minLife": 1000,
+   "maxLife": 3000,
+   "minSpeed": 7,
+   "maxSpeed": 14
+  },
+  "ballistics": {
+   "damage": 79,
+   "obstacleMultiplier": 1,
+   "speed": 0.4,
+   "range": 280,
+   "tracer": {
+    "width": 1.6,
+    "length": 3.5
+   }
+  }
+ },
+ {
+  "idString": "cz600",
+  "name": "CZ-600",
+  "defType": 9,
+  "tier": 2,
+  "ammoType": "556mm",
+  "ammoSpawnAmount": 20,
+  "capacity": 5,
+  "extendedCapacity": 10,
+  "reloadTime": 2.2,
+  "fireDelay": 600,
+  "switchDelay": 600,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.75,
+  "recoilDuration": 750,
+  "fireMode": 0,
+  "shotSpread": 0.75,
+  "moveSpread": 1.25,
+  "length": 8.25,
+  "shootOnRelease": true,
+  "fists": {
+   "left": {
+    "x": 105,
+    "y": -3
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 85,
+    "y": 3.5
+   }
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 3.7,
+     "y": 0.4
+    },
+    "ejectionDelay": 250
+   }
+  ],
+  "gasParticles": {
+   "amount": 3,
+   "spread": 30,
+   "minSize": 0.3,
+   "maxSize": 0.5,
+   "minLife": 1000,
+   "maxLife": 3000,
+   "minSpeed": 7,
+   "maxSpeed": 14
+  },
+  "ballistics": {
+   "damage": 55,
+   "obstacleMultiplier": 1,
+   "speed": 0.3,
+   "range": 250,
+   "tracer": {
+    "width": 1.3,
+    "length": 2.4
+   }
+  }
+ },
+ {
+  "idString": "l115a1",
+  "name": "L115A1",
+  "defType": 9,
+  "tier": 0,
+  "ammoType": "338lap",
+  "ammoSpawnAmount": 12,
+  "spawnScope": "16x_scope",
+  "fireDelay": 1500,
+  "switchDelay": 900,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.4,
+  "recoilDuration": 1600,
+  "fireMode": 0,
+  "shotSpread": 0.2,
+  "moveSpread": 0.4,
+  "shootOnRelease": true,
+  "length": 10.6,
+  "casingParticles": [
+   {
+    "position": {
+     "x": 4,
+     "y": 0.2
+    },
+    "ejectionDelay": 500
+   }
+  ],
+  "fists": {
+   "left": {
+    "x": 110,
+    "y": 0
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 110,
+    "y": 3
+   }
+  },
+  "gasParticles": {
+   "amount": 3,
+   "spread": 30,
+   "minSize": 0.3,
+   "maxSize": 0.5,
+   "minLife": 1000,
+   "maxLife": 3000,
+   "minSpeed": 7,
+   "maxSpeed": 14
+  },
+  "capacity": 3,
+  "extendedCapacity": 5,
+  "reloadTime": 3.8,
+  "ballistics": {
+   "damage": 150,
+   "obstacleMultiplier": 1,
+   "speed": 0.5,
+   "tracer": {
+    "width": 2.5,
+    "length": 4
+   },
+   "range": 300
+  }
+ },
+ {
+  "idString": "rgs",
+  "name": "RG Scout",
+  "defType": 9,
+  "tier": 1,
+  "ammoType": "556mm",
+  "ammoSpawnAmount": 30,
+  "spawnScope": "4x_scope",
+  "capacity": 10,
+  "extendedCapacity": 15,
+  "reloadTime": 2.6,
+  "fireDelay": 600,
+  "switchDelay": 600,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.75,
+  "recoilDuration": 600,
+  "fireMode": 0,
+  "shotSpread": 0.5,
+  "moveSpread": 2,
+  "length": 8.75,
+  "shootOnRelease": true,
+  "fists": {
+   "left": {
+    "x": 105,
+    "y": -1
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 85,
+    "y": 3
+   }
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 4,
+     "y": 0.4
+    },
+    "ejectionDelay": 250
+   }
+  ],
+  "gasParticles": {
+   "amount": 3,
+   "spread": 30,
+   "minSize": 0.3,
+   "maxSize": 0.5,
+   "minLife": 1000,
+   "maxLife": 3000,
+   "minSpeed": 7,
+   "maxSpeed": 14
+  },
+  "ballistics": {
+   "damage": 65,
+   "obstacleMultiplier": 1,
+   "speed": 0.33,
+   "range": 270,
+   "tracer": {
+    "width": 1.3,
+    "length": 2.4
+   },
+   "lastShotFX": true
+  }
+ },
+ {
+  "idString": "vks",
+  "name": "VKS Vykhlop",
+  "defType": 9,
+  "tier": 0,
+  "ammoType": "50cal",
+  "ammoSpawnAmount": 25,
+  "spawnScope": "8x_scope",
+  "fireDelay": 800,
+  "switchDelay": 900,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.6,
+  "recoilDuration": 1000,
+  "fireMode": 0,
+  "shotSpread": 1,
+  "moveSpread": 3,
+  "length": 8.95,
+  "fists": {
+   "left": {
+    "x": 90,
+    "y": 3
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 90,
+    "y": 2
+   }
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 3.5,
+     "y": 0.6
+    },
+    "ejectionDelay": 400
+   }
+  ],
+  "gasParticles": {
+   "amount": 3,
+   "spread": 30,
+   "minSize": 0.3,
+   "maxSize": 0.5,
+   "minLife": 1000,
+   "maxLife": 3000,
+   "minSpeed": 7,
+   "maxSpeed": 14
+  },
+  "noMuzzleFlash": true,
+  "capacity": 5,
+  "extendedCapacity": 10,
+  "reloadTime": 3.2,
+  "ballistics": {
+   "damage": 95,
+   "obstacleMultiplier": 1,
+   "speed": 0.27,
+   "range": 180,
+   "tracer": {
+    "width": 2,
+    "length": 2,
+    "opacity": 0.3
+   }
+  }
+ },
+ {
+  "idString": "ulr338",
+  "name": "ULR-338",
+  "defType": 9,
+  "tier": 0,
+  "ammoType": "338lap",
+  "ammoSpawnAmount": 5,
+  "noSwap": true,
+  "spawnScope": "16x_scope",
+  "fireDelay": 2000,
+  "switchDelay": 900,
+  "speedMultiplier": 0.616,
+  "cameraShake": {
+   "duration": 500,
+   "intensity": 20
+  },
+  "recoilMultiplier": 0.65,
+  "recoilDuration": 3200,
+  "fireMode": 0,
+  "shotSpread": 0.1,
+  "moveSpread": 0.7,
+  "shootOnRelease": true,
+  "length": 11.68,
+  "casingParticles": [
+   {
+    "position": {
+     "x": 5,
+     "y": 0.2
+    },
+    "ejectionDelay": 900
+   }
+  ],
+  "fists": {
+   "left": {
+    "x": 90,
+    "y": 1
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 142.5,
+    "y": 0
+   }
+  },
+  "gasParticles": {
+   "amount": 3,
+   "spread": 30,
+   "minSize": 0.3,
+   "maxSize": 0.5,
+   "minLife": 1000,
+   "maxLife": 3000,
+   "minSpeed": 7,
+   "maxSpeed": 14
+  },
+  "capacity": 1,
+  "reloadTime": 4.3,
+  "ballistics": {
+   "damage": 185,
+   "obstacleMultiplier": 1.5,
+   "speed": 0.45,
+   "tracer": {
+    "width": 2.5,
+    "length": 4
+   },
+   "range": 450
+  }
+ },
+ {
+  "idString": "ssg82",
+  "name": "SSG 82",
+  "defType": 9,
+  "tier": 1,
+  "ammoType": "545mm",
+  "ammoSpawnAmount": 20,
+  "spawnScope": "4x_scope",
+  "capacity": 5,
+  "extendedCapacity": 10,
+  "reloadTime": 2.5,
+  "fireDelay": 650,
+  "switchDelay": 700,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.75,
+  "recoilDuration": 700,
+  "fireMode": 0,
+  "shotSpread": 0.65,
+  "moveSpread": 1.1,
+  "length": 8.6,
+  "shootOnRelease": true,
+  "fists": {
+   "left": {
+    "x": 100,
+    "y": -4
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 85,
+    "y": 3.5
+   }
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 3.7,
+     "y": 0.4
+    },
+    "ejectionDelay": 250
+   }
+  ],
+  "gasParticles": {
+   "amount": 3,
+   "spread": 30,
+   "minSize": 0.3,
+   "maxSize": 0.5,
+   "minLife": 1000,
+   "maxLife": 3000,
+   "minSpeed": 7,
+   "maxSpeed": 14
+  },
+  "ballistics": {
+   "damage": 65,
+   "obstacleMultiplier": 1,
+   "speed": 0.45,
+   "range": 275,
+   "tracer": {
+    "width": 1.3,
+    "length": 2.5
+   }
+  }
+ },
+ {
+  "idString": "vss",
+  "name": "VSS Vintorez",
+  "defType": 9,
+  "tier": 2,
+  "ammoType": "9mm",
+  "ammoSpawnAmount": 60,
+  "capacity": 20,
+  "extendedCapacity": 30,
+  "reloadTime": 2.15,
+  "fireDelay": 140,
+  "switchDelay": 400,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.7,
+  "recoilDuration": 140,
+  "fireMode": 0,
+  "shotSpread": 2,
+  "moveSpread": 3.5,
+  "length": 7.2,
+  "fists": {
+   "left": {
+    "x": 92,
+    "y": -2
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 82,
+    "y": 0
+   }
+  },
+  "casingParticles": [
+   {
+    "frame": "casing_9x39mm",
+    "position": {
+     "x": 3.7,
+     "y": 0.5
+    }
+   }
+  ],
+  "noMuzzleFlash": true,
+  "ballistics": {
+   "damage": 30,
+   "obstacleMultiplier": 1.5,
+   "speed": 0.25,
+   "range": 160,
+   "tracer": {
+    "opacity": 0.15,
+    "length": 1.5
+   }
+  }
+ },
+ {
+  "idString": "sr25",
+  "name": "SR-25",
+  "defType": 9,
+  "tier": 2,
+  "ammoType": "762mm",
+  "ammoSpawnAmount": 80,
+  "capacity": 20,
+  "extendedCapacity": 30,
+  "reloadTime": 2.5,
+  "fireDelay": 200,
+  "switchDelay": 400,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.7,
+  "recoilDuration": 200,
+  "fireMode": 0,
+  "shotSpread": 1,
+  "moveSpread": 3.5,
+  "length": 7.85,
+  "fists": {
+   "left": {
+    "x": 110,
+    "y": 0
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 78,
+    "y": 3
+   }
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 3.6,
+     "y": 0.4
+    }
+   }
+  ],
+  "gasParticles": {
+   "amount": 3,
+   "spread": 30,
+   "minSize": 0.3,
+   "maxSize": 0.5,
+   "minLife": 1000,
+   "maxLife": 3000,
+   "minSpeed": 7,
+   "maxSpeed": 14
+  },
+  "ballistics": {
+   "damage": 33,
+   "obstacleMultiplier": 1.5,
+   "speed": 0.3,
+   "range": 230,
+   "tracer": {
+    "length": 1.5
+   }
+  }
+ },
+ {
+  "idString": "mini14",
+  "name": "Mini-14",
+  "defType": 9,
+  "tier": 2,
+  "ammoType": "556mm",
+  "ammoSpawnAmount": 80,
+  "capacity": 20,
+  "extendedCapacity": 30,
+  "reloadTime": 2.4,
+  "fireDelay": 155,
+  "switchDelay": 400,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.8,
+  "recoilDuration": 155,
+  "fireMode": 0,
+  "shotSpread": 2,
+  "moveSpread": 5,
+  "length": 7.6,
+  "fists": {
+   "left": {
+    "x": 88,
+    "y": -2
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 80,
+    "y": 2
+   }
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 5,
+     "y": 0.5
+    },
+    "velocity": {
+     "y": {
+      "min": 4,
+      "max": 15
+     }
+    }
+   }
+  ],
+  "gasParticles": {
+   "amount": 3,
+   "spread": 30,
+   "minSize": 0.3,
+   "maxSize": 0.5,
+   "minLife": 1000,
+   "maxLife": 3000,
+   "minSpeed": 7,
+   "maxSpeed": 14
+  },
+  "ballistics": {
+   "damage": 25.5,
+   "obstacleMultiplier": 1.5,
+   "speed": 0.3,
+   "range": 230,
+   "tracer": {
+    "length": 1.5
+   }
+  }
+ },
+ {
+  "idString": "m1_garand",
+  "name": "M1 Garand",
+  "defType": 9,
+  "tier": 0,
+  "ammoType": "762mm",
+  "ammoSpawnAmount": 40,
+  "capacity": 8,
+  "reloadTime": 2.1,
+  "fireDelay": 250,
+  "switchDelay": 400,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.75,
+  "recoilDuration": 200,
+  "fireMode": 0,
+  "shotSpread": 1,
+  "moveSpread": 3.5,
+  "length": 8.65,
+  "fists": {
+   "left": {
+    "x": 105,
+    "y": -2
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 90,
+    "y": 2.5
+   }
+  },
+  "casingParticles": [
+   {
+    "frame": "casing_30-06",
+    "position": {
+     "x": 4,
+     "y": 0.5
+    },
+    "velocity": {
+     "y": {
+      "min": 4,
+      "max": 10
+     }
+    }
+   },
+   {
+    "frame": "enbloc",
+    "position": {
+     "x": 4,
+     "y": 0.5
+    },
+    "velocity": {
+     "x": {
+      "min": 1,
+      "max": 3,
+      "randomSign": true
+     },
+     "y": {
+      "min": 2,
+      "max": 5,
+      "randomSign": true
+     }
+    },
+    "on": "reload"
+   }
+  ],
+  "gasParticles": {
+   "amount": 3,
+   "spread": 30,
+   "minSize": 0.3,
+   "maxSize": 0.5,
+   "minLife": 1000,
+   "maxLife": 3000,
+   "minSpeed": 7,
+   "maxSpeed": 14
+  },
+  "ballistics": {
+   "damage": 48,
+   "obstacleMultiplier": 1,
+   "speed": 0.35,
+   "range": 230,
+   "tracer": {
+    "length": 2,
+    "width": 1.5
+   },
+   "lastShotFX": true
+  }
+ },
+ {
+  "idString": "model_89",
+  "name": "Model 89",
+  "defType": 9,
+  "tier": 1,
+  "ammoType": "50cal",
+  "ammoSpawnAmount": 28,
+  "capacity": 7,
+  "extendedCapacity": 10,
+  "reloadTime": 0.4,
+  "shotsPerReload": 1,
+  "fireDelay": 350,
+  "switchDelay": 400,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.7,
+  "recoilDuration": 300,
+  "fireMode": 0,
+  "shotSpread": 1,
+  "moveSpread": 4,
+  "length": 7.3,
+  "fists": {
+   "left": {
+    "x": 93,
+    "y": -2
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 77,
+    "y": 0
+   }
+  },
+  "casingParticles": [
+   {
+    "frame": "casing_500sw",
+    "position": {
+     "x": 3,
+     "y": 0.5
+    },
+    "ejectionDelay": 175
+   }
+  ],
+  "gasParticles": {
+   "amount": 3,
+   "spread": 30,
+   "minSize": 0.3,
+   "maxSize": 0.5,
+   "minLife": 1000,
+   "maxLife": 3000,
+   "minSpeed": 7,
+   "maxSpeed": 14
+  },
+  "ballistics": {
+   "damage": 55,
+   "obstacleMultiplier": 1.5,
+   "speed": 0.31,
+   "range": 250,
+   "tracer": {
+    "width": 1.8,
+    "length": 1.5
+   }
+  }
+ },
+ {
+  "idString": "sks",
+  "name": "SKS",
+  "defType": 9,
+  "tier": 3,
+  "ammoType": "762mm",
+  "ammoSpawnAmount": 60,
+  "capacity": 10,
+  "extendedCapacity": 20,
+  "reloadTime": 0.4,
+  "shotsPerReload": 2,
+  "reloadFullOnEmpty": true,
+  "fullReloadTime": 2.4,
+  "fireDelay": 180,
+  "switchDelay": 400,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.8,
+  "recoilDuration": 150,
+  "fireMode": 0,
+  "shotSpread": 3,
+  "moveSpread": 5,
+  "length": 7.9,
+  "fists": {
+   "left": {
+    "x": 95,
+    "y": -3
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 83,
+    "y": 0
+   }
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 4.2,
+     "y": 0.4
+    },
+    "frame": "casing_762x39mm",
+    "velocity": {
+     "y": {
+      "min": 4,
+      "max": 10
+     }
+    }
+   }
+  ],
+  "gasParticles": {
+   "amount": 3,
+   "spread": 30,
+   "minSize": 0.3,
+   "maxSize": 0.5,
+   "minLife": 1000,
+   "maxLife": 3000,
+   "minSpeed": 7,
+   "maxSpeed": 14
+  },
+  "ballistics": {
+   "damage": 23,
+   "obstacleMultiplier": 1.5,
+   "speed": 0.27,
+   "range": 180,
+   "tracer": {
+    "length": 1.2
+   }
+  }
+ },
+ {
+  "idString": "blr",
+  "name": "BLR 556",
+  "defType": 9,
+  "tier": 3,
+  "ammoType": "556mm",
+  "ammoSpawnAmount": 20,
+  "capacity": 5,
+  "extendedCapacity": 10,
+  "reloadTime": 2.1,
+  "fireDelay": 350,
+  "switchDelay": 400,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.8,
+  "recoilDuration": 300,
+  "fireMode": 0,
+  "shotSpread": 2,
+  "moveSpread": 5,
+  "length": 7.55,
+  "fists": {
+   "left": {
+    "x": 95,
+    "y": -3
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 75,
+    "y": 0
+   }
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 4.2,
+     "y": 0.4
+    }
+   }
+  ],
+  "gasParticles": {
+   "amount": 3,
+   "spread": 30,
+   "minSize": 0.3,
+   "maxSize": 0.5,
+   "minLife": 1000,
+   "maxLife": 3000,
+   "minSpeed": 7,
+   "maxSpeed": 14
+  },
+  "ballistics": {
+   "damage": 45,
+   "obstacleMultiplier": 1,
+   "speed": 0.32,
+   "range": 200,
+   "tracer": {
+    "width": 1.5,
+    "length": 1.3
+   }
+  }
+ },
+ {
+  "idString": "mk18",
+  "name": "Mk-18 Mjölnir",
+  "defType": 9,
+  "tier": 0,
+  "ammoType": "338lap",
+  "ammoSpawnAmount": 20,
+  "spawnScope": "4x_scope",
+  "fireDelay": 450,
+  "switchDelay": 700,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.65,
+  "recoilDuration": 500,
+  "fsaReset": 700,
+  "fireMode": 0,
+  "shotSpread": 1,
+  "moveSpread": 4,
+  "length": 9.65,
+  "casingParticles": [
+   {
+    "position": {
+     "x": 4,
+     "y": 0.3
+    }
+   }
+  ],
+  "fists": {
+   "left": {
+    "x": 120,
+    "y": 0
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 100,
+    "y": 2
+   }
+  },
+  "gasParticles": {
+   "amount": 3,
+   "spread": 30,
+   "minSize": 0.3,
+   "maxSize": 0.5,
+   "minLife": 1000,
+   "maxLife": 3000,
+   "minSpeed": 7,
+   "maxSpeed": 14
+  },
+  "capacity": 5,
+  "extendedCapacity": 10,
+  "reloadTime": 3.8,
+  "ballistics": {
+   "damage": 90,
+   "obstacleMultiplier": 1.5,
+   "speed": 0.4,
+   "tracer": {
+    "width": 1.8,
+    "length": 3
+   },
+   "range": 250
+  }
+ },
+ {
+  "idString": "mk14",
+  "name": "Mk 14 EBR",
+  "defType": 9,
+  "tier": 0,
+  "ammoType": "762mm",
+  "ammoSpawnAmount": 20,
+  "capacity": 10,
+  "extendedCapacity": 20,
+  "reloadTime": 2.5,
+  "fireDelay": 130,
+  "switchDelay": 500,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.7,
+  "recoilDuration": 150,
+  "fireMode": 2,
+  "shotSpread": 1.5,
+  "moveSpread": 5,
+  "length": 9.3,
+  "fists": {
+   "left": {
+    "x": 100,
+    "y": -8
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 90,
+    "y": 1.5
+   }
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 3.6,
+     "y": 0.4
+    }
+   }
+  ],
+  "noMuzzleFlash": true,
+  "ballistics": {
+   "damage": 25,
+   "obstacleMultiplier": 1.5,
+   "speed": 0.35,
+   "range": 200,
+   "tracer": {
+    "length": 1.4,
+    "opacity": 0.15
+   }
+  }
+ },
+ {
+  "idString": "m202",
+  "name": "M202-F",
+  "defType": 9,
+  "fireMode": 2,
+  "tier": 0,
+  "ammoType": "plumpkin_ammo",
+  "ammoSpawnAmount": 0,
+  "capacity": 4,
+  "reloadTime": 6.3,
+  "shootOnRelease": true,
+  "noSwap": true,
+  "fireDelay": 850,
+  "switchDelay": 900,
+  "noMuzzleFlash": true,
+  "speedMultiplier": 0.4356,
+  "recoilMultiplier": 0.01,
+  "recoilDuration": 0,
+  "bulletOffset": 3,
+  "bulletOffsets": [
+   2.2,
+   3.95,
+   2.2,
+   3.95
+  ],
+  "shotSpread": 0,
+  "moveSpread": 0,
+  "length": 7.35,
+  "fists": {
+   "left": {
+    "x": 119,
+    "y": 28
+   },
+   "right": {
+    "x": 65,
+    "y": 87
+   },
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 29.7,
+    "y": 53.5
+   },
+   "zIndex": 4
+  },
+  "gasParticles": {
+   "spread": 360,
+   "amount": 75,
+   "minLife": 7500,
+   "maxLife": 20000,
+   "minSpeed": 3,
+   "maxSpeed": 7,
+   "minSize": 0.4,
+   "maxSize": 0.6
+  },
+  "ballistics": {
+   "damage": 20,
+   "obstacleMultiplier": 1,
+   "speed": 0.15,
+   "range": 135,
+   "onHitExplosion": "m202_explosion",
+   "explodeOnImpact": true,
+   "tracer": {
+    "image": "baby_plumpkin_trail",
+    "spinSpeed": 0.075
+   },
+   "trail": {
+    "frame": "small_gas",
+    "interval": 5,
+    "amount": 3,
+    "tint": 7368816,
+    "alpha": {
+     "min": 0.6,
+     "max": 0.85
+    },
+    "scale": {
+     "min": 0.1,
+     "max": 0.2
+    },
+    "spreadSpeed": {
+     "min": 1,
+     "max": 3
+    },
+    "lifetime": {
+     "min": 1500,
+     "max": 3000
+    }
+   },
+   "ignoreCoolerGraphics": true,
+   "infection": 100
+  },
+  "cameraShake": {
+   "duration": 150,
+   "intensity": 12.5
+  },
+  "backblast": {
+   "length": 7,
+   "min": 9,
+   "max": 12,
+   "particlesAmount": 32,
+   "duration": 800,
+   "scale": {
+    "min": 0.1,
+    "max": 0.5
+   }
+  }
+ },
+ {
+  "idString": "seedshot",
+  "name": "Seedshot",
+  "defType": 9,
+  "tier": 0,
+  "ammoType": "seed",
+  "ammoSpawnAmount": 0,
+  "capacity": 20,
+  "extendedCapacity": 30,
+  "reloadTime": 2.6,
+  "fireDelay": 80,
+  "switchDelay": 400,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.8,
+  "recoilDuration": 200,
+  "fireMode": 2,
+  "shotSpread": 3,
+  "moveSpread": 6.75,
+  "length": 7.9,
+  "fists": {
+   "left": {
+    "x": 115,
+    "y": -6
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 90,
+    "y": 1
+   }
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 4,
+     "y": 0.4
+    }
+   }
+  ],
+  "gasParticles": {
+   "amount": 2,
+   "spread": 30,
+   "minSize": 0.2,
+   "maxSize": 0.3,
+   "minLife": 1000,
+   "maxLife": 2000,
+   "minSpeed": 5,
+   "maxSpeed": 15
+  },
+  "ballistics": {
+   "damage": 2,
+   "obstacleMultiplier": 1.5,
+   "speed": 0.22,
+   "range": 180,
+   "tracer": {
+    "image": "seed_trail",
+    "length": 1.4
+   },
+   "noReflect": true,
+   "onHitProjectile": "proj_seed"
+  },
+  "noSwap": true
+ },
+ {
+  "idString": "vaccinator",
+  "name": "Vaccinator",
+  "defType": 9,
+  "tier": 1,
+  "ammoType": "needle",
+  "ammoSpawnAmount": 0,
+  "fireDelay": 70,
+  "switchDelay": 300,
+  "speedMultiplier": 0.9996799999999999,
+  "recoilMultiplier": 0.88,
+  "recoilDuration": 90,
+  "fireMode": 2,
+  "shotSpread": 2,
+  "moveSpread": 5,
+  "length": 5.9,
+  "fists": {
+   "left": {
+    "x": 40,
+    "y": 0
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "leftZIndex": 4,
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 80,
+    "y": 0
+   }
+  },
+  "inventoryScale": 0.8,
+  "noMuzzleFlash": true,
+  "capacity": 30,
+  "extendedCapacity": 40,
+  "reloadTime": 2,
+  "ballistics": {
+   "damage": 11,
+   "teammateHeal": 2,
+   "obstacleMultiplier": 1,
+   "speed": 0.18,
+   "range": 70,
+   "tracer": {
+    "image": "needle_trail",
+    "length": 1.4
+   },
+   "enemySpeedMultiplier": {
+    "duration": 1250,
+    "multiplier": 0.9
+   }
+  },
+  "noSwap": true
+ },
+ {
+  "idString": "firework_launcher",
+  "name": "Firework Launcher",
+  "defType": 9,
+  "tier": 0,
+  "ammoType": "firework_rocket",
+  "ammoSpawnAmount": 9,
+  "capacity": 3,
+  "extendedCapacity": 5,
+  "reloadTime": 1.25,
+  "shotsPerReload": 1,
+  "shootOnRelease": true,
+  "fireDelay": 1250,
+  "switchDelay": 900,
+  "noMuzzleFlash": true,
+  "speedMultiplier": 0.6221599999999999,
+  "recoilMultiplier": 0.5,
+  "recoilDuration": 925,
+  "fireMode": 0,
+  "bulletOffset": 2.7,
+  "shotSpread": 5,
+  "moveSpread": 14,
+  "length": 5.65,
+  "fists": {
+   "left": {
+    "x": 70,
+    "y": 40
+   },
+   "right": {
+    "x": 20,
+    "y": 55
+   },
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 29.7,
+    "y": 53.5
+   },
+   "zIndex": 4
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 0.5,
+     "y": 3
+    },
+    "ejectionDelay": 800
+   }
+  ],
+  "gasParticles": {
+   "spread": 360,
+   "amount": 50,
+   "minLife": 5000,
+   "maxLife": 10000,
+   "minSpeed": 2,
+   "maxSpeed": 5,
+   "minSize": 0.3,
+   "maxSize": 0.5
+  },
+  "ballistics": {
+   "damage": 20,
+   "obstacleMultiplier": 1,
+   "speed": 0.15,
+   "range": 120,
+   "onHitExplosion": "firework_launcher_explosion",
+   "explodeOnImpact": true,
+   "tracer": {
+    "image": "firework_rocket_trail"
+   },
+   "trail": {
+    "frame": "small_gas",
+    "interval": 17,
+    "amount": 5,
+    "tint": -1,
+    "alpha": {
+     "min": 0.4,
+     "max": 0.8
+    },
+    "scale": {
+     "min": 0.1,
+     "max": 0.2
+    },
+    "spreadSpeed": {
+     "min": 1,
+     "max": 3
+    },
+    "lifetime": {
+     "min": 2500,
+     "max": 5000
+    }
+   }
+  },
+  "noSwap": true
+ },
+ {
+  "idString": "aged_seedshot",
+  "name": "booo very scary",
+  "defType": 9,
+  "tier": 1,
+  "killfeedFrame": "seedshot",
+  "translationString": "seedshot",
+  "lootAndKillfeedTranslationString": true,
+  "ammoType": "seed",
+  "ammoSpawnAmount": 0,
+  "capacity": 12,
+  "extendedCapacity": 24,
+  "reloadTime": 3,
+  "fireDelay": 110,
+  "switchDelay": 370,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.75,
+  "recoilDuration": 205,
+  "fireMode": 2,
+  "shotSpread": 1.15,
+  "moveSpread": 5.58,
+  "length": 7.9,
+  "fists": {
+   "left": {
+    "x": 115,
+    "y": -6
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "cycle": {
+   "delay": 120,
+   "shotsRequired": 9
+  },
+  "image": {
+   "position": {
+    "x": 90,
+    "y": 1
+   }
+  },
+  "gasParticles": {
+   "amount": 2,
+   "spread": 30,
+   "minSize": 0.2,
+   "maxSize": 0.3,
+   "minLife": 1000,
+   "maxLife": 2000,
+   "minSpeed": 5,
+   "maxSpeed": 15
+  },
+  "ballistics": {
+   "damage": 8,
+   "obstacleMultiplier": 1.65,
+   "speed": 0.245,
+   "range": 180,
+   "tracer": {
+    "image": "seed_trail",
+    "length": 1.4
+   },
+   "noReflect": true,
+   "onHitProjectile": "proj_seed"
+  },
+  "noSwap": true
+ },
+ {
+  "idString": "icicle_bow",
+  "name": "Icicle Bow",
+  "defType": 9,
+  "tier": 0,
+  "ammoType": "icicle",
+  "ammoSpawnAmount": 0,
+  "fireDelay": 150,
+  "switchDelay": 420,
+  "speedMultiplier": 0.792,
+  "recoilMultiplier": 0.9,
+  "recoilDuration": 200,
+  "fireMode": 0,
+  "shotSpread": 0.3,
+  "moveSpread": 1,
+  "noMuzzleFlash": true,
+  "length": 7,
+  "fists": {
+   "left": {
+    "x": 100,
+    "y": 3
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 80,
+    "y": 0
+   },
+   "unloadedWorldImage": true
+  },
+  "capacity": 1,
+  "reloadTime": 2.95,
+  "ballistics": {
+   "damage": 75,
+   "obstacleMultiplier": 0.5,
+   "speed": 0.39,
+   "range": 275,
+   "tracer": {
+    "image": "icicle_trail",
+    "length": 1.4
+   },
+   "noReflect": true
+  }
+ },
+ {
+  "idString": "g17_scoped",
+  "name": "G17 (scoped)",
+  "defType": 9,
+  "tier": 3,
+  "noSwap": true,
+  "devItem": true,
+  "ammoType": "bb",
+  "ammoSpawnAmount": 0,
+  "fireDelay": 35,
+  "switchDelay": 250,
+  "speedMultiplier": 1.4344,
+  "recoilMultiplier": 0.99,
+  "recoilDuration": 10,
+  "fireMode": 2,
+  "shotSpread": 0.5,
+  "moveSpread": 5,
+  "length": 6.7,
+  "fists": {
+   "left": {
+    "x": 40,
+    "y": 0
+   },
+   "right": {
+    "x": 40,
+    "y": 0
+   },
+   "leftZIndex": 4,
+   "rightZIndex": 4,
+   "animationDuration": 80
+  },
+  "noMuzzleFlash": true,
+  "image": {
+   "position": {
+    "x": 80,
+    "y": 1
+   }
+  },
+  "capacity": 100,
+  "extendedCapacity": 250,
+  "reloadTime": 1.5,
+  "ballistics": {
+   "damage": 2,
+   "obstacleMultiplier": 0.5,
+   "speed": 0.1,
+   "range": 70,
+   "tracer": {
+    "width": 0.7,
+    "opacity": 0.85,
+    "color": 16744448,
+    "saturatedColor": 16103485
+   }
+  }
+ },
+ {
+  "idString": "death_ray",
+  "name": "Death Ray",
+  "defType": 9,
+  "tier": 0,
+  "ammoType": "power_cell",
+  "ammoSpawnAmount": 0,
+  "noSwap": true,
+  "devItem": true,
+  "capacity": 1,
+  "reloadTime": 1.4,
+  "fireDelay": 40,
+  "switchDelay": 500,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.8,
+  "recoilDuration": 100,
+  "fireMode": 2,
+  "shotSpread": 0.15,
+  "moveSpread": 0.1,
+  "killstreak": true,
+  "length": 8.4,
+  "fists": {
+   "left": {
+    "x": 130,
+    "y": -3
+   },
+   "right": {
+    "x": 60,
+    "y": 0
+   },
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 87,
+    "y": 1
+   }
+  },
+  "noMuzzleFlash": true,
+  "casingParticles": [
+   {
+    "position": {
+     "x": 4.5,
+     "y": 0.6
+    },
+    "on": "reload"
+   }
+  ],
+  "ballistics": {
+   "damage": 800,
+   "obstacleMultiplier": 2,
+   "speed": 4,
+   "range": 800,
+   "tracer": {
+    "image": "power_cell_trail",
+    "length": 10
+   }
+  }
+ },
+ {
+  "idString": "revitalizer",
+  "name": "Revitalizer",
+  "defType": 9,
+  "tier": 1,
+  "noSwap": true,
+  "devItem": true,
+  "killstreak": true,
+  "consistentPatterning": true,
+  "ammoType": "12g",
+  "ammoSpawnAmount": 15,
+  "capacity": 5,
+  "extendedCapacity": 8,
+  "reloadTime": 0.75,
+  "fireDelay": 900,
+  "switchDelay": 900,
+  "speedMultiplier": 0.88,
+  "recoilMultiplier": 0.5,
+  "recoilDuration": 550,
+  "fireMode": 0,
+  "shotSpread": 11,
+  "moveSpread": 14,
+  "bulletCount": 10,
+  "length": 6.88,
+  "fists": {
+   "left": {
+    "x": 112,
+    "y": -3
+   },
+   "right": {
+    "x": 45,
+    "y": 0
+   },
+   "rightZIndex": 4,
+   "animationDuration": 100
+  },
+  "image": {
+   "position": {
+    "x": 78,
+    "y": 0
+   }
+  },
+  "casingParticles": [
+   {
+    "position": {
+     "x": 4,
+     "y": 0.6
+    },
+    "ejectionDelay": 450,
+    "velocity": {
+     "y": {
+      "min": 2,
+      "max": 5,
+      "randomSign": true
+     }
+    }
+   }
+  ],
+  "gasParticles": {
+   "amount": 12,
+   "spread": 60,
+   "minSize": 0.3,
+   "maxSize": 0.5,
+   "minLife": 2000,
+   "maxLife": 5000,
+   "minSpeed": 5,
+   "maxSpeed": 10
+  },
+  "shotsPerReload": 1,
+  "ballistics": {
+   "damage": 10,
+   "obstacleMultiplier": 1,
+   "speed": 0.16,
+   "range": 48,
+   "tracer": {
+    "length": 0.7
+   }
+  },
+  "wearerAttributes": {
+   "passive": {
+    "maxHealth": 0.51,
+    "maxAdrenaline": 0.8
+   },
+   "on": {
+    "kill": [
+     {
+      "limit": 5,
+      "maxHealth": 1.488,
+      "maxAdrenaline": 1.201,
+      "minAdrenaline": 20,
+      "speedBoost": 1.02
+     },
+     {
+      "healthRestored": 230,
+      "adrenalineRestored": 30
+     }
+    ],
+    "damageDealt": [
+     {
+      "healthRestored": 2,
+      "adrenalineRestored": 1.5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "idString": "12g",
+  "name": "12 gauge",
+  "defType": 0,
+  "maxStackSize": 20,
+  "minDropAmount": 3,
+  "characteristicColor": {
+   "hue": 0,
+   "saturation": 100,
+   "lightness": 89
+  },
+  "defaultCasingFrame": "casing_12ga_275in"
+ },
+ {
+  "idString": "556mm",
+  "name": "5.56mm",
+  "defType": 0,
+  "maxStackSize": 60,
+  "minDropAmount": 5,
+  "characteristicColor": {
+   "hue": 120,
+   "saturation": 100,
+   "lightness": 75
+  },
+  "defaultCasingFrame": "casing_556x45mm"
+ },
+ {
+  "idString": "762mm",
+  "name": "7.62mm",
+  "defType": 0,
+  "maxStackSize": 60,
+  "minDropAmount": 5,
+  "characteristicColor": {
+   "hue": 210,
+   "saturation": 100,
+   "lightness": 65
+  },
+  "defaultCasingFrame": "casing_762x51mm"
+ },
+ {
+  "idString": "9mm",
+  "name": "9mm",
+  "defType": 0,
+  "maxStackSize": 90,
+  "minDropAmount": 5,
+  "characteristicColor": {
+   "hue": 48,
+   "saturation": 100,
+   "lightness": 75
+  },
+  "defaultCasingFrame": "casing_9x19mm"
+ },
+ {
+  "idString": "50cal",
+  "name": ".50 Cal",
+  "defType": 0,
+  "maxStackSize": 9,
+  "minDropAmount": 3,
+  "characteristicColor": {
+   "hue": 0,
+   "saturation": 0,
+   "lightness": 0
+  },
+  "defaultCasingFrame": "casing_50bmg",
+  "hideUnlessPresent": true
+ },
+ {
+  "idString": "338lap",
+  "name": ".338 Lapua Magnum",
+  "defType": 0,
+  "maxStackSize": 9,
+  "minDropAmount": 3,
+  "characteristicColor": {
+   "hue": 75,
+   "saturation": 100,
+   "lightness": 75
+  },
+  "defaultCasingFrame": "casing_338lap",
+  "hideUnlessPresent": true
+ },
+ {
+  "idString": "545mm",
+  "name": "5.45mm",
+  "defType": 0,
+  "maxStackSize": 60,
+  "minDropAmount": 5,
+  "characteristicColor": {
+   "hue": 23,
+   "saturation": 100,
+   "lightness": 65
+  },
+  "defaultCasingFrame": "casing_545mm",
+  "hideUnlessPresent": true
+ },
+ {
+  "idString": "firework_rocket",
+  "name": "Firework Rocket",
+  "defType": 0,
+  "maxStackSize": 5,
+  "minDropAmount": 1,
+  "characteristicColor": {
+   "hue": 0,
+   "saturation": 55,
+   "lightness": 85
+  },
+  "defaultCasingFrame": "casing_firework_rocket",
+  "hideUnlessPresent": true
+ },
+ {
+  "idString": "seed",
+  "name": "Plumpkin Seed",
+  "defType": 0,
+  "maxStackSize": 0,
+  "minDropAmount": 0,
+  "characteristicColor": {
+   "hue": 37,
+   "saturation": 85,
+   "lightness": 67
+  },
+  "ephemeral": true
+ },
+ {
+  "idString": "needle",
+  "name": "Needle",
+  "defType": 0,
+  "maxStackSize": 0,
+  "minDropAmount": 0,
+  "characteristicColor": {
+   "hue": 305,
+   "saturation": 70,
+   "lightness": 50
+  },
+  "ephemeral": true
+ },
+ {
+  "idString": "plumpkin_ammo",
+  "name": "Plumpkin Ammo",
+  "defType": 0,
+  "maxStackSize": 0,
+  "minDropAmount": 0,
+  "characteristicColor": {
+   "hue": 308,
+   "saturation": 55,
+   "lightness": 10
+  },
+  "ephemeral": true
+ },
+ {
+  "idString": "power_cell",
+  "name": "P.O.W.E.R. cell",
+  "defType": 0,
+  "maxStackSize": 10,
+  "minDropAmount": 1,
+  "characteristicColor": {
+   "hue": 190,
+   "saturation": 100,
+   "lightness": 85
+  },
+  "defaultCasingFrame": "casing_power_cell",
+  "ephemeral": true
+ },
+ {
+  "idString": "bb",
+  "name": "6mm BB",
+  "defType": 0,
+  "maxStackSize": 240,
+  "minDropAmount": 1,
+  "characteristicColor": {
+   "hue": 0,
+   "saturation": 0,
+   "lightness": 75
+  },
+  "ephemeral": true
+ },
+ {
+  "idString": "icicle",
+  "name": "Icicle",
+  "defType": 0,
+  "maxStackSize": 0,
+  "minDropAmount": 0,
+  "characteristicColor": {
+   "hue": 200,
+   "saturation": 50,
+   "lightness": 65
+  },
+  "ephemeral": true
+ },
+ {
+  "idString": "fists",
+  "name": "Fists",
+  "defType": 13,
+  "tier": 4,
+  "damage": 20,
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 1,
+  "iceMultiplier": 0.01,
+  "radius": 1.5,
+  "offset": {
+   "x": 2.5,
+   "y": 0
+  },
+  "cooldown": 250,
+  "noDrop": true,
+  "fists": {
+   "animationDuration": 125,
+   "randomFist": true,
+   "left": {
+    "x": 38,
+    "y": -35
+   },
+   "right": {
+    "x": 38,
+    "y": 35
+   }
+  },
+  "animation": [
+   {
+    "duration": 125,
+    "fists": {
+     "left": {
+      "x": 75,
+      "y": -10
+     },
+     "right": {
+      "x": 75,
+      "y": 10
+     }
+    }
+   },
+   {
+    "duration": 125,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 38,
+      "y": 35
+     }
+    }
+   }
+  ]
+ },
+ {
+  "idString": "baseball_bat",
+  "name": "Baseball Bat",
+  "defType": 13,
+  "tier": 3,
+  "swingSound": "heavy_swing",
+  "damage": 34,
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 1.5,
+  "radius": 4,
+  "offset": {
+   "x": 3.8,
+   "y": 2.2
+  },
+  "cooldown": 450,
+  "maxTargets": {
+   "$number": "Infinity"
+  },
+  "fists": {
+   "animationDuration": 150,
+   "left": {
+    "x": 55,
+    "y": -15
+   },
+   "right": {
+    "x": 45,
+    "y": 0
+   }
+  },
+  "animation": [
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 28,
+      "y": -15
+     },
+     "right": {
+      "x": 50,
+      "y": -15
+     }
+    },
+    "image": {
+     "position": {
+      "x": 115,
+      "y": -14
+     },
+     "angle": 45
+    }
+   },
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 55,
+      "y": -15
+     },
+     "right": {
+      "x": 45,
+      "y": 0
+     }
+    },
+    "image": {
+     "position": {
+      "x": 35,
+      "y": 45
+     },
+     "angle": 155
+    }
+   }
+  ],
+  "image": {
+   "position": {
+    "x": 35,
+    "y": 45
+   },
+   "angle": 155,
+   "lootScale": 0.55
+  }
+ },
+ {
+  "idString": "hatchet",
+  "name": "Hatchet",
+  "defType": 13,
+  "tier": 2,
+  "damage": 40,
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 2,
+  "piercingMultiplier": 1.5,
+  "radius": 2,
+  "swingSound": "heavy_swing",
+  "translationString": "hatchet",
+  "switchSound": "hatchet",
+  "killfeedFrame": "hatchet",
+  "offset": {
+   "x": 5.2,
+   "y": -0.5
+  },
+  "cooldown": 420,
+  "hitDelay": 180,
+  "fists": {
+   "animationDuration": 150,
+   "left": {
+    "x": 40,
+    "y": -25
+   },
+   "right": {
+    "x": 40,
+    "y": 15
+   }
+  },
+  "image": {
+   "position": {
+    "x": 42,
+    "y": 20
+   },
+   "angle": 135,
+   "lootScale": 0.6
+  },
+  "animation": [
+   {
+    "duration": 100,
+    "fists": {
+     "left": {
+      "x": 40,
+      "y": 25
+     },
+     "right": {
+      "x": 0,
+      "y": 50
+     }
+    },
+    "image": {
+     "angle": 210,
+     "position": {
+      "x": -10,
+      "y": 45
+     }
+    }
+   },
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 0,
+      "y": -50
+     },
+     "right": {
+      "x": 40,
+      "y": -25
+     }
+    },
+    "image": {
+     "position": {
+      "x": 42,
+      "y": -25
+     },
+     "angle": 65
+    }
+   },
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 40,
+      "y": -25
+     },
+     "right": {
+      "x": 40,
+      "y": 15
+     }
+    },
+    "image": {
+     "position": {
+      "x": 42,
+      "y": 20
+     },
+     "angle": 135
+    }
+   }
+  ]
+ },
+ {
+  "idString": "hatchet_bloodstained",
+  "name": "Hatchet Bloodstained",
+  "defType": 13,
+  "tier": 2,
+  "damage": 40,
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 2,
+  "piercingMultiplier": 1.5,
+  "radius": 2,
+  "swingSound": "heavy_swing",
+  "translationString": "hatchet",
+  "switchSound": "hatchet",
+  "killfeedFrame": "hatchet",
+  "offset": {
+   "x": 5.2,
+   "y": -0.5
+  },
+  "cooldown": 420,
+  "hitDelay": 180,
+  "fists": {
+   "animationDuration": 150,
+   "left": {
+    "x": 40,
+    "y": -25
+   },
+   "right": {
+    "x": 40,
+    "y": 15
+   }
+  },
+  "image": {
+   "position": {
+    "x": 42,
+    "y": 20
+   },
+   "angle": 135,
+   "lootScale": 0.6
+  },
+  "animation": [
+   {
+    "duration": 100,
+    "fists": {
+     "left": {
+      "x": 40,
+      "y": 25
+     },
+     "right": {
+      "x": 0,
+      "y": 50
+     }
+    },
+    "image": {
+     "angle": 210,
+     "position": {
+      "x": -10,
+      "y": 45
+     }
+    }
+   },
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 0,
+      "y": -50
+     },
+     "right": {
+      "x": 40,
+      "y": -25
+     }
+    },
+    "image": {
+     "position": {
+      "x": 42,
+      "y": -25
+     },
+     "angle": 65
+    }
+   },
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 40,
+      "y": -25
+     },
+     "right": {
+      "x": 40,
+      "y": 15
+     }
+    },
+    "image": {
+     "position": {
+      "x": 42,
+      "y": 20
+     },
+     "angle": 135
+    }
+   }
+  ]
+ },
+ {
+  "idString": "fire_hatchet",
+  "name": "Fire Hatchet",
+  "defType": 13,
+  "tier": 1,
+  "damage": 50,
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 2,
+  "piercingMultiplier": 2,
+  "iceMultiplier": 5,
+  "radius": 2.05,
+  "swingSound": "heavy_swing",
+  "offset": {
+   "x": 5.2,
+   "y": -0.5
+  },
+  "cooldown": 420,
+  "hitDelay": 180,
+  "fists": {
+   "animationDuration": 150,
+   "left": {
+    "x": 40,
+    "y": -25
+   },
+   "right": {
+    "x": 40,
+    "y": 15
+   }
+  },
+  "image": {
+   "position": {
+    "x": 42,
+    "y": 20
+   },
+   "angle": 135,
+   "lootScale": 0.7
+  },
+  "animation": [
+   {
+    "duration": 100,
+    "fists": {
+     "left": {
+      "x": 40,
+      "y": 25
+     },
+     "right": {
+      "x": 0,
+      "y": 50
+     }
+    },
+    "image": {
+     "angle": 210,
+     "position": {
+      "x": -10,
+      "y": 45
+     }
+    }
+   },
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 0,
+      "y": -50
+     },
+     "right": {
+      "x": 40,
+      "y": -25
+     }
+    },
+    "image": {
+     "position": {
+      "x": 42,
+      "y": -25
+     },
+     "angle": 65
+    }
+   },
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 40,
+      "y": -25
+     },
+     "right": {
+      "x": 40,
+      "y": 15
+     }
+    },
+    "image": {
+     "position": {
+      "x": 42,
+      "y": 20
+     },
+     "angle": 135
+    }
+   }
+  ]
+ },
+ {
+  "idString": "crowbar",
+  "name": "Crowbar",
+  "defType": 13,
+  "tier": 1,
+  "swingSound": "heavy_swing",
+  "switchSound": "crowbar",
+  "killfeedFrame": "crowbar",
+  "translationString": "crowbar",
+  "damage": 40,
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 2.2,
+  "piercingMultiplier": 2,
+  "radius": 2.58,
+  "offset": {
+   "x": 5.9,
+   "y": 1.7
+  },
+  "cooldown": 560,
+  "fists": {
+   "animationDuration": 200,
+   "left": {
+    "x": 38,
+    "y": -35
+   },
+   "right": {
+    "x": 38,
+    "y": 35
+   }
+  },
+  "image": {
+   "position": {
+    "x": 31,
+    "y": 41
+   },
+   "angle": 190,
+   "lootScale": 0.65
+  },
+  "animation": [
+   {
+    "duration": 200,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 100,
+      "y": 35
+     }
+    },
+    "image": {
+     "position": {
+      "x": 110,
+      "y": 33
+     },
+     "angle": 40
+    }
+   },
+   {
+    "duration": 200,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 38,
+      "y": 35
+     }
+    },
+    "image": {
+     "position": {
+      "x": 31,
+      "y": 41
+     },
+     "angle": 190
+    }
+   }
+  ]
+ },
+ {
+  "idString": "crowbar_rusted",
+  "name": "Crowbar Rusted",
+  "defType": 13,
+  "tier": 1,
+  "swingSound": "heavy_swing",
+  "switchSound": "crowbar",
+  "killfeedFrame": "crowbar",
+  "translationString": "crowbar",
+  "damage": 40,
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 2.2,
+  "piercingMultiplier": 2,
+  "radius": 2.58,
+  "offset": {
+   "x": 5.9,
+   "y": 1.7
+  },
+  "cooldown": 560,
+  "fists": {
+   "animationDuration": 200,
+   "left": {
+    "x": 38,
+    "y": -35
+   },
+   "right": {
+    "x": 38,
+    "y": 35
+   }
+  },
+  "image": {
+   "position": {
+    "x": 31,
+    "y": 41
+   },
+   "angle": 190,
+   "lootScale": 0.65
+  },
+  "animation": [
+   {
+    "duration": 200,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 100,
+      "y": 35
+     }
+    },
+    "image": {
+     "position": {
+      "x": 110,
+      "y": 33
+     },
+     "angle": 40
+    }
+   },
+   {
+    "duration": 200,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 38,
+      "y": 35
+     }
+    },
+    "image": {
+     "position": {
+      "x": 31,
+      "y": 41
+     },
+     "angle": 190
+    }
+   }
+  ]
+ },
+ {
+  "idString": "crowbar_halloween",
+  "name": "Crowbar Halloween",
+  "defType": 13,
+  "tier": 1,
+  "swingSound": "heavy_swing",
+  "switchSound": "crowbar",
+  "killfeedFrame": "crowbar",
+  "translationString": "crowbar",
+  "damage": 40,
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 2.2,
+  "piercingMultiplier": 2,
+  "radius": 2.58,
+  "offset": {
+   "x": 5.9,
+   "y": 1.7
+  },
+  "cooldown": 560,
+  "fists": {
+   "animationDuration": 200,
+   "left": {
+    "x": 38,
+    "y": -35
+   },
+   "right": {
+    "x": 38,
+    "y": 35
+   }
+  },
+  "image": {
+   "position": {
+    "x": 31,
+    "y": 41
+   },
+   "angle": 190,
+   "lootScale": 0.65
+  },
+  "animation": [
+   {
+    "duration": 200,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 100,
+      "y": 35
+     }
+    },
+    "image": {
+     "position": {
+      "x": 110,
+      "y": 33
+     },
+     "angle": 40
+    }
+   },
+   {
+    "duration": 200,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 38,
+      "y": 35
+     }
+    },
+    "image": {
+     "position": {
+      "x": 31,
+      "y": 41
+     },
+     "angle": 190
+    }
+   }
+  ]
+ },
+ {
+  "idString": "kbar",
+  "name": "K-bar",
+  "defType": 13,
+  "tier": 3,
+  "swingSound": "soft_swing",
+  "damage": 25,
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 1.25,
+  "radius": 2.7,
+  "iceMultiplier": 0.1,
+  "offset": {
+   "x": 3.1,
+   "y": 0.9
+  },
+  "cooldown": 225,
+  "fists": {
+   "animationDuration": 100,
+   "left": {
+    "x": 38,
+    "y": -35
+   },
+   "right": {
+    "x": 38,
+    "y": 35
+   }
+  },
+  "image": {
+   "position": {
+    "x": 62,
+    "y": 42
+   },
+   "angle": 60,
+   "lootScale": 0.8
+  },
+  "animation": [
+   {
+    "duration": 100,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 70,
+      "y": 20
+     }
+    },
+    "image": {
+     "position": {
+      "x": 90,
+      "y": 8
+     },
+     "angle": 5
+    }
+   },
+   {
+    "duration": 100,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 38,
+      "y": 35
+     }
+    },
+    "image": {
+     "position": {
+      "x": 62,
+      "y": 42
+     },
+     "angle": 60
+    }
+   }
+  ]
+ },
+ {
+  "idString": "sickle",
+  "name": "Sickle",
+  "defType": 13,
+  "tier": 2,
+  "damage": 20,
+  "swingSound": "soft_swing",
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 1.3,
+  "radius": 2.7,
+  "offset": {
+   "x": 4,
+   "y": 0
+  },
+  "cooldown": 160,
+  "attackCooldown": 140,
+  "killfeedFrame": "sickle",
+  "translationString": "sickle",
+  "hitSound": "scythe_hit",
+  "fireMode": 2,
+  "fists": {
+   "animationDuration": 70,
+   "left": {
+    "x": 29,
+    "y": -39
+   },
+   "right": {
+    "x": 44,
+    "y": 35
+   }
+  },
+  "image": {
+   "position": {
+    "x": 42,
+    "y": 66
+   },
+   "angle": 135,
+   "lootScale": 0.85
+  },
+  "animation": [
+   {
+    "duration": 65,
+    "fists": {
+     "left": {
+      "x": 29,
+      "y": -39
+     },
+     "right": {
+      "x": 44,
+      "y": -25
+     }
+    },
+    "image": {
+     "position": {
+      "x": 82,
+      "y": -34
+     },
+     "angle": 30
+    }
+   },
+   {
+    "duration": 85,
+    "fists": {
+     "left": {
+      "x": 29,
+      "y": -39
+     },
+     "right": {
+      "x": 44,
+      "y": 35
+     }
+    },
+    "image": {
+     "position": {
+      "x": 42,
+      "y": 66
+     },
+     "angle": 135
+    }
+   }
+  ]
+ },
+ {
+  "idString": "vaibhav_sickle",
+  "name": "Vaibhav Sickle",
+  "defType": 13,
+  "tier": 2,
+  "damage": 20,
+  "swingSound": "soft_swing",
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 1.3,
+  "radius": 2.7,
+  "offset": {
+   "x": 4,
+   "y": 0
+  },
+  "cooldown": 160,
+  "attackCooldown": 140,
+  "killfeedFrame": "sickle",
+  "translationString": "sickle",
+  "hitSound": "scythe_hit",
+  "fireMode": 2,
+  "fists": {
+   "animationDuration": 70,
+   "left": {
+    "x": 29,
+    "y": -39
+   },
+   "right": {
+    "x": 44,
+    "y": 35
+   }
+  },
+  "image": {
+   "position": {
+    "x": 42,
+    "y": 66
+   },
+   "angle": 135,
+   "lootScale": 0.85
+  },
+  "animation": [
+   {
+    "duration": 65,
+    "fists": {
+     "left": {
+      "x": 29,
+      "y": -39
+     },
+     "right": {
+      "x": 44,
+      "y": -25
+     }
+    },
+    "image": {
+     "position": {
+      "x": 82,
+      "y": -34
+     },
+     "angle": 30
+    }
+   },
+   {
+    "duration": 85,
+    "fists": {
+     "left": {
+      "x": 29,
+      "y": -39
+     },
+     "right": {
+      "x": 44,
+      "y": 35
+     }
+    },
+    "image": {
+     "position": {
+      "x": 42,
+      "y": 66
+     },
+     "angle": 135
+    }
+   }
+  ]
+ },
+ {
+  "idString": "maul",
+  "name": "Maul",
+  "defType": 13,
+  "tier": 0,
+  "maxHardness": 5,
+  "damage": 54,
+  "speedMultiplier": 1,
+  "iceMultiplier": 5,
+  "swingSound": "heavy_swing",
+  "obstacleMultiplier": 2,
+  "stonePiercing": true,
+  "piercingMultiplier": 1,
+  "radius": 2.7,
+  "offset": {
+   "x": 5.4,
+   "y": -0.5
+  },
+  "cooldown": 450,
+  "hitDelay": 180,
+  "fists": {
+   "animationDuration": 150,
+   "left": {
+    "x": 40,
+    "y": -25
+   },
+   "right": {
+    "x": 40,
+    "y": 15
+   }
+  },
+  "image": {
+   "angle": 135,
+   "position": {
+    "x": 40,
+    "y": 20
+   },
+   "lootScale": 0.6
+  },
+  "animation": [
+   {
+    "duration": 100,
+    "fists": {
+     "left": {
+      "x": 40,
+      "y": 25
+     },
+     "right": {
+      "x": 0,
+      "y": 50
+     }
+    },
+    "image": {
+     "angle": 210,
+     "position": {
+      "x": -10,
+      "y": 45
+     }
+    }
+   },
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 0,
+      "y": -50
+     },
+     "right": {
+      "x": 40,
+      "y": -25
+     }
+    },
+    "image": {
+     "angle": 65,
+     "position": {
+      "x": 40,
+      "y": -25
+     }
+    }
+   },
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 40,
+      "y": -25
+     },
+     "right": {
+      "x": 40,
+      "y": 15
+     }
+    },
+    "image": {
+     "angle": 135,
+     "position": {
+      "x": 40,
+      "y": 20
+     }
+    }
+   }
+  ]
+ },
+ {
+  "idString": "steelfang",
+  "name": "Steelfang",
+  "defType": 13,
+  "tier": 0,
+  "devItem": true,
+  "noSwap": true,
+  "damage": 40,
+  "stonePiercing": true,
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 1,
+  "piercingMultiplier": 1,
+  "radius": 2.7,
+  "offset": {
+   "x": 3.1,
+   "y": 0.9
+  },
+  "cooldown": 200,
+  "wearerAttributes": {
+   "passive": {
+    "speedBoost": 1.1
+   }
+  },
+  "fists": {
+   "animationDuration": 150,
+   "left": {
+    "x": 38,
+    "y": -35
+   },
+   "right": {
+    "x": 30,
+    "y": 40
+   }
+  },
+  "image": {
+   "position": {
+    "x": 55,
+    "y": 55
+   },
+   "angle": -120,
+   "lootScale": 0.9
+  },
+  "animation": [
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 35,
+      "y": -40
+     },
+     "right": {
+      "x": 75,
+      "y": -20
+     }
+    },
+    "image": {
+     "angle": -800,
+     "position": {
+      "x": 80,
+      "y": -25
+     }
+    }
+   },
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 30,
+      "y": 40
+     }
+    },
+    "image": {
+     "angle": -120,
+     "position": {
+      "x": 55,
+      "y": 55
+     }
+    }
+   }
+  ]
+ },
+ {
+  "idString": "gas_can",
+  "name": "Gas Can",
+  "defType": 13,
+  "tier": 0,
+  "damage": 22,
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 1,
+  "radius": 1.75,
+  "offset": {
+   "x": 3.1,
+   "y": 0.5
+  },
+  "cooldown": 250,
+  "image": {
+   "position": {
+    "x": 54,
+    "y": 35
+   },
+   "lootScale": 0.8,
+   "separateWorldImage": true
+  },
+  "fists": {
+   "animationDuration": 125,
+   "left": {
+    "x": 38,
+    "y": -35
+   },
+   "right": {
+    "x": 38,
+    "y": 35
+   }
+  },
+  "animation": [
+   {
+    "duration": 125,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 75,
+      "y": 10
+     }
+    },
+    "image": {
+     "angle": 0,
+     "position": {
+      "x": 91,
+      "y": 10
+     }
+    }
+   },
+   {
+    "duration": 125,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 38,
+      "y": 35
+     }
+    },
+    "image": {
+     "angle": 0,
+     "position": {
+      "x": 54,
+      "y": 35
+     }
+    }
+   }
+  ]
+ },
+ {
+  "idString": "heap_sword",
+  "name": "HE-AP sword",
+  "defType": 13,
+  "tier": 0,
+  "devItem": true,
+  "noSwap": true,
+  "damage": 75,
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 2.5,
+  "piercingMultiplier": 1,
+  "killstreak": true,
+  "stonePiercing": true,
+  "radius": 4,
+  "offset": {
+   "x": 5,
+   "y": 0
+  },
+  "cooldown": 300,
+  "maxTargets": {
+   "$number": "Infinity"
+  },
+  "fists": {
+   "animationDuration": 150,
+   "left": {
+    "x": 38,
+    "y": -35
+   },
+   "right": {
+    "x": 38,
+    "y": 35
+   }
+  },
+  "image": {
+   "position": {
+    "x": 102,
+    "y": 35
+   },
+   "angle": 50,
+   "lootScale": 0.6
+  },
+  "animation": [
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 120,
+      "y": 20
+     }
+    },
+    "image": {
+     "angle": -20,
+     "position": {
+      "x": 140,
+      "y": -30
+     }
+    }
+   },
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 38,
+      "y": 35
+     }
+    },
+    "image": {
+     "angle": 50,
+     "position": {
+      "x": 102,
+      "y": 35
+     }
+    }
+   }
+  ]
+ },
+ {
+  "idString": "ice_pick",
+  "name": "Ice Pick",
+  "defType": 13,
+  "tier": 0,
+  "swingSound": "heavy_swing",
+  "damage": 40,
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 1.9,
+  "piercingMultiplier": 1,
+  "iceMultiplier": 5,
+  "radius": 2.8,
+  "offset": {
+   "x": 5.4,
+   "y": -0.5
+  },
+  "cooldown": 350,
+  "hitDelay": 180,
+  "fists": {
+   "animationDuration": 150,
+   "left": {
+    "x": 40,
+    "y": -30
+   },
+   "right": {
+    "x": 40,
+    "y": 10
+   }
+  },
+  "image": {
+   "position": {
+    "x": 47,
+    "y": 25
+   },
+   "angle": 130,
+   "lootScale": 0.6
+  },
+  "animation": [
+   {
+    "duration": 100,
+    "fists": {
+     "left": {
+      "x": 40,
+      "y": 25
+     },
+     "right": {
+      "x": 0,
+      "y": 50
+     }
+    },
+    "image": {
+     "angle": 210,
+     "position": {
+      "x": -10,
+      "y": 45
+     }
+    }
+   },
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 0,
+      "y": -50
+     },
+     "right": {
+      "x": 40,
+      "y": -25
+     }
+    },
+    "image": {
+     "position": {
+      "x": 47,
+      "y": -25
+     },
+     "angle": 65
+    }
+   },
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 40,
+      "y": -30
+     },
+     "right": {
+      "x": 40,
+      "y": 10
+     }
+    },
+    "image": {
+     "position": {
+      "x": 47,
+      "y": 25
+     },
+     "angle": 135
+    }
+   }
+  ]
+ },
+ {
+  "idString": "seax",
+  "name": "Seax",
+  "defType": 13,
+  "tier": 1,
+  "damage": 45,
+  "swingSound": "heavy_swing",
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 1.5,
+  "radius": 2.7,
+  "offset": {
+   "x": 5.4,
+   "y": -0.5
+  },
+  "cooldown": 410,
+  "maxTargets": {
+   "$number": "Infinity"
+  },
+  "fists": {
+   "animationDuration": 150,
+   "left": {
+    "x": 38,
+    "y": -35
+   },
+   "right": {
+    "x": 38,
+    "y": 35
+   }
+  },
+  "image": {
+   "position": {
+    "x": 80,
+    "y": 32
+   },
+   "angle": 35,
+   "lootScale": 0.7
+  },
+  "animation": [
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 95,
+      "y": 20
+     }
+    },
+    "image": {
+     "angle": 0,
+     "position": {
+      "x": 130,
+      "y": -9
+     }
+    }
+   },
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 38,
+      "y": 35
+     }
+    },
+    "image": {
+     "angle": 35,
+     "position": {
+      "x": 80,
+      "y": 32
+     }
+    }
+   }
+  ]
+ },
+ {
+  "idString": "falchion",
+  "name": "Falchion",
+  "defType": 13,
+  "tier": 2,
+  "damage": 41,
+  "swingSound": "falchion_swing",
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 1.1,
+  "radius": 4.1,
+  "maxTargets": {
+   "$number": "Infinity"
+  },
+  "offset": {
+   "x": 7.2,
+   "y": 0.5
+  },
+  "piercingMultiplier": 0.95,
+  "cooldown": 450,
+  "fists": {
+   "animationDuration": 150,
+   "left": {
+    "x": 38,
+    "y": -35
+   },
+   "right": {
+    "x": 43.5,
+    "y": 41.5
+   }
+  },
+  "image": {
+   "position": {
+    "x": 5,
+    "y": 90
+   },
+   "angle": 170,
+   "lootScale": 0.6
+  },
+  "animation": [
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 0,
+      "y": -50
+     },
+     "right": {
+      "x": 43.5,
+      "y": -25
+     }
+    },
+    "image": {
+     "angle": 25,
+     "position": {
+      "x": 108,
+      "y": -25
+     }
+    }
+   },
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 43.5,
+      "y": 41.5
+     }
+    },
+    "image": {
+     "angle": 170,
+     "position": {
+      "x": 5,
+      "y": 90
+     }
+    }
+   }
+  ]
+ },
+ {
+  "idString": "pan",
+  "name": "Pan",
+  "defType": 13,
+  "tier": 0,
+  "damage": 42,
+  "swingSound": "heavy_swing",
+  "hitSound": "pan_hit",
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 1.5,
+  "radius": 2.7,
+  "offset": {
+   "x": 5.5,
+   "y": 2
+  },
+  "cooldown": 500,
+  "reflectiveSurface": {
+   "pointA": {
+    "x": 3.55,
+    "y": -2
+   },
+   "pointB": {
+    "x": 2.6,
+    "y": 0.66
+   }
+  },
+  "onBack": {
+   "angle": 35,
+   "position": {
+    "x": -45,
+    "y": 30
+   },
+   "reflectiveSurface": {
+    "pointA": {
+     "x": -2.83,
+     "y": 0.96
+    },
+    "pointB": {
+     "x": -0.35,
+     "y": 2.62
+    }
+   }
+  },
+  "fists": {
+   "animationDuration": 200,
+   "left": {
+    "x": 38,
+    "y": -35
+   },
+   "right": {
+    "x": 45,
+    "y": 35
+   }
+  },
+  "image": {
+   "separateWorldImage": true,
+   "angle": -70,
+   "position": {
+    "x": 60,
+    "y": 4
+   },
+   "lootScale": 0.9
+  },
+  "animation": [
+   {
+    "duration": 175,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 65,
+      "y": 55
+     }
+    },
+    "image": {
+     "angle": 15,
+     "position": {
+      "x": 105,
+      "y": 65
+     }
+    }
+   },
+   {
+    "duration": 175,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 45,
+      "y": 35
+     }
+    },
+    "image": {
+     "angle": -70,
+     "position": {
+      "x": 60,
+      "y": 4
+     }
+    }
+   }
+  ]
+ },
+ {
+  "idString": "kukri",
+  "name": "Kukri",
+  "defType": 13,
+  "tier": 1,
+  "swingSound": "soft_swing",
+  "hitSound": "kukri_stab",
+  "damage": 40,
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 1,
+  "radius": 2.5,
+  "iceMultiplier": 0.1,
+  "offset": {
+   "x": 4.25,
+   "y": -0.8
+  },
+  "cooldown": 350,
+  "maxTargets": {
+   "$number": "Infinity"
+  },
+  "fists": {
+   "animationDuration": 150,
+   "left": {
+    "x": 38,
+    "y": -35
+   },
+   "right": {
+    "x": 0,
+    "y": 45
+   }
+  },
+  "image": {
+   "position": {
+    "x": 45,
+    "y": 45
+   },
+   "angle": 50,
+   "lootScale": 0.75
+  },
+  "hitDelay": 100,
+  "animation": [
+   {
+    "duration": 100,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": -5,
+      "y": 48
+     }
+    },
+    "image": {
+     "position": {
+      "x": 24,
+      "y": 76
+     },
+     "angle": 95
+    }
+   },
+   {
+    "duration": 95,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 60,
+      "y": 10
+     }
+    },
+    "image": {
+     "position": {
+      "x": 85,
+      "y": -25
+     },
+     "angle": -5
+    }
+   },
+   {
+    "duration": 95,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -35
+     },
+     "right": {
+      "x": 0,
+      "y": 45
+     }
+    },
+    "image": {
+     "position": {
+      "x": 45,
+      "y": 45
+     },
+     "angle": 50
+    }
+   }
+  ]
+ },
+ {
+  "idString": "pipe_wrench",
+  "name": "Pipe Wrench",
+  "defType": 13,
+  "tier": 1,
+  "damage": 36,
+  "obstacleMultiplier": 1.5,
+  "radius": 2.6,
+  "offset": {
+   "x": 4.25,
+   "y": -0.05
+  },
+  "cooldown": 450,
+  "speedMultiplier": 1,
+  "swingSound": "heavy_swing",
+  "fists": {
+   "animationDuration": 200,
+   "left": {
+    "x": 38,
+    "y": -40
+   },
+   "right": {
+    "x": 47,
+    "y": 0
+   }
+  },
+  "image": {
+   "position": {
+    "x": 40,
+    "y": -40
+   },
+   "angle": -60,
+   "lootScale": 0.7
+  },
+  "animation": [
+   {
+    "duration": 200,
+    "fists": {
+     "left": {
+      "x": 48,
+      "y": -33
+     },
+     "right": {
+      "x": 65,
+      "y": 20
+     }
+    },
+    "image": {
+     "position": {
+      "x": 85,
+      "y": 10
+     },
+     "angle": 10
+    }
+   },
+   {
+    "duration": 200,
+    "fists": {
+     "left": {
+      "x": 38,
+      "y": -40
+     },
+     "right": {
+      "x": 47,
+      "y": 0
+     }
+    },
+    "image": {
+     "position": {
+      "x": 40,
+      "y": -40
+     },
+     "angle": -60
+    }
+   }
+  ]
+ },
+ {
+  "idString": "hand_saw",
+  "name": "Hand Saw",
+  "defType": 13,
+  "tier": 1,
+  "damage": 23,
+  "speedMultiplier": 1,
+  "iceMultiplier": 2,
+  "maxTargets": {
+   "$number": "Infinity"
+  },
+  "swingSound": "soft_swing",
+  "killfeedFrame": "hand_saw",
+  "translationString": "hand_saw",
+  "switchSound": "hand_saw",
+  "obstacleMultiplier": 2,
+  "piercingMultiplier": 1.2,
+  "radius": 2.9,
+  "offset": {
+   "x": 6.4,
+   "y": -0.5
+  },
+  "cooldown": 725,
+  "numberOfHits": 2,
+  "hitDelay": 250,
+  "delayBetweenHits": 415,
+  "hitSound": "hand_saw_hit",
+  "fists": {
+   "animationDuration": 150,
+   "left": {
+    "x": 47,
+    "y": -35
+   },
+   "right": {
+    "x": 28,
+    "y": 54
+   }
+  },
+  "image": {
+   "position": {
+    "x": 88,
+    "y": 36
+   },
+   "angle": -145,
+   "lootScale": 0.8
+  },
+  "animation": [
+   {
+    "duration": 130,
+    "fists": {
+     "left": {
+      "x": 47,
+      "y": -35
+     },
+     "right": {
+      "x": 10,
+      "y": 72
+     }
+    },
+    "image": {
+     "angle": -80,
+     "position": {
+      "x": 50,
+      "y": 120
+     }
+    }
+   },
+   {
+    "duration": 160,
+    "fists": {
+     "left": {
+      "x": 47,
+      "y": -35
+     },
+     "right": {
+      "x": 90,
+      "y": 8
+     }
+    },
+    "image": {
+     "angle": -165,
+     "position": {
+      "x": 140,
+      "y": -30
+     }
+    }
+   },
+   {
+    "duration": 175,
+    "fists": {
+     "left": {
+      "x": 47,
+      "y": -35
+     },
+     "right": {
+      "x": 90,
+      "y": 8
+     }
+    }
+   },
+   {
+    "duration": 50,
+    "fists": {
+     "left": {
+      "x": 47,
+      "y": -35
+     },
+     "right": {
+      "x": -16,
+      "y": 70
+     }
+    },
+    "image": {
+     "angle": -145,
+     "position": {
+      "x": 44,
+      "y": 52
+     }
+    }
+   },
+   {
+    "duration": 125,
+    "fists": {
+     "left": {
+      "x": 47,
+      "y": -35
+     },
+     "right": {
+      "x": -16,
+      "y": 70
+     }
+    }
+   },
+   {
+    "duration": 175,
+    "fists": {
+     "left": {
+      "x": 47,
+      "y": -35
+     },
+     "right": {
+      "x": 28,
+      "y": 54
+     }
+    },
+    "image": {
+     "angle": -145,
+     "position": {
+      "x": 88,
+      "y": 36
+     }
+    }
+   }
+  ]
+ },
+ {
+  "idString": "tenon_saw",
+  "name": "Tenon Saw",
+  "defType": 13,
+  "tier": 1,
+  "damage": 23,
+  "speedMultiplier": 1,
+  "iceMultiplier": 2,
+  "maxTargets": {
+   "$number": "Infinity"
+  },
+  "swingSound": "soft_swing",
+  "killfeedFrame": "hand_saw",
+  "translationString": "hand_saw",
+  "switchSound": "hand_saw",
+  "obstacleMultiplier": 2,
+  "piercingMultiplier": 1.2,
+  "radius": 2.9,
+  "offset": {
+   "x": 6.4,
+   "y": -0.5
+  },
+  "cooldown": 725,
+  "numberOfHits": 2,
+  "hitDelay": 250,
+  "delayBetweenHits": 415,
+  "hitSound": "hand_saw_hit",
+  "fists": {
+   "animationDuration": 150,
+   "left": {
+    "x": 47,
+    "y": -35
+   },
+   "right": {
+    "x": 28,
+    "y": 54
+   }
+  },
+  "image": {
+   "position": {
+    "x": 88,
+    "y": 36
+   },
+   "angle": -145,
+   "lootScale": 0.8
+  },
+  "animation": [
+   {
+    "duration": 130,
+    "fists": {
+     "left": {
+      "x": 47,
+      "y": -35
+     },
+     "right": {
+      "x": 10,
+      "y": 72
+     }
+    },
+    "image": {
+     "angle": -80,
+     "position": {
+      "x": 50,
+      "y": 120
+     }
+    }
+   },
+   {
+    "duration": 160,
+    "fists": {
+     "left": {
+      "x": 47,
+      "y": -35
+     },
+     "right": {
+      "x": 90,
+      "y": 8
+     }
+    },
+    "image": {
+     "angle": -165,
+     "position": {
+      "x": 140,
+      "y": -30
+     }
+    }
+   },
+   {
+    "duration": 175,
+    "fists": {
+     "left": {
+      "x": 47,
+      "y": -35
+     },
+     "right": {
+      "x": 90,
+      "y": 8
+     }
+    }
+   },
+   {
+    "duration": 50,
+    "fists": {
+     "left": {
+      "x": 47,
+      "y": -35
+     },
+     "right": {
+      "x": -16,
+      "y": 70
+     }
+    },
+    "image": {
+     "angle": -145,
+     "position": {
+      "x": 44,
+      "y": 52
+     }
+    }
+   },
+   {
+    "duration": 125,
+    "fists": {
+     "left": {
+      "x": 47,
+      "y": -35
+     },
+     "right": {
+      "x": -16,
+      "y": 70
+     }
+    }
+   },
+   {
+    "duration": 175,
+    "fists": {
+     "left": {
+      "x": 47,
+      "y": -35
+     },
+     "right": {
+      "x": 28,
+      "y": 54
+     }
+    },
+    "image": {
+     "angle": -145,
+     "position": {
+      "x": 88,
+      "y": 36
+     }
+    }
+   }
+  ]
+ },
+ {
+  "idString": "chainsaw",
+  "name": "Chain Saw",
+  "defType": 13,
+  "tier": 0,
+  "fireMode": 2,
+  "noSwap": true,
+  "damage": 8,
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 4,
+  "piercingMultiplier": 4,
+  "radius": 2.7,
+  "switchSound": "chainsaw",
+  "swingSound": "chainsaw",
+  "stopSound": "chainsaw_stop",
+  "killfeedFrame": "chainsaw",
+  "translationString": "chainsaw",
+  "maxTargets": {
+   "$number": "Infinity"
+  },
+  "hitSound": "scythe_hit",
+  "offset": {
+   "x": 6.8,
+   "y": 0.5
+  },
+  "cooldown": 10,
+  "fists": {
+   "animationDuration": 0,
+   "left": {
+    "x": 61,
+    "y": 10
+   },
+   "right": {
+    "x": 35,
+    "y": 70
+   }
+  },
+  "image": {
+   "position": {
+    "x": 106,
+    "y": 27
+   },
+   "angle": 10,
+   "lootScale": 0.5,
+   "animated": true
+  },
+  "animation": [
+   {
+    "duration": 10,
+    "fists": {
+     "left": {
+      "x": 57,
+      "y": 10
+     },
+     "right": {
+      "x": 31,
+      "y": 70
+     }
+    },
+    "image": {
+     "angle": 10,
+     "position": {
+      "x": 103,
+      "y": 27
+     }
+    }
+   },
+   {
+    "duration": 10,
+    "fists": {
+     "left": {
+      "x": 61,
+      "y": 10
+     },
+     "right": {
+      "x": 35,
+      "y": 70
+     }
+    },
+    "image": {
+     "angle": 10,
+     "position": {
+      "x": 106,
+      "y": 27
+     }
+    }
+   }
+  ]
+ },
+ {
+  "idString": "chainsaw_leatherfaced",
+  "name": "Chain Saw",
+  "defType": 13,
+  "tier": 0,
+  "fireMode": 2,
+  "noSwap": true,
+  "damage": 8,
+  "speedMultiplier": 1,
+  "obstacleMultiplier": 4,
+  "piercingMultiplier": 4,
+  "radius": 2.7,
+  "switchSound": "chainsaw",
+  "swingSound": "chainsaw",
+  "stopSound": "chainsaw_stop",
+  "killfeedFrame": "chainsaw",
+  "translationString": "chainsaw",
+  "maxTargets": {
+   "$number": "Infinity"
+  },
+  "hitSound": "scythe_hit",
+  "offset": {
+   "x": 6.8,
+   "y": 0.5
+  },
+  "cooldown": 10,
+  "fists": {
+   "animationDuration": 0,
+   "left": {
+    "x": 61,
+    "y": 10
+   },
+   "right": {
+    "x": 35,
+    "y": 70
+   }
+  },
+  "image": {
+   "position": {
+    "x": 106,
+    "y": 27
+   },
+   "angle": 10,
+   "lootScale": 0.5,
+   "animated": true
+  },
+  "animation": [
+   {
+    "duration": 10,
+    "fists": {
+     "left": {
+      "x": 57,
+      "y": 10
+     },
+     "right": {
+      "x": 31,
+      "y": 70
+     }
+    },
+    "image": {
+     "angle": 10,
+     "position": {
+      "x": 103,
+      "y": 27
+     }
+    }
+   },
+   {
+    "duration": 10,
+    "fists": {
+     "left": {
+      "x": 61,
+      "y": 10
+     },
+     "right": {
+      "x": 35,
+      "y": 70
+     }
+    },
+    "image": {
+     "angle": 10,
+     "position": {
+      "x": 106,
+      "y": 27
+     }
+    }
+   }
+  ]
+ },
+ {
+  "idString": "scythe",
+  "name": "Scythe",
+  "defType": 13,
+  "tier": 1,
+  "damage": 45,
+  "speedMultiplier": 1,
+  "iceMultiplier": 2,
+  "swingSound": "heavy_swing",
+  "obstacleMultiplier": 2.25,
+  "piercingMultiplier": 0.8,
+  "radius": 3,
+  "offset": {
+   "x": 6,
+   "y": -0.8
+  },
+  "cooldown": 725,
+  "hitDelay": 250,
+  "hitSound": "scythe_hit",
+  "fists": {
+   "animationDuration": 150,
+   "left": {
+    "x": 66,
+    "y": -6
+   },
+   "right": {
+    "x": 18,
+    "y": 54
+   }
+  },
+  "image": {
+   "position": {
+    "x": 30,
+    "y": 56
+   },
+   "angle": 175,
+   "lootScale": 0.425
+  },
+  "animation": [
+   {
+    "duration": 100,
+    "fists": {
+     "left": {
+      "x": 67,
+      "y": 21
+     },
+     "right": {
+      "x": 2,
+      "y": 61
+     }
+    },
+    "image": {
+     "angle": 195,
+     "position": {
+      "x": 14,
+      "y": 68
+     }
+    }
+   },
+   {
+    "duration": 300,
+    "fists": {
+     "left": {
+      "x": 10,
+      "y": -60
+     },
+     "right": {
+      "x": 70,
+      "y": -12
+     }
+    },
+    "image": {
+     "position": {
+      "x": 70,
+      "y": -26
+     },
+     "angle": 85
+    }
+   },
+   {
+    "duration": 150,
+    "fists": {
+     "left": {
+      "x": 66,
+      "y": -6
+     },
+     "right": {
+      "x": 18,
+      "y": 54
+     }
+    },
+    "image": {
+     "position": {
+      "x": 30,
+      "y": 56
+     },
+     "angle": 175
+    }
+   }
+  ]
+ },
+ {
+  "idString": "frag_grenade",
+  "name": "Frag Grenade",
+  "defType": 19,
+  "tier": 3,
+  "cookable": true,
+  "fuseTime": 4000,
+  "cookTime": 150,
+  "throwTime": 150,
+  "speedMultiplier": 0.92,
+  "cookSpeedMultiplier": 0.7,
+  "impactDamage": 1,
+  "obstacleMultiplier": 20,
+  "hitboxRadius": 1,
+  "fireDelay": 250,
+  "physics": {
+   "maxThrowDistance": 128,
+   "initialZVelocity": 4,
+   "initialAngularVelocity": 10,
+   "initialHeight": 0.5
+  },
+  "image": {
+   "position": {
+    "x": 60,
+    "y": 43
+   },
+   "angle": 60,
+   "zIndex": 5,
+   "anchor": {
+    "x": 0.5,
+    "y": 0.68
+   }
+  },
+  "detonation": {
+   "explosion": "frag_grenade_explosion"
+  },
+  "animation": {
+   "pinImage": "proj_frag_pin",
+   "liveImage": "proj_frag",
+   "leverImage": "proj_frag_lever",
+   "cook": {
+    "cookingImage": "proj_frag_nopin",
+    "leftFist": {
+     "x": 2.5,
+     "y": 0
+    },
+    "rightFist": {
+     "x": -0.5,
+     "y": 2.15
+    }
+   },
+   "throw": {
+    "leftFist": {
+     "x": 1.9,
+     "y": -1.75
+    },
+    "rightFist": {
+     "x": 4,
+     "y": 2.15
+    }
+   }
+  }
+ },
+ {
+  "idString": "smoke_grenade",
+  "name": "Smoke Grenade",
+  "defType": 19,
+  "tier": 4,
+  "cookable": false,
+  "fuseTime": 2000,
+  "cookTime": 150,
+  "throwTime": 150,
+  "speedMultiplier": 0.92,
+  "cookSpeedMultiplier": 0.7,
+  "impactDamage": 1,
+  "obstacleMultiplier": 20,
+  "hitboxRadius": 1,
+  "fireDelay": 250,
+  "physics": {
+   "maxThrowDistance": 128,
+   "initialZVelocity": 4,
+   "initialAngularVelocity": 10,
+   "initialHeight": 0.5
+  },
+  "image": {
+   "position": {
+    "x": 60,
+    "y": 43
+   },
+   "angle": 60,
+   "zIndex": 5
+  },
+  "detonation": {
+   "explosion": "smoke_grenade_explosion",
+   "spookyParticles": "plumpkin_smoke_grenade_particle",
+   "particles": "smoke_grenade_particle"
+  },
+  "animation": {
+   "pinImage": "proj_smoke_pin",
+   "liveImage": "proj_smoke",
+   "leverImage": "proj_smoke_lever",
+   "cook": {
+    "cookingImage": "proj_smoke_nopin",
+    "leftFist": {
+     "x": 2.5,
+     "y": 0
+    },
+    "rightFist": {
+     "x": -0.5,
+     "y": 2.15
+    }
+   },
+   "throw": {
+    "leftFist": {
+     "x": 1.9,
+     "y": -1.75
+    },
+    "rightFist": {
+     "x": 4,
+     "y": 2.15
+    }
+   }
+  }
+ },
+ {
+  "idString": "confetti_grenade",
+  "name": "Confetti Grenade",
+  "defType": 19,
+  "tier": 0,
+  "fuseTime": 4000,
+  "cookTime": 150,
+  "noSkin": true,
+  "throwTime": 150,
+  "speedMultiplier": 0.92,
+  "cookSpeedMultiplier": 0.7,
+  "impactDamage": 1,
+  "obstacleMultiplier": 20,
+  "hitboxRadius": 1,
+  "cookable": true,
+  "fireDelay": 250,
+  "physics": {
+   "maxThrowDistance": 128,
+   "initialZVelocity": 4,
+   "initialAngularVelocity": 10,
+   "initialHeight": 0.5
+  },
+  "image": {
+   "position": {
+    "x": 60,
+    "y": 43
+   },
+   "angle": 60,
+   "zIndex": 5
+  },
+  "detonation": {
+   "explosion": "confetti_grenade_explosion"
+  },
+  "animation": {
+   "pinImage": "proj_frag_pin",
+   "liveImage": "proj_confetti",
+   "leverImage": "proj_frag_lever",
+   "cook": {
+    "cookingImage": "proj_confetti_nopin",
+    "leftFist": {
+     "x": 2.5,
+     "y": 0
+    },
+    "rightFist": {
+     "x": -0.5,
+     "y": 2.15
+    }
+   },
+   "throw": {
+    "leftFist": {
+     "x": 1.9,
+     "y": -1.75
+    },
+    "rightFist": {
+     "x": 4,
+     "y": 2.15
+    }
+   }
+  }
+ },
+ {
+  "idString": "c4",
+  "name": "C4",
+  "defType": 19,
+  "tier": 0,
+  "c4": true,
+  "cookable": false,
+  "fuseTime": 750,
+  "cookTime": 250,
+  "throwTime": 150,
+  "cookSpeedMultiplier": 0.7,
+  "health": 40,
+  "speedMultiplier": 0.92,
+  "hitboxRadius": 1,
+  "fireDelay": 250,
+  "physics": {
+   "maxThrowDistance": 128,
+   "initialZVelocity": 4,
+   "initialAngularVelocity": 10,
+   "initialHeight": 0.5,
+   "drag": {
+    "air": 0.7,
+    "ground": 6,
+    "water": 8
+   }
+  },
+  "image": {
+   "position": {
+    "x": 60,
+    "y": 43
+   },
+   "angle": 60,
+   "zIndex": 5
+  },
+  "detonation": {
+   "explosion": "c4_explosion"
+  },
+  "animation": {
+   "liveImage": "proj_c4",
+   "activatedImage": "proj_c4_activated",
+   "cook": {
+    "leftFist": {
+     "x": 2,
+     "y": -1
+    },
+    "rightFist": {
+     "x": 3,
+     "y": 0
+    }
+   },
+   "throw": {
+    "leftFist": {
+     "x": 1.9,
+     "y": -1.75
+    },
+    "rightFist": {
+     "x": 4,
+     "y": 2.15
+    }
+   }
+  }
+ },
+ {
+  "idString": "flare",
+  "name": "Flare",
+  "defType": 19,
+  "tier": 0,
+  "cookable": false,
+  "summonAirdrop": true,
+  "pinSkin": true,
+  "noSwap": true,
+  "maxSwapCount": 2,
+  "fuseTime": 30000,
+  "cookTime": 250,
+  "throwTime": 150,
+  "cookSpeedMultiplier": 0.7,
+  "speedMultiplier": 0.92,
+  "hitboxRadius": 1,
+  "fireDelay": 1000,
+  "physics": {
+   "maxThrowDistance": 128,
+   "initialZVelocity": 4,
+   "initialAngularVelocity": 10,
+   "initialHeight": 0.5,
+   "drag": {
+    "air": 0.7,
+    "ground": 6,
+    "water": 8
+   }
+  },
+  "detonation": {
+   "decal": "used_flare_decal"
+  },
+  "image": {
+   "position": {
+    "x": 60,
+    "y": 43
+   },
+   "angle": 60,
+   "zIndex": 5
+  },
+  "animation": {
+   "liveImage": "proj_flare",
+   "pinImage": "proj_flare_pin",
+   "cook": {
+    "leftFist": {
+     "x": 2.5,
+     "y": 0
+    },
+    "rightFist": {
+     "x": -0.5,
+     "y": 2.15
+    }
+   },
+   "throw": {
+    "leftFist": {
+     "x": 1.9,
+     "y": -1.75
+    },
+    "rightFist": {
+     "x": 4,
+     "y": 2.15
+    }
+   }
+  },
+  "flicker": {
+   "image": "proj_flare_flicker",
+   "offset": {
+    "x": 0,
+    "y": -1.5
+   }
+  },
+  "activeSound": "flare"
+ },
+ {
+  "idString": "sm56",
+  "name": "S.E.E.D.",
+  "defType": 19,
+  "tier": 1,
+  "cookable": true,
+  "noSkin": true,
+  "fuseTime": 3000,
+  "cookTime": 150,
+  "throwTime": 150,
+  "speedMultiplier": 0.92,
+  "cookSpeedMultiplier": 0.7,
+  "impactDamage": 1,
+  "obstacleMultiplier": 20,
+  "hitboxRadius": 1,
+  "fireDelay": 250,
+  "physics": {
+   "maxThrowDistance": 130,
+   "initialZVelocity": 4,
+   "initialAngularVelocity": 10,
+   "initialHeight": 0.5
+  },
+  "image": {
+   "position": {
+    "x": 55,
+    "y": 43
+   },
+   "angle": 35,
+   "zIndex": 5
+  },
+  "detonation": {
+   "explosion": "sm56_explosion"
+  },
+  "animation": {
+   "pinImage": "proj_sm56_pin",
+   "liveImage": "proj_sm56",
+   "leverImage": "proj_sm56_pin",
+   "cook": {
+    "cookingImage": "proj_sm56",
+    "leftFist": {
+     "x": 3,
+     "y": -1.4
+    },
+    "rightFist": {
+     "x": 1,
+     "y": 2.15
+    }
+   },
+   "throw": {
+    "leftFist": {
+     "x": 1.9,
+     "y": -1.75
+    },
+    "rightFist": {
+     "x": 4,
+     "y": 2.15
+    }
+   }
+  }
+ },
+ {
+  "idString": "proj_seed",
+  "name": "Seed",
+  "defType": 19,
+  "tier": 0,
+  "cookable": true,
+  "fuseTime": 1500,
+  "cookTime": 0,
+  "throwTime": 0,
+  "devItem": true,
+  "noSwap": true,
+  "speedMultiplier": 0.92,
+  "cookSpeedMultiplier": 0.7,
+  "impactDamage": 1,
+  "killfeedFrame": "seedshot",
+  "obstacleMultiplier": 20,
+  "hitboxRadius": 1,
+  "fireDelay": 250,
+  "physics": {
+   "maxThrowDistance": 128,
+   "initialZVelocity": 4,
+   "initialAngularVelocity": 0,
+   "initialHeight": 0.5,
+   "noSpin": true,
+   "drag": {
+    "air": {
+     "$number": "Infinity"
+    },
+    "ground": {
+     "$number": "Infinity"
+    },
+    "water": {
+     "$number": "Infinity"
+    }
+   }
+  },
+  "image": {
+   "position": {
+    "x": 60,
+    "y": 43
+   },
+   "angle": 60,
+   "zIndex": 5,
+   "anchor": {
+    "x": 0.5,
+    "y": 0.68
+   }
+  },
+  "detonation": {
+   "explosion": "seed_explosion"
+  },
+  "animation": {
+   "liveImage": "proj_seed",
+   "cook": {
+    "leftFist": {
+     "x": 2.5,
+     "y": 0
+    },
+    "rightFist": {
+     "x": -0.5,
+     "y": 2.15
+    }
+   },
+   "throw": {
+    "leftFist": {
+     "x": 1.9,
+     "y": -1.75
+    },
+    "rightFist": {
+     "x": 4,
+     "y": 2.15
+    }
+   }
+  }
+ },
+ {
+  "idString": "proj_seed_infected",
+  "name": "Seed",
+  "defType": 19,
+  "tier": 0,
+  "cookable": true,
+  "fuseTime": 1500,
+  "cookTime": 0,
+  "throwTime": 0,
+  "devItem": true,
+  "noSwap": true,
+  "speedMultiplier": 0.92,
+  "cookSpeedMultiplier": 0.7,
+  "impactDamage": 1,
+  "killfeedFrame": "sm56_explosion",
+  "obstacleMultiplier": 20,
+  "hitboxRadius": 1,
+  "fireDelay": 250,
+  "physics": {
+   "maxThrowDistance": 128,
+   "initialZVelocity": 4,
+   "initialAngularVelocity": 0,
+   "initialHeight": 0.5,
+   "noSpin": true,
+   "drag": {
+    "air": {
+     "$number": "Infinity"
+    },
+    "ground": {
+     "$number": "Infinity"
+    },
+    "water": {
+     "$number": "Infinity"
+    }
+   }
+  },
+  "image": {
+   "position": {
+    "x": 60,
+    "y": 43
+   },
+   "angle": 60,
+   "zIndex": 5,
+   "anchor": {
+    "x": 0.5,
+    "y": 0.68
+   }
+  },
+  "detonation": {
+   "explosion": "infected_seed_explosion"
+  },
+  "animation": {
+   "liveImage": "proj_seed_infected",
+   "cook": {
+    "leftFist": {
+     "x": 2.5,
+     "y": 0
+    },
+    "rightFist": {
+     "x": -0.5,
+     "y": 2.15
+    }
+   },
+   "throw": {
+    "leftFist": {
+     "x": 1.9,
+     "y": -1.75
+    },
+    "rightFist": {
+     "x": 4,
+     "y": 2.15
+    }
+   }
+  }
+ },
+ {
+  "idString": "proj_seed_infected_m202",
+  "name": "Seed",
+  "defType": 19,
+  "tier": 0,
+  "cookable": true,
+  "fuseTime": 1500,
+  "cookTime": 0,
+  "throwTime": 0,
+  "devItem": true,
+  "noSwap": true,
+  "speedMultiplier": 0.92,
+  "cookSpeedMultiplier": 0.7,
+  "impactDamage": 1,
+  "killfeedFrame": "m202",
+  "obstacleMultiplier": 20,
+  "hitboxRadius": 1,
+  "fireDelay": 250,
+  "physics": {
+   "maxThrowDistance": 128,
+   "initialZVelocity": 4,
+   "initialAngularVelocity": 0,
+   "initialHeight": 0.5,
+   "noSpin": true,
+   "drag": {
+    "air": {
+     "$number": "Infinity"
+    },
+    "ground": {
+     "$number": "Infinity"
+    },
+    "water": {
+     "$number": "Infinity"
+    }
+   }
+  },
+  "image": {
+   "position": {
+    "x": 60,
+    "y": 43
+   },
+   "angle": 60,
+   "zIndex": 5,
+   "anchor": {
+    "x": 0.5,
+    "y": 0.68
+   }
+  },
+  "detonation": {
+   "explosion": "infected_seed_explosion_m202"
+  },
+  "animation": {
+   "liveImage": "proj_seed_infected",
+   "cook": {
+    "leftFist": {
+     "x": 2.5,
+     "y": 0
+    },
+    "rightFist": {
+     "x": -0.5,
+     "y": 2.15
+    }
+   },
+   "throw": {
+    "leftFist": {
+     "x": 1.9,
+     "y": -1.75
+    },
+    "rightFist": {
+     "x": 4,
+     "y": 2.15
+    }
+   }
+  }
+ },
+ {
+  "idString": "gauze",
+  "name": "Gauze",
+  "defType": 10,
+  "healType": 0,
+  "restoreAmount": 20,
+  "useTime": 3
+ },
+ {
+  "idString": "medikit",
+  "name": "Medikit",
+  "defType": 10,
+  "healType": 0,
+  "restoreAmount": 100,
+  "useTime": 6
+ },
+ {
+  "idString": "cola",
+  "name": "Cola",
+  "defType": 10,
+  "healType": 1,
+  "restoreAmount": 25,
+  "useTime": 3
+ },
+ {
+  "idString": "tablets",
+  "name": "Tablets",
+  "defType": 10,
+  "healType": 1,
+  "restoreAmount": 50,
+  "useTime": 4
+ },
+ {
+  "idString": "vaccine_syringe",
+  "name": "Vaccine Syringe",
+  "defType": 10,
+  "healType": 2,
+  "restoreAmount": 0,
+  "useTime": 2,
+  "effect": {
+   "removePerk": "infected",
+   "restoreAmounts": [
+    {
+     "healType": 1,
+     "restoreAmount": 50
+    }
+   ]
+  },
+  "hideUnlessPresent": true
+ },
+ {
+  "idString": "basic_helmet",
+  "name": "Basic Helmet",
+  "defType": 1,
+  "armorType": 0,
+  "level": 1,
+  "damageReduction": 0.1
+ },
+ {
+  "idString": "regular_helmet",
+  "name": "Regular Helmet",
+  "defType": 1,
+  "armorType": 0,
+  "level": 2,
+  "damageReduction": 0.15
+ },
+ {
+  "idString": "tactical_helmet",
+  "name": "Tactical Helmet",
+  "defType": 1,
+  "armorType": 0,
+  "level": 3,
+  "damageReduction": 0.2
+ },
+ {
+  "idString": "power_helmet",
+  "name": "NTK-11 Halycon",
+  "defType": 1,
+  "armorType": 0,
+  "level": 4,
+  "damageReduction": 0.25,
+  "positionOverride": 0,
+  "positionOverrideDowned": 0,
+  "perk": "thermal_goggles",
+  "mapIndicator": "helmet_indicator"
+ },
+ {
+  "idString": "basic_vest",
+  "name": "Basic Vest",
+  "defType": 1,
+  "armorType": 1,
+  "level": 1,
+  "damageReduction": 0.2,
+  "color": 13158598
+ },
+ {
+  "idString": "regular_vest",
+  "name": "Regular Vest",
+  "defType": 1,
+  "armorType": 1,
+  "level": 2,
+  "damageReduction": 0.35,
+  "color": 4214062
+ },
+ {
+  "idString": "tactical_vest",
+  "name": "Tactical Vest",
+  "defType": 1,
+  "armorType": 1,
+  "level": 3,
+  "damageReduction": 0.45,
+  "color": 855309
+ },
+ {
+  "idString": "power_vest",
+  "name": "ERV-3 Core",
+  "defType": 1,
+  "armorType": 1,
+  "level": 4,
+  "damageReduction": 0.35,
+  "color": 16777215,
+  "worldImage": "power_vest_world",
+  "perk": "experimental_forcefield",
+  "mapIndicator": "vest_indicator"
+ },
+ {
+  "idString": "developr_vest",
+  "name": "Developr Vest",
+  "defType": 1,
+  "armorType": 1,
+  "level": 99,
+  "devItem": true,
+  "damageReduction": 0.72,
+  "color": 3080192,
+  "noDrop": true
+ },
+ {
+  "idString": "werewolf_fur",
+  "name": "Werewolf Fur",
+  "defType": 1,
+  "armorType": 1,
+  "level": 5,
+  "damageReduction": 0.2,
+  "color": 5066061,
+  "noDrop": true,
+  "hideInHUD": true,
+  "emitSound": "werewolf"
+ },
+ {
+  "idString": "bag",
+  "name": "Bag",
+  "defType": 2,
+  "level": 0,
+  "maxCapacity": {
+   "gauze": 5,
+   "medikit": 1,
+   "vaccine_syringe": 1,
+   "cola": 2,
+   "tablets": 1,
+   "12g": 15,
+   "556mm": 90,
+   "762mm": 90,
+   "9mm": 120,
+   "50cal": 40,
+   "338lap": 18,
+   "545mm": 90,
+   "power_cell": {
+    "$number": "Infinity"
+   },
+   "flare": 1,
+   "firework_rocket": 10,
+   "frag_grenade": 3,
+   "smoke_grenade": 3,
+   "c4": 2,
+   "confetti_grenade": 5,
+   "sm56": 2
+  },
+  "noDrop": true
+ },
+ {
+  "idString": "basic_pack",
+  "name": "Basic Pack",
+  "defType": 2,
+  "level": 1,
+  "maxCapacity": {
+   "gauze": 10,
+   "medikit": 2,
+   "vaccine_syringe": 2,
+   "cola": 5,
+   "tablets": 2,
+   "12g": 30,
+   "556mm": 180,
+   "762mm": 180,
+   "9mm": 240,
+   "50cal": 60,
+   "338lap": 24,
+   "545mm": 180,
+   "power_cell": {
+    "$number": "Infinity"
+   },
+   "flare": 2,
+   "firework_rocket": 20,
+   "frag_grenade": 6,
+   "smoke_grenade": 6,
+   "c4": 4,
+   "confetti_grenade": 9,
+   "sm56": 4
+  },
+  "defaultTint": 15658734
+ },
+ {
+  "idString": "regular_pack",
+  "name": "Regular Pack",
+  "defType": 2,
+  "level": 2,
+  "maxCapacity": {
+   "gauze": 15,
+   "medikit": 3,
+   "vaccine_syringe": 3,
+   "cola": 10,
+   "tablets": 3,
+   "12g": 60,
+   "556mm": 240,
+   "762mm": 240,
+   "9mm": 330,
+   "50cal": 80,
+   "338lap": 30,
+   "545mm": 240,
+   "power_cell": {
+    "$number": "Infinity"
+   },
+   "flare": 3,
+   "firework_rocket": 30,
+   "frag_grenade": 9,
+   "smoke_grenade": 9,
+   "c4": 6,
+   "confetti_grenade": 12,
+   "sm56": 6
+  },
+  "defaultTint": 6518091
+ },
+ {
+  "idString": "tactical_pack",
+  "name": "Tactical Pack",
+  "defType": 2,
+  "level": 3,
+  "maxCapacity": {
+   "gauze": 30,
+   "medikit": 4,
+   "vaccine_syringe": 4,
+   "cola": 15,
+   "tablets": 4,
+   "12g": 90,
+   "556mm": 300,
+   "762mm": 300,
+   "9mm": 420,
+   "50cal": 100,
+   "338lap": 42,
+   "545mm": 300,
+   "power_cell": {
+    "$number": "Infinity"
+   },
+   "flare": 4,
+   "firework_rocket": 40,
+   "frag_grenade": 12,
+   "smoke_grenade": 12,
+   "c4": 8,
+   "confetti_grenade": 16,
+   "sm56": 8
+  },
+  "defaultTint": 4144959
+ },
+ {
+  "idString": "power_pack",
+  "name": "AMP-4 Mule",
+  "defType": 2,
+  "level": 4,
+  "maxCapacity": {
+   "gauze": 30,
+   "medikit": 4,
+   "vaccine_syringe": 4,
+   "cola": 15,
+   "tablets": 4,
+   "12g": 90,
+   "556mm": 300,
+   "762mm": 300,
+   "9mm": 420,
+   "50cal": 100,
+   "338lap": 42,
+   "545mm": 300,
+   "power_cell": {
+    "$number": "Infinity"
+   },
+   "flare": 4,
+   "firework_rocket": 40,
+   "frag_grenade": 12,
+   "smoke_grenade": 12,
+   "c4": 8,
+   "confetti_grenade": 16,
+   "sm56": 8
+  },
+  "noTint": true,
+  "perk": "hollow_points",
+  "mapIndicator": "pack_indicator"
+ },
+ {
+  "idString": "1x_scope",
+  "name": "1x Scope",
+  "defType": 16,
+  "noDrop": true,
+  "giveByDefault": true,
+  "zoomLevel": 70
+ },
+ {
+  "idString": "2x_scope",
+  "name": "2x Scope",
+  "defType": 16,
+  "noDrop": true,
+  "giveByDefault": true,
+  "zoomLevel": 100
+ },
+ {
+  "idString": "4x_scope",
+  "name": "4x Scope",
+  "defType": 16,
+  "zoomLevel": 130
+ },
+ {
+  "idString": "8x_scope",
+  "name": "8x Scope",
+  "defType": 16,
+  "zoomLevel": 160
+ },
+ {
+  "idString": "16x_scope",
+  "name": "16x Scope",
+  "defType": 16,
+  "zoomLevel": 220
+ },
+ {
+  "idString": "hasanger",
+  "name": "Hasanger",
+  "defType": 17,
+  "backpackTint": 6553600,
+  "rolesRequired": [
+   "hasanger"
+  ]
+ },
+ {
+  "idString": "pap",
+  "name": "Pap",
+  "defType": 17,
+  "backpackTint": 13931,
+  "rolesRequired": [
+   "pap"
+  ]
+ },
+ {
+  "idString": "developr_swag",
+  "name": "Developr Swag",
+  "defType": 17,
+  "backpackTint": 31359,
+  "rolesRequired": [
+   "developr",
+   "pap",
+   "hasanger"
+  ]
+ },
+ {
+  "idString": "designr_swag",
+  "name": "Designr Swag",
+  "defType": 17,
+  "backpackTint": 6803200,
+  "rolesRequired": [
+   "designr",
+   "vip_designr"
+  ]
+ },
+ {
+  "idString": "sound_designr_swag",
+  "name": "Sound Designr Swag",
+  "defType": 17,
+  "backpackTint": 4097142,
+  "rolesRequired": [
+   "sound_designr"
+  ]
+ },
+ {
+  "idString": "hazel_jumpsuit",
+  "name": "HAZEL Jumpsuit",
+  "defType": 17,
+  "baseImage": "plain_base",
+  "fistImage": "plain_fist",
+  "baseTint": 9930347,
+  "fistTint": 11839636,
+  "backpackTint": 11839636
+ },
+ {
+  "idString": "the_amateur",
+  "name": "The Amateur",
+  "defType": 17,
+  "baseImage": "plain_base",
+  "fistImage": "plain_fist",
+  "baseTint": 10318636,
+  "fistTint": 10192743,
+  "backpackTint": 10192743
+ },
+ {
+  "idString": "the_pro",
+  "name": "The Pro",
+  "defType": 17,
+  "baseImage": "plain_base",
+  "fistImage": "plain_fist",
+  "baseTint": 10192743,
+  "fistTint": 10318636,
+  "backpackTint": 10318636
+ },
+ {
+  "idString": "forest_camo",
+  "name": "Forest Camo",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 9997677,
+  "backpackTint": 6505505
+ },
+ {
+  "idString": "desert_camo",
+  "name": "Desert Camo",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 13415280,
+  "backpackTint": 14469523
+ },
+ {
+  "idString": "arctic_camo",
+  "name": "Arctic Camo",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 14277081,
+  "backpackTint": 15527148
+ },
+ {
+  "idString": "bloodlust",
+  "name": "Bloodlust",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 11010101,
+  "backpackTint": 5658198
+ },
+ {
+  "idString": "red_tomato",
+  "name": "Red Tomato",
+  "defType": 17,
+  "baseImage": "plain_base",
+  "fistImage": "plain_fist",
+  "baseTint": 15405072,
+  "fistTint": 13831694,
+  "backpackTint": 16711680
+ },
+ {
+  "idString": "greenhorn",
+  "name": "Greenhorn",
+  "defType": 17,
+  "baseImage": "plain_base",
+  "fistImage": "plain_fist",
+  "baseTint": 1108752,
+  "fistTint": 900109,
+  "backpackTint": 65280
+ },
+ {
+  "idString": "blue_blood",
+  "name": "Blue Blood",
+  "defType": 17,
+  "baseImage": "plain_base",
+  "fistImage": "plain_fist",
+  "baseTint": 1052907,
+  "fistTint": 855484,
+  "backpackTint": 255
+ },
+ {
+  "idString": "silver_lining",
+  "name": "Silver Lining",
+  "defType": 17,
+  "backpackTint": 14803425
+ },
+ {
+  "idString": "pot_o_gold",
+  "name": "Pot o' Gold",
+  "defType": 17,
+  "backpackTint": 16767058
+ },
+ {
+  "idString": "gunmetal",
+  "name": "Gunmetal",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 5066061,
+  "backpackTint": 5000268
+ },
+ {
+  "idString": "algae",
+  "name": "Algae",
+  "defType": 17,
+  "backpackTint": 57571
+ },
+ {
+  "idString": "twilight_zone",
+  "name": "Twilight Zone",
+  "defType": 17,
+  "backpackTint": 2863358
+ },
+ {
+  "idString": "bubblegum",
+  "name": "Bubblegum",
+  "defType": 17,
+  "backpackTint": 15373567
+ },
+ {
+  "idString": "sunrise",
+  "name": "Sunrise",
+  "defType": 17,
+  "backpackTint": 4808588
+ },
+ {
+  "idString": "sunset",
+  "name": "Sunset",
+  "defType": 17,
+  "backpackTint": 16560197
+ },
+ {
+  "idString": "stratosphere",
+  "name": "Stratosphere",
+  "defType": 17,
+  "backpackTint": 31231
+ },
+ {
+  "idString": "mango",
+  "name": "Mango",
+  "defType": 17,
+  "backpackTint": 16743424
+ },
+ {
+  "idString": "snow_cone",
+  "name": "Snow Cone",
+  "defType": 17,
+  "backpackTint": 60415
+ },
+ {
+  "idString": "aquatic",
+  "name": "Aquatic",
+  "defType": 17,
+  "backpackTint": 12906
+ },
+ {
+  "idString": "floral",
+  "name": "Floral",
+  "defType": 17,
+  "backpackTint": 14447549
+ },
+ {
+  "idString": "sunny",
+  "name": "Sunny",
+  "defType": 17,
+  "backpackTint": 16573808
+ },
+ {
+  "idString": "volcanic",
+  "name": "Volcanic",
+  "defType": 17,
+  "backpackTint": 16603392
+ },
+ {
+  "idString": "ashfall",
+  "name": "Ashfall",
+  "defType": 17,
+  "backpackTint": 4565756
+ },
+ {
+  "idString": "solar_flare",
+  "name": "Solar Flare",
+  "defType": 17,
+  "backpackTint": 16753920
+ },
+ {
+  "idString": "beacon",
+  "name": "Beacon",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 4669523,
+  "backpackTint": 4669523
+ },
+ {
+  "idString": "wave_jumpsuit",
+  "name": "Wave Jumpsuit",
+  "defType": 17,
+  "backpackTint": 11508799
+ },
+ {
+  "idString": "toadstool",
+  "name": "Toadstool",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 12472400,
+  "backpackTint": 14079702
+ },
+ {
+  "idString": "full_moon",
+  "name": "Full Moon",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 10197915,
+  "backpackTint": 12698049
+ },
+ {
+  "idString": "swiss_cheese",
+  "name": "Swiss Cheese",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 16764160,
+  "backpackTint": 16764160
+ },
+ {
+  "idString": "target_practice",
+  "name": "Target Practice",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 16777215,
+  "backpackTint": 16711680
+ },
+ {
+  "idString": "zebra",
+  "name": "Zebra",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 15198183,
+  "backpackTint": 4868682
+ },
+ {
+  "idString": "tiger",
+  "name": "Tiger",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 15369745,
+  "backpackTint": 4868682
+ },
+ {
+  "idString": "bee",
+  "name": "Bee",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 16628001,
+  "backpackTint": 4868682
+ },
+ {
+  "idString": "armadillo",
+  "name": "Armadillo",
+  "defType": 17,
+  "backpackTint": 10914910
+ },
+ {
+  "idString": "printer",
+  "name": "Printer",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 16777215,
+  "backpackTint": 16777215
+ },
+ {
+  "idString": "distant_shores",
+  "name": "Distant Shores",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 8309379,
+  "backpackTint": 8309379
+ },
+ {
+  "idString": "celestial",
+  "name": "Celestial",
+  "defType": 17,
+  "backpackTint": 13820923
+ },
+ {
+  "idString": "fireball",
+  "name": "Fireball",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 16762714,
+  "backpackTint": 16762714
+ },
+ {
+  "idString": "blueberry_smoothie",
+  "name": "Blueberry Smoothie",
+  "defType": 17,
+  "backpackTint": 5439743
+ },
+ {
+  "idString": "lemon",
+  "name": "Lemon",
+  "defType": 17,
+  "baseImage": "plain_base",
+  "fistImage": "plain_fist",
+  "baseTint": 15125053,
+  "fistTint": 15458450,
+  "backpackTint": 15458450,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "flamingo",
+  "name": "Flamingo",
+  "defType": 17,
+  "baseImage": "plain_base",
+  "fistImage": "plain_fist",
+  "baseTint": 15288928,
+  "fistTint": 15828093,
+  "backpackTint": 15828093,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "peachy_breeze",
+  "name": "Peachy Breeze",
+  "defType": 17,
+  "baseImage": "plain_base",
+  "fistImage": "plain_fist",
+  "baseTint": 15101523,
+  "fistTint": 15901283,
+  "backpackTint": 15901283,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "deep_sea",
+  "name": "Deep Sea",
+  "defType": 17,
+  "baseImage": "plain_base",
+  "fistImage": "plain_fist",
+  "baseTint": 2639187,
+  "fistTint": 4090495,
+  "backpackTint": 2639187,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "ancestral_garb",
+  "name": "Ancestral Garb",
+  "defType": 17,
+  "baseImage": "plain_base",
+  "baseTint": 16303476,
+  "backpackTint": 8480055,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "timeless",
+  "name": "Timeless",
+  "defType": 17,
+  "backpackTint": 1710618,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "peppermint",
+  "name": "Peppermint",
+  "defType": 17,
+  "backpackTint": 11796528,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "spearmint",
+  "name": "Spearmint",
+  "defType": 17,
+  "backpackTint": 1136420,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "coal",
+  "name": "Coal",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 3552822,
+  "backpackTint": 4342338,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "candy_cane",
+  "name": "Candy Cane",
+  "defType": 17,
+  "backpackTint": 16053492,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "holiday_tree",
+  "name": "Holiday Tree",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 15581996,
+  "backpackTint": 2328639,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "gingerbread",
+  "name": "Gingerbread",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 11229458,
+  "backpackTint": 11885586,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "light_choco",
+  "name": "Light Choco",
+  "defType": 17,
+  "backpackTint": 16767390,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "frosty",
+  "name": "Frosty",
+  "defType": 17,
+  "backpackTint": 10679295,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "verified",
+  "name": "Verified",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 6529535,
+  "backpackTint": 4690175,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "no_kil_pls",
+  "name": "no kil pls",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 9605778,
+  "backpackTint": 7039851,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "stardust",
+  "name": "Stardust",
+  "defType": 17,
+  "backpackTint": 1459339,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "aurora",
+  "name": "Aurora",
+  "defType": 17,
+  "backpackTint": 1912664,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "nebula",
+  "name": "Nebula",
+  "defType": 17,
+  "backpackTint": 2662583,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "1st_birthday",
+  "name": "1st Birthday",
+  "defType": 17,
+  "backpackTint": 15564928,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "lumberjack",
+  "name": "Lumberjack",
+  "defType": 17,
+  "backpackTint": 9587236,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "gold_tie_event",
+  "name": "Gold Tie Event",
+  "defType": 17,
+  "baseImage": "plain_base",
+  "baseTint": 1710618,
+  "backpackTint": 2828585,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "ship_carrier",
+  "name": "Ship Carrier",
+  "defType": 17,
+  "baseImage": "plain_base",
+  "baseTint": 16777215,
+  "backpackTint": 6790105,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "cargo_wave",
+  "name": "Cargo Wave",
+  "defType": 17,
+  "backpackTint": 13679575,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "military_camo",
+  "name": "Military Camo",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 5523514,
+  "backpackTint": 5523514,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "nsd_uniform",
+  "name": "NSD Uniform",
+  "defType": 17,
+  "baseImage": "plain_base",
+  "fistImage": "plain_fist",
+  "baseTint": 3163425,
+  "fistTint": 4665119,
+  "backpackTint": 5847846,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "pumpkified",
+  "name": "Pumpkified",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 14918223,
+  "backpackTint": 4202496,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "one_at_nsd",
+  "name": "One at NSD",
+  "defType": 17,
+  "backpackTint": 2568986,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "sky",
+  "name": "Sky",
+  "defType": 17,
+  "backpackTint": 8481,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "diseased",
+  "name": "Diseased",
+  "defType": 17,
+  "backpackTint": 2957087,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "deer_season",
+  "name": "Deer Season",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 16278814,
+  "backpackTint": 10106372,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "lobotomy",
+  "name": "LOBOTOMY",
+  "defType": 17,
+  "backpackTint": 65280,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "veteran",
+  "name": "Veteran",
+  "defType": 17,
+  "fistImage": "plain_fist",
+  "fistTint": 6513507,
+  "backpackTint": 3111234,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "carpenter_uniform",
+  "name": "Carpenter Uniform",
+  "defType": 17,
+  "baseImage": "plain_base",
+  "fistImage": "plain_fist",
+  "baseTint": 5335377,
+  "fistTint": 6778471,
+  "backpackTint": 2571559,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "medical_suit",
+  "name": "Medical Suit",
+  "defType": 17,
+  "baseImage": "plain_base",
+  "fistImage": "plain_fist",
+  "baseTint": 13092807,
+  "fistTint": 9700991,
+  "backpackTint": 9700991,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "groundskeeper",
+  "name": "Groundskeeper",
+  "defType": 17,
+  "baseImage": "plain_base",
+  "fistImage": "plain_fist",
+  "baseTint": 986639,
+  "fistTint": 8224125,
+  "backpackTint": 3881787,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "demon",
+  "name": "Demon",
+  "defType": 17,
+  "backpackTint": 983090,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "wounded",
+  "name": "Wounded",
+  "defType": 17,
+  "backpackTint": 0,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "failed_experiment",
+  "name": "Failed Experiment",
+  "defType": 17,
+  "backpackTint": 1186324,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "haunted",
+  "name": "Haunted",
+  "defType": 17,
+  "backpackTint": 10132122,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "overgrown",
+  "name": "Overgrown",
+  "defType": 17,
+  "backpackTint": 7619701,
+  "hideFromLoadout": true
+ },
+ {
+  "idString": "werewolf",
+  "name": "Werewolf",
+  "defType": 17,
+  "backpackTint": 3289650,
+  "hideFromLoadout": true,
+  "noSwap": true,
+  "noDrop": true
+ },
+ {
+  "idString": "ghillie_suit",
+  "name": "Ghillie Suit",
+  "defType": 17,
+  "baseImage": "plain_base",
+  "fistImage": "plain_fist",
+  "baseTint": 16777215,
+  "fistTint": 16777215,
+  "backpackTint": 16777215,
+  "hideFromLoadout": true,
+  "grassTint": true,
+  "hideEquipment": true,
+  "hideBlood": true
+ },
+ {
+  "idString": "henrys_little_helper",
+  "name": "Henry's Little Helper",
+  "defType": 17,
+  "baseImage": "plain_base",
+  "fistImage": "plain_fist",
+  "baseTint": 12779520,
+  "fistTint": 364800,
+  "backpackTint": 364800,
+  "hideFromLoadout": true,
+  "sound": true
+ },
+ {
+  "idString": "second_wind",
+  "name": "Second Wind",
+  "defType": 15,
+  "category": 0,
+  "cutoff": 0.5,
+  "speedMod": 1.4
+ },
+ {
+  "idString": "flechettes",
+  "name": "Fléchettes",
+  "defType": 15,
+  "category": 0,
+  "split": 3,
+  "deviation": 0.7,
+  "damageMod": 0.4
+ },
+ {
+  "idString": "sabot_rounds",
+  "name": "Sabot Rounds",
+  "defType": 15,
+  "category": 0,
+  "rangeMod": 1.5,
+  "speedMod": 1.5,
+  "spreadMod": 0.6,
+  "damageMod": 0.9,
+  "tracerLengthMod": 1.2
+ },
+ {
+  "idString": "extended_mags",
+  "name": "Extended Mags",
+  "defType": 15,
+  "category": 0
+ },
+ {
+  "idString": "demo_expert",
+  "name": "Demo Expert",
+  "defType": 15,
+  "category": 0,
+  "updateInterval": 10000,
+  "rangeMod": 2,
+  "restoreAmount": 0.25
+ },
+ {
+  "idString": "advanced_athletics",
+  "name": "Advanced Athletics",
+  "defType": 15,
+  "category": 0,
+  "waterSpeedMod": 1.8055555555555556,
+  "smokeSpeedMod": 1.3
+ },
+ {
+  "idString": "toploaded",
+  "name": "Toploaded",
+  "defType": 15,
+  "category": 0,
+  "thresholds": [
+   [
+    0.2,
+    1.25
+   ],
+   [
+    0.49,
+    1.1
+   ]
+  ]
+ },
+ {
+  "idString": "infinite_ammo",
+  "name": "Infinite Ammo",
+  "defType": 15,
+  "category": 0,
+  "airdropCallerLimit": 3
+ },
+ {
+  "idString": "field_medic",
+  "name": "Field Medic",
+  "defType": 15,
+  "category": 0,
+  "usageMod": 1.5
+ },
+ {
+  "idString": "berserker",
+  "name": "Berserker",
+  "defType": 15,
+  "category": 0,
+  "speedMod": 1.2,
+  "damageMod": 1.2
+ },
+ {
+  "idString": "close_quarters_combat",
+  "name": "Close Quarters Combat",
+  "defType": 15,
+  "category": 0,
+  "cutoff": 50,
+  "reloadMod": 1.3,
+  "damageMod": 1.2
+ },
+ {
+  "idString": "low_profile",
+  "name": "Low Profile",
+  "defType": 15,
+  "category": 0,
+  "sizeMod": 0.8,
+  "explosionMod": 0.5
+ },
+ {
+  "idString": "tactical_reload",
+  "name": "Tactical Reload",
+  "defType": 15,
+  "category": 0,
+  "reloadMod": 1.25
+ },
+ {
+  "idString": "precision_recycling",
+  "name": "Precision Recycling",
+  "defType": 15,
+  "category": 0,
+  "updateInterval": 1000,
+  "hitReq": 2,
+  "accThreshold": 0.5,
+  "refund": 2,
+  "margin": 3
+ },
+ {
+  "idString": "loot_baron",
+  "name": "Loot Baron",
+  "defType": 15,
+  "category": 0,
+  "lootBonus": 1
+ },
+ {
+  "idString": "overclocked",
+  "name": "Overclocked",
+  "defType": 15,
+  "category": 0,
+  "fireRateMod": 0.65,
+  "spreadMod": 2
+ },
+ {
+  "idString": "plumpkin_gamble",
+  "name": "Plumpkin Gamble",
+  "defType": 15,
+  "category": 1,
+  "mechanical": true,
+  "noDrop": true,
+  "plumpkinGambleIgnore": true,
+  "infectedEffectIgnore": true
+ },
+ {
+  "idString": "plumpkin_shuffle",
+  "name": "Plumpkin Shuffle",
+  "defType": 15,
+  "category": 1,
+  "noDrop": true,
+  "plumpkinGambleIgnore": true,
+  "infectedEffectIgnore": true,
+  "mechanical": true
+ },
+ {
+  "idString": "lycanthropy",
+  "name": "Lycanthropy",
+  "defType": 15,
+  "category": 1,
+  "quality": "positive",
+  "speedMod": 1.3,
+  "healthMod": 1.5,
+  "regenRate": 1,
+  "damageMod": 2,
+  "noDrop": true,
+  "infectedEffectIgnore": true
+ },
+ {
+  "idString": "bloodthirst",
+  "name": "Bloodthirst",
+  "defType": 15,
+  "category": 1,
+  "quality": "neutral",
+  "updateInterval": 1000,
+  "speedMod": 1.5,
+  "speedBoostDuration": 2000,
+  "healthLoss": 1,
+  "healBonus": 25,
+  "adrenalineBonus": 25,
+  "noDrop": true
+ },
+ {
+  "idString": "plumpkin_bomb",
+  "name": "Plumpkin Bomb",
+  "defType": 15,
+  "category": 1,
+  "quality": "positive",
+  "damageMod": 1.2,
+  "noDrop": true
+ },
+ {
+  "idString": "shrouded",
+  "name": "Shrouded",
+  "defType": 15,
+  "category": 1,
+  "quality": "positive",
+  "updateInterval": 100,
+  "noDrop": true
+ },
+ {
+  "idString": "eternal_magnetism",
+  "name": "Eternal Magnetism",
+  "defType": 15,
+  "category": 1,
+  "quality": "positive",
+  "radius": 20,
+  "depletion": 0.05,
+  "spriteScale": 1.5,
+  "minHealth": 5,
+  "lootPush": 0.0005,
+  "noDrop": true,
+  "infectedEffectIgnore": true
+ },
+ {
+  "idString": "last_stand",
+  "name": "Last Stand",
+  "defType": 15,
+  "category": 1,
+  "quality": "positive",
+  "healthReq": 30,
+  "damageMod": 1.267,
+  "damageReceivedMod": 0.8,
+  "noDrop": true
+ },
+ {
+  "idString": "experimental_treatment",
+  "name": "Experimental Treatment",
+  "defType": 15,
+  "category": 1,
+  "quality": "neutral",
+  "adrenDecay": 0,
+  "adrenSet": 1,
+  "healthMod": 0.8,
+  "noDrop": true,
+  "infectedEffectIgnore": true
+ },
+ {
+  "idString": "engorged",
+  "name": "Engorged",
+  "defType": 15,
+  "category": 1,
+  "quality": "neutral",
+  "healthMod": 10,
+  "sizeMod": 1.05,
+  "killsLimit": 10,
+  "noDrop": true,
+  "infectedEffectIgnore": true
+ },
+ {
+  "idString": "baby_plumpkin_pie",
+  "name": "Baby Plumpkin Pie",
+  "defType": 15,
+  "category": 1,
+  "quality": "neutral",
+  "updateInterval": 10000,
+  "noDrop": true
+ },
+ {
+  "idString": "costumed",
+  "name": "Costumed",
+  "defType": 15,
+  "category": 1,
+  "quality": "neutral",
+  "choices": {
+   "oak_tree": 1,
+   "dormant_oak_tree": 1,
+   "maple_tree": 1,
+   "pine_tree": 1,
+   "birch_tree": 1,
+   "stump": 1,
+   "rock": 1,
+   "regular_crate": 1,
+   "barrel": 1,
+   "super_barrel": 1,
+   "vibrant_bush": 1,
+   "oak_leaf_pile": 1,
+   "hay_bale": 1,
+   "large_pumpkin": 1,
+   "clearing_boulder": 0.8,
+   "oil_tank": 0.8,
+   "stove": 0.8,
+   "grenade_crate": 0.75,
+   "flint_crate": 0.75,
+   "aegis_crate": 0.75,
+   "airdrop_crate": 0.1,
+   "loot_tree": 0.1,
+   "loot_barrel": 0.1,
+   "gold_rock": 0.1,
+   "baby_plumpkin": 0.01,
+   "plumpkin": 0.01,
+   "diseased_plumpkin": 0.01,
+   "large_refinery_barrel": 0.01
+  },
+  "noDrop": true,
+  "alwaysAllowSwap": true,
+  "infectedEffectIgnore": true
+ },
+ {
+  "idString": "plumpkin_blessing",
+  "name": "Plumpkin's Blessing",
+  "defType": 15,
+  "category": 1,
+  "quality": "positive",
+  "noDrop": true,
+  "qualityValue": 0.21
+ },
+ {
+  "idString": "torn_pockets",
+  "name": "Torn Pockets",
+  "defType": 15,
+  "category": 1,
+  "quality": "negative",
+  "updateInterval": 2000,
+  "dropCount": 2,
+  "noDrop": true
+ },
+ {
+  "idString": "claustrophobic",
+  "name": "Claustrophobic",
+  "defType": 15,
+  "category": 1,
+  "quality": "negative",
+  "speedMod": 0.75,
+  "noDrop": true
+ },
+ {
+  "idString": "laced_stimulants",
+  "name": "Laced Stimulants",
+  "defType": 15,
+  "category": 1,
+  "quality": "negative",
+  "healDmgRate": 0.5,
+  "lowerHpLimit": 5,
+  "noDrop": true
+ },
+ {
+  "idString": "rotten_plumpkin",
+  "name": "Rotten Plumpkin",
+  "defType": 15,
+  "category": 1,
+  "quality": "negative",
+  "updateInterval": 10000,
+  "emote": "vomiting_face",
+  "adrenLoss": 5,
+  "healthLoss": 5,
+  "decals": {
+   "ground": "vomit_pool",
+   "water": "vomit_pool_wtr"
+  },
+  "decalFadeTime": 30000,
+  "noDrop": true
+ },
+ {
+  "idString": "priority_target",
+  "name": "Priority Target",
+  "defType": 15,
+  "category": 1,
+  "quality": "negative",
+  "mapIndicator": "priority_target",
+  "noDrop": true
+ },
+ {
+  "idString": "butterfingers",
+  "name": "Butterfingers",
+  "defType": 15,
+  "category": 1,
+  "quality": "negative",
+  "reloadMod": 0.75,
+  "noDrop": true
+ },
+ {
+  "idString": "overweight",
+  "name": "Overweight",
+  "defType": 15,
+  "category": 1,
+  "quality": "negative",
+  "sizeMod": 1.3,
+  "noDrop": true
+ },
+ {
+  "idString": "aching_knees",
+  "name": "Aching Knees",
+  "defType": 15,
+  "category": 1,
+  "quality": "negative",
+  "updateInterval": 10000,
+  "noDrop": true
+ },
+ {
+  "idString": "infected",
+  "name": "Infected",
+  "defType": 15,
+  "category": 3,
+  "quality": "negative",
+  "updateInterval": 30000,
+  "noDrop": true,
+  "plumpkinGambleIgnore": true
+ },
+ {
+  "idString": "necrosis",
+  "name": "Necrosis",
+  "defType": 15,
+  "category": 3,
+  "updateInterval": 1000,
+  "dps": 0.78,
+  "infectionRadius": 20,
+  "infectionUnits": 5,
+  "minHealth": 5,
+  "hideInHUD": true,
+  "noDrop": true
+ },
+ {
+  "idString": "immunity",
+  "name": "Immunity",
+  "defType": 15,
+  "category": 3,
+  "quality": "positive",
+  "duration": 15000,
+  "noDrop": true,
+  "plumpkinGambleIgnore": true
+ },
+ {
+  "idString": "hollow_points",
+  "name": "Hollow Points",
+  "defType": 15,
+  "category": 2,
+  "damageMod": 1.1,
+  "soundMod": 75,
+  "highlightDuration": 5000,
+  "noDrop": true,
+  "infectedEffectIgnore": true
+ },
+ {
+  "idString": "experimental_forcefield",
+  "name": "Experimental Forcefield",
+  "defType": 15,
+  "category": 2,
+  "noDrop": true,
+  "shieldRegenRate": 1,
+  "shieldRespawnTime": 20000,
+  "shieldObtainSound": "shield_obtained",
+  "shieldDestroySound": "shield_destroyed",
+  "shieldHitSound": "glass",
+  "shieldParticle": "window_particle",
+  "infectedEffectIgnore": true
+ },
+ {
+  "idString": "thermal_goggles",
+  "name": "Thermal Goggles",
+  "defType": 15,
+  "category": 2,
+  "noDrop": true,
+  "detectionRadius": 100,
+  "infectedEffectIgnore": true
+ },
+ {
+  "idString": "overdrive",
+  "name": "Overdrive",
+  "defType": 15,
+  "category": 2,
+  "quality": "negative",
+  "plumpkinGambleIgnore": true,
+  "infectedEffectIgnore": true,
+  "noDrop": true,
+  "particle": "charged_particle",
+  "activatedSound": "overdrive",
+  "requiredKills": 0,
+  "speedMod": 1.25,
+  "speedBoostDuration": 10000,
+  "sizeMod": 1.05,
+  "healBonus": 25,
+  "adrenalineBonus": 25,
+  "cooldown": 12000
+ }
+]

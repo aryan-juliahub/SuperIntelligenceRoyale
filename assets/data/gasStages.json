@@ -1,0 +1,109 @@
+[
+ {
+  "state": 0,
+  "duration": 0,
+  "oldRadius": 0.76,
+  "newRadius": 0.76,
+  "dps": 0
+ },
+ {
+  "state": 1,
+  "duration": 75,
+  "oldRadius": 0.76,
+  "newRadius": 0.55,
+  "dps": 0
+ },
+ {
+  "state": 2,
+  "duration": 20,
+  "oldRadius": 0.76,
+  "newRadius": 0.55,
+  "dps": 1
+ },
+ {
+  "state": 1,
+  "duration": 45,
+  "oldRadius": 0.55,
+  "newRadius": 0.43,
+  "dps": 1,
+  "summonAirdrop": true
+ },
+ {
+  "state": 2,
+  "duration": 20,
+  "oldRadius": 0.55,
+  "newRadius": 0.43,
+  "dps": 1
+ },
+ {
+  "state": 1,
+  "duration": 40,
+  "oldRadius": 0.43,
+  "newRadius": 0.32,
+  "dps": 2
+ },
+ {
+  "state": 2,
+  "duration": 15,
+  "oldRadius": 0.43,
+  "newRadius": 0.32,
+  "dps": 2
+ },
+ {
+  "state": 1,
+  "duration": 35,
+  "oldRadius": 0.32,
+  "newRadius": 0.2,
+  "dps": 3,
+  "summonAirdrop": true
+ },
+ {
+  "state": 2,
+  "duration": 15,
+  "oldRadius": 0.32,
+  "newRadius": 0.2,
+  "dps": 3
+ },
+ {
+  "state": 1,
+  "duration": 30,
+  "oldRadius": 0.2,
+  "newRadius": 0.09,
+  "dps": 5
+ },
+ {
+  "state": 2,
+  "duration": 15,
+  "oldRadius": 0.2,
+  "newRadius": 0.09,
+  "dps": 5
+ },
+ {
+  "state": 1,
+  "duration": 20,
+  "oldRadius": 0.09,
+  "newRadius": 0,
+  "dps": 10,
+  "summonAirdrop": true,
+  "scaleDamageFactor": 1,
+  "finalStage": true
+ },
+ {
+  "state": 2,
+  "duration": 60,
+  "oldRadius": 0.09,
+  "newRadius": 0,
+  "dps": 10,
+  "scaleDamageFactor": 1,
+  "finalStage": true
+ },
+ {
+  "state": 1,
+  "duration": 0,
+  "oldRadius": 0,
+  "newRadius": 0,
+  "dps": 10,
+  "scaleDamageFactor": 1,
+  "finalStage": true
+ }
+]

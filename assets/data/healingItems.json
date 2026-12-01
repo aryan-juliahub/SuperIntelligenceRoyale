@@ -1,0 +1,52 @@
+[
+ {
+  "idString": "gauze",
+  "name": "Gauze",
+  "defType": 10,
+  "healType": 0,
+  "restoreAmount": 20,
+  "useTime": 3
+ },
+ {
+  "idString": "medikit",
+  "name": "Medikit",
+  "defType": 10,
+  "healType": 0,
+  "restoreAmount": 100,
+  "useTime": 6
+ },
+ {
+  "idString": "cola",
+  "name": "Cola",
+  "defType": 10,
+  "healType": 1,
+  "restoreAmount": 25,
+  "useTime": 3
+ },
+ {
+  "idString": "tablets",
+  "name": "Tablets",
+  "defType": 10,
+  "healType": 1,
+  "restoreAmount": 50,
+  "useTime": 4
+ },
+ {
+  "idString": "vaccine_syringe",
+  "name": "Vaccine Syringe",
+  "defType": 10,
+  "healType": 2,
+  "restoreAmount": 0,
+  "useTime": 2,
+  "effect": {
+   "removePerk": "infected",
+   "restoreAmounts": [
+    {
+     "healType": 1,
+     "restoreAmount": 50
+    }
+   ]
+  },
+  "hideUnlessPresent": true
+ }
+]

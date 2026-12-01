@@ -1,0 +1,481 @@
+[
+ {
+  "idString": "second_wind",
+  "name": "Second Wind",
+  "defType": 15,
+  "category": 0,
+  "cutoff": 0.5,
+  "speedMod": 1.4
+ },
+ {
+  "idString": "flechettes",
+  "name": "Fléchettes",
+  "defType": 15,
+  "category": 0,
+  "split": 3,
+  "deviation": 0.7,
+  "damageMod": 0.4
+ },
+ {
+  "idString": "sabot_rounds",
+  "name": "Sabot Rounds",
+  "defType": 15,
+  "category": 0,
+  "rangeMod": 1.5,
+  "speedMod": 1.5,
+  "spreadMod": 0.6,
+  "damageMod": 0.9,
+  "tracerLengthMod": 1.2
+ },
+ {
+  "idString": "extended_mags",
+  "name": "Extended Mags",
+  "defType": 15,
+  "category": 0
+ },
+ {
+  "idString": "demo_expert",
+  "name": "Demo Expert",
+  "defType": 15,
+  "category": 0,
+  "updateInterval": 10000,
+  "rangeMod": 2,
+  "restoreAmount": 0.25
+ },
+ {
+  "idString": "advanced_athletics",
+  "name": "Advanced Athletics",
+  "defType": 15,
+  "category": 0,
+  "waterSpeedMod": 1.8055555555555556,
+  "smokeSpeedMod": 1.3
+ },
+ {
+  "idString": "toploaded",
+  "name": "Toploaded",
+  "defType": 15,
+  "category": 0,
+  "thresholds": [
+   [
+    0.2,
+    1.25
+   ],
+   [
+    0.49,
+    1.1
+   ]
+  ]
+ },
+ {
+  "idString": "infinite_ammo",
+  "name": "Infinite Ammo",
+  "defType": 15,
+  "category": 0,
+  "airdropCallerLimit": 3
+ },
+ {
+  "idString": "field_medic",
+  "name": "Field Medic",
+  "defType": 15,
+  "category": 0,
+  "usageMod": 1.5
+ },
+ {
+  "idString": "berserker",
+  "name": "Berserker",
+  "defType": 15,
+  "category": 0,
+  "speedMod": 1.2,
+  "damageMod": 1.2
+ },
+ {
+  "idString": "close_quarters_combat",
+  "name": "Close Quarters Combat",
+  "defType": 15,
+  "category": 0,
+  "cutoff": 50,
+  "reloadMod": 1.3,
+  "damageMod": 1.2
+ },
+ {
+  "idString": "low_profile",
+  "name": "Low Profile",
+  "defType": 15,
+  "category": 0,
+  "sizeMod": 0.8,
+  "explosionMod": 0.5
+ },
+ {
+  "idString": "tactical_reload",
+  "name": "Tactical Reload",
+  "defType": 15,
+  "category": 0,
+  "reloadMod": 1.25
+ },
+ {
+  "idString": "precision_recycling",
+  "name": "Precision Recycling",
+  "defType": 15,
+  "category": 0,
+  "updateInterval": 1000,
+  "hitReq": 2,
+  "accThreshold": 0.5,
+  "refund": 2,
+  "margin": 3
+ },
+ {
+  "idString": "loot_baron",
+  "name": "Loot Baron",
+  "defType": 15,
+  "category": 0,
+  "lootBonus": 1
+ },
+ {
+  "idString": "overclocked",
+  "name": "Overclocked",
+  "defType": 15,
+  "category": 0,
+  "fireRateMod": 0.65,
+  "spreadMod": 2
+ },
+ {
+  "idString": "plumpkin_gamble",
+  "name": "Plumpkin Gamble",
+  "defType": 15,
+  "category": 1,
+  "mechanical": true,
+  "noDrop": true,
+  "plumpkinGambleIgnore": true,
+  "infectedEffectIgnore": true
+ },
+ {
+  "idString": "plumpkin_shuffle",
+  "name": "Plumpkin Shuffle",
+  "defType": 15,
+  "category": 1,
+  "noDrop": true,
+  "plumpkinGambleIgnore": true,
+  "infectedEffectIgnore": true,
+  "mechanical": true
+ },
+ {
+  "idString": "lycanthropy",
+  "name": "Lycanthropy",
+  "defType": 15,
+  "category": 1,
+  "quality": "positive",
+  "speedMod": 1.3,
+  "healthMod": 1.5,
+  "regenRate": 1,
+  "damageMod": 2,
+  "noDrop": true,
+  "infectedEffectIgnore": true
+ },
+ {
+  "idString": "bloodthirst",
+  "name": "Bloodthirst",
+  "defType": 15,
+  "category": 1,
+  "quality": "neutral",
+  "updateInterval": 1000,
+  "speedMod": 1.5,
+  "speedBoostDuration": 2000,
+  "healthLoss": 1,
+  "healBonus": 25,
+  "adrenalineBonus": 25,
+  "noDrop": true
+ },
+ {
+  "idString": "plumpkin_bomb",
+  "name": "Plumpkin Bomb",
+  "defType": 15,
+  "category": 1,
+  "quality": "positive",
+  "damageMod": 1.2,
+  "noDrop": true
+ },
+ {
+  "idString": "shrouded",
+  "name": "Shrouded",
+  "defType": 15,
+  "category": 1,
+  "quality": "positive",
+  "updateInterval": 100,
+  "noDrop": true
+ },
+ {
+  "idString": "eternal_magnetism",
+  "name": "Eternal Magnetism",
+  "defType": 15,
+  "category": 1,
+  "quality": "positive",
+  "radius": 20,
+  "depletion": 0.05,
+  "spriteScale": 1.5,
+  "minHealth": 5,
+  "lootPush": 0.0005,
+  "noDrop": true,
+  "infectedEffectIgnore": true
+ },
+ {
+  "idString": "last_stand",
+  "name": "Last Stand",
+  "defType": 15,
+  "category": 1,
+  "quality": "positive",
+  "healthReq": 30,
+  "damageMod": 1.267,
+  "damageReceivedMod": 0.8,
+  "noDrop": true
+ },
+ {
+  "idString": "experimental_treatment",
+  "name": "Experimental Treatment",
+  "defType": 15,
+  "category": 1,
+  "quality": "neutral",
+  "adrenDecay": 0,
+  "adrenSet": 1,
+  "healthMod": 0.8,
+  "noDrop": true,
+  "infectedEffectIgnore": true
+ },
+ {
+  "idString": "engorged",
+  "name": "Engorged",
+  "defType": 15,
+  "category": 1,
+  "quality": "neutral",
+  "healthMod": 10,
+  "sizeMod": 1.05,
+  "killsLimit": 10,
+  "noDrop": true,
+  "infectedEffectIgnore": true
+ },
+ {
+  "idString": "baby_plumpkin_pie",
+  "name": "Baby Plumpkin Pie",
+  "defType": 15,
+  "category": 1,
+  "quality": "neutral",
+  "updateInterval": 10000,
+  "noDrop": true
+ },
+ {
+  "idString": "costumed",
+  "name": "Costumed",
+  "defType": 15,
+  "category": 1,
+  "quality": "neutral",
+  "choices": {
+   "oak_tree": 1,
+   "dormant_oak_tree": 1,
+   "maple_tree": 1,
+   "pine_tree": 1,
+   "birch_tree": 1,
+   "stump": 1,
+   "rock": 1,
+   "regular_crate": 1,
+   "barrel": 1,
+   "super_barrel": 1,
+   "vibrant_bush": 1,
+   "oak_leaf_pile": 1,
+   "hay_bale": 1,
+   "large_pumpkin": 1,
+   "clearing_boulder": 0.8,
+   "oil_tank": 0.8,
+   "stove": 0.8,
+   "grenade_crate": 0.75,
+   "flint_crate": 0.75,
+   "aegis_crate": 0.75,
+   "airdrop_crate": 0.1,
+   "loot_tree": 0.1,
+   "loot_barrel": 0.1,
+   "gold_rock": 0.1,
+   "baby_plumpkin": 0.01,
+   "plumpkin": 0.01,
+   "diseased_plumpkin": 0.01,
+   "large_refinery_barrel": 0.01
+  },
+  "noDrop": true,
+  "alwaysAllowSwap": true,
+  "infectedEffectIgnore": true
+ },
+ {
+  "idString": "plumpkin_blessing",
+  "name": "Plumpkin's Blessing",
+  "defType": 15,
+  "category": 1,
+  "quality": "positive",
+  "noDrop": true,
+  "qualityValue": 0.21
+ },
+ {
+  "idString": "torn_pockets",
+  "name": "Torn Pockets",
+  "defType": 15,
+  "category": 1,
+  "quality": "negative",
+  "updateInterval": 2000,
+  "dropCount": 2,
+  "noDrop": true
+ },
+ {
+  "idString": "claustrophobic",
+  "name": "Claustrophobic",
+  "defType": 15,
+  "category": 1,
+  "quality": "negative",
+  "speedMod": 0.75,
+  "noDrop": true
+ },
+ {
+  "idString": "laced_stimulants",
+  "name": "Laced Stimulants",
+  "defType": 15,
+  "category": 1,
+  "quality": "negative",
+  "healDmgRate": 0.5,
+  "lowerHpLimit": 5,
+  "noDrop": true
+ },
+ {
+  "idString": "rotten_plumpkin",
+  "name": "Rotten Plumpkin",
+  "defType": 15,
+  "category": 1,
+  "quality": "negative",
+  "updateInterval": 10000,
+  "emote": "vomiting_face",
+  "adrenLoss": 5,
+  "healthLoss": 5,
+  "decals": {
+   "ground": "vomit_pool",
+   "water": "vomit_pool_wtr"
+  },
+  "decalFadeTime": 30000,
+  "noDrop": true
+ },
+ {
+  "idString": "priority_target",
+  "name": "Priority Target",
+  "defType": 15,
+  "category": 1,
+  "quality": "negative",
+  "mapIndicator": "priority_target",
+  "noDrop": true
+ },
+ {
+  "idString": "butterfingers",
+  "name": "Butterfingers",
+  "defType": 15,
+  "category": 1,
+  "quality": "negative",
+  "reloadMod": 0.75,
+  "noDrop": true
+ },
+ {
+  "idString": "overweight",
+  "name": "Overweight",
+  "defType": 15,
+  "category": 1,
+  "quality": "negative",
+  "sizeMod": 1.3,
+  "noDrop": true
+ },
+ {
+  "idString": "aching_knees",
+  "name": "Aching Knees",
+  "defType": 15,
+  "category": 1,
+  "quality": "negative",
+  "updateInterval": 10000,
+  "noDrop": true
+ },
+ {
+  "idString": "infected",
+  "name": "Infected",
+  "defType": 15,
+  "category": 3,
+  "quality": "negative",
+  "updateInterval": 30000,
+  "noDrop": true,
+  "plumpkinGambleIgnore": true
+ },
+ {
+  "idString": "necrosis",
+  "name": "Necrosis",
+  "defType": 15,
+  "category": 3,
+  "updateInterval": 1000,
+  "dps": 0.78,
+  "infectionRadius": 20,
+  "infectionUnits": 5,
+  "minHealth": 5,
+  "hideInHUD": true,
+  "noDrop": true
+ },
+ {
+  "idString": "immunity",
+  "name": "Immunity",
+  "defType": 15,
+  "category": 3,
+  "quality": "positive",
+  "duration": 15000,
+  "noDrop": true,
+  "plumpkinGambleIgnore": true
+ },
+ {
+  "idString": "hollow_points",
+  "name": "Hollow Points",
+  "defType": 15,
+  "category": 2,
+  "damageMod": 1.1,
+  "soundMod": 75,
+  "highlightDuration": 5000,
+  "noDrop": true,
+  "infectedEffectIgnore": true
+ },
+ {
+  "idString": "experimental_forcefield",
+  "name": "Experimental Forcefield",
+  "defType": 15,
+  "category": 2,
+  "noDrop": true,
+  "shieldRegenRate": 1,
+  "shieldRespawnTime": 20000,
+  "shieldObtainSound": "shield_obtained",
+  "shieldDestroySound": "shield_destroyed",
+  "shieldHitSound": "glass",
+  "shieldParticle": "window_particle",
+  "infectedEffectIgnore": true
+ },
+ {
+  "idString": "thermal_goggles",
+  "name": "Thermal Goggles",
+  "defType": 15,
+  "category": 2,
+  "noDrop": true,
+  "detectionRadius": 100,
+  "infectedEffectIgnore": true
+ },
+ {
+  "idString": "overdrive",
+  "name": "Overdrive",
+  "defType": 15,
+  "category": 2,
+  "quality": "negative",
+  "plumpkinGambleIgnore": true,
+  "infectedEffectIgnore": true,
+  "noDrop": true,
+  "particle": "charged_particle",
+  "activatedSound": "overdrive",
+  "requiredKills": 0,
+  "speedMod": 1.25,
+  "speedBoostDuration": 10000,
+  "sizeMod": 1.05,
+  "healBonus": 25,
+  "adrenalineBonus": 25,
+  "cooldown": 12000
+ }
+]

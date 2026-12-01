@@ -1,0 +1,1410 @@
+[
+ {
+  "idString": "g19_bullet",
+  "name": "G19 Bullet",
+  "defType": 5,
+  "damage": 13,
+  "obstacleMultiplier": 1,
+  "speed": 0.22,
+  "range": 120,
+  "tracer": {
+   "color": 16777088,
+   "saturatedColor": 16771584
+  }
+ },
+ {
+  "idString": "cz75a_bullet",
+  "name": "CZ-75A Bullet",
+  "defType": 5,
+  "damage": 9,
+  "obstacleMultiplier": 1,
+  "speed": 0.18,
+  "range": 70,
+  "tracer": {
+   "color": 16777088,
+   "saturatedColor": 16771584
+  }
+ },
+ {
+  "idString": "m1895_bullet",
+  "name": "M1895 Bullet",
+  "defType": 5,
+  "damage": 24.5,
+  "obstacleMultiplier": 1.5,
+  "speed": 0.26,
+  "range": 160,
+  "tracer": {
+   "color": 8454143,
+   "saturatedColor": 19967
+  }
+ },
+ {
+  "idString": "deagle_bullet",
+  "name": "DEagle Bullet",
+  "defType": 5,
+  "damage": 37,
+  "obstacleMultiplier": 1.25,
+  "speed": 0.22,
+  "range": 130,
+  "tracer": {
+   "color": 14862608,
+   "saturatedColor": 16760576
+  }
+ },
+ {
+  "idString": "rsh12_bullet",
+  "name": "RSh-12 Bullet",
+  "defType": 5,
+  "damage": 60,
+  "obstacleMultiplier": 1,
+  "speed": 0.3,
+  "range": 120,
+  "tracer": {
+   "color": 2105376,
+   "saturatedColor": 5526612,
+   "opacity": 0.3,
+   "width": 1.5
+  }
+ },
+ {
+  "idString": "mp5k_bullet",
+  "name": "MP5k Bullet",
+  "defType": 5,
+  "damage": 12.75,
+  "obstacleMultiplier": 1.025,
+  "speed": 0.25,
+  "range": 100,
+  "tracer": {
+   "color": 16777088,
+   "saturatedColor": 16771584
+  }
+ },
+ {
+  "idString": "psm_bullet",
+  "name": "PSM Bullet",
+  "defType": 5,
+  "damage": 17,
+  "obstacleMultiplier": 1.5,
+  "speed": 0.26,
+  "range": 160,
+  "tracer": {
+   "color": 16746567,
+   "saturatedColor": 16733440
+  }
+ },
+ {
+  "idString": "ots23_bullet",
+  "name": "OTs-23 Bullet",
+  "defType": 5,
+  "damage": 12.5,
+  "obstacleMultiplier": 1.5,
+  "speed": 0.26,
+  "range": 160,
+  "tracer": {
+   "color": 16746567,
+   "saturatedColor": 16733440
+  }
+ },
+ {
+  "idString": "yesaul_bullet",
+  "name": "Yesaul Bullet",
+  "defType": 5,
+  "damage": 35,
+  "obstacleMultiplier": 1,
+  "speed": 0.375,
+  "range": 170,
+  "tracer": {
+   "color": 16746567,
+   "saturatedColor": 16733440,
+   "width": 1.1,
+   "length": 1.4
+  }
+ },
+ {
+  "idString": "saf200_bullet",
+  "name": "SAF-200 Bullet",
+  "defType": 5,
+  "damage": 16,
+  "obstacleMultiplier": 1,
+  "speed": 0.28,
+  "range": 140,
+  "tracer": {
+   "color": 16777088,
+   "saturatedColor": 16771584
+  }
+ },
+ {
+  "idString": "micro_uzi_bullet",
+  "name": "Micro Uzi Bullet",
+  "defType": 5,
+  "damage": 7.75,
+  "obstacleMultiplier": 1,
+  "speed": 0.16,
+  "range": 85,
+  "tracer": {
+   "color": 16777088,
+   "saturatedColor": 16771584
+  }
+ },
+ {
+  "idString": "mpx_bullet",
+  "name": "MPX Bullet",
+  "defType": 5,
+  "damage": 11,
+  "obstacleMultiplier": 1,
+  "speed": 0.25,
+  "range": 130,
+  "tracer": {
+   "color": 16777088,
+   "saturatedColor": 16771584
+  }
+ },
+ {
+  "idString": "vector_bullet",
+  "name": "Vector Bullet",
+  "defType": 5,
+  "damage": 9,
+  "obstacleMultiplier": 1,
+  "speed": 0.27,
+  "range": 80,
+  "tracer": {
+   "color": 16777088,
+   "saturatedColor": 16771584
+  }
+ },
+ {
+  "idString": "pp19_bullet",
+  "name": "PP-19 Bizon Bullet",
+  "defType": 5,
+  "damage": 12.5,
+  "obstacleMultiplier": 1,
+  "speed": 0.25,
+  "range": 170,
+  "tracer": {
+   "color": 16777088,
+   "saturatedColor": 16771584
+  }
+ },
+ {
+  "idString": "ak47_bullet",
+  "name": "AK-47 Bullet",
+  "defType": 5,
+  "damage": 14,
+  "obstacleMultiplier": 1.5,
+  "speed": 0.26,
+  "range": 160,
+  "tracer": {
+   "color": 8454143,
+   "saturatedColor": 19967
+  }
+ },
+ {
+  "idString": "mcx_spear_bullet",
+  "name": "MCX Spear Bullet",
+  "defType": 5,
+  "damage": 16,
+  "obstacleMultiplier": 1.5,
+  "speed": 0.3,
+  "range": 180,
+  "tracer": {
+   "color": 8454143,
+   "saturatedColor": 19967,
+   "length": 1.4
+  }
+ },
+ {
+  "idString": "svu_bullet",
+  "name": "SVU-A Bullet",
+  "defType": 5,
+  "damage": 19,
+  "obstacleMultiplier": 1.5,
+  "speed": 0.3,
+  "range": 180,
+  "tracer": {
+   "color": 8454143,
+   "saturatedColor": 19967,
+   "length": 1.4,
+   "opacity": 0.15
+  }
+ },
+ {
+  "idString": "m16a2_bullet",
+  "name": "M16A2 Bullet",
+  "defType": 5,
+  "damage": 19,
+  "obstacleMultiplier": 1.5,
+  "speed": 0.3,
+  "range": 180,
+  "tracer": {
+   "color": 8454016,
+   "saturatedColor": 59136
+  }
+ },
+ {
+  "idString": "aug_bullet",
+  "name": "AUG Bullet",
+  "defType": 5,
+  "damage": 10.5,
+  "obstacleMultiplier": 1.5,
+  "speed": 0.28,
+  "range": 160,
+  "tracer": {
+   "color": 8454016,
+   "saturatedColor": 59136
+  }
+ },
+ {
+  "idString": "arx160_bullet",
+  "name": "ARX-160 Bullet",
+  "defType": 5,
+  "damage": 12.25,
+  "obstacleMultiplier": 1.5,
+  "speed": 0.26,
+  "range": 160,
+  "tracer": {
+   "color": 8454143,
+   "saturatedColor": 19967
+  }
+ },
+ {
+  "idString": "acr_bullet",
+  "name": "ACR Bullet",
+  "defType": 5,
+  "damage": 14.5,
+  "obstacleMultiplier": 1.5,
+  "speed": 0.28,
+  "range": 160,
+  "tracer": {
+   "color": 8454016,
+   "saturatedColor": 59136,
+   "opacity": 0.15
+  }
+ },
+ {
+  "idString": "shak12_bullet",
+  "name": "ShAK-12 Bullet",
+  "defType": 5,
+  "damage": 17.5,
+  "obstacleMultiplier": 1.5,
+  "speed": 0.26,
+  "range": 60,
+  "tracer": {
+   "color": 2105376,
+   "saturatedColor": 5526612,
+   "width": 1.3
+  }
+ },
+ {
+  "idString": "aks74u_bullet",
+  "name": "AKs-74u Bullet",
+  "defType": 5,
+  "damage": 10.45,
+  "obstacleMultiplier": 1.5,
+  "speed": 0.26,
+  "range": 160,
+  "tracer": {
+   "color": 16746567,
+   "saturatedColor": 16733440
+  }
+ },
+ {
+  "idString": "an94_bullet",
+  "name": "AN-94 Bullet",
+  "defType": 5,
+  "damage": 24,
+  "obstacleMultiplier": 1.5,
+  "speed": 0.32,
+  "range": 160,
+  "tracer": {
+   "color": 16746567,
+   "saturatedColor": 16733440
+  }
+ },
+ {
+  "idString": "as_val_bullet",
+  "name": "AS Val Bullet",
+  "defType": 5,
+  "damage": 18,
+  "obstacleMultiplier": 1.5,
+  "speed": 0.25,
+  "range": 160,
+  "tracer": {
+   "color": 16777088,
+   "saturatedColor": 16771584,
+   "opacity": 0.15,
+   "length": 1.5
+  }
+ },
+ {
+  "idString": "fn_fal_bullet",
+  "name": "FN FAL Bullet",
+  "defType": 5,
+  "damage": 16.5,
+  "obstacleMultiplier": 2,
+  "speed": 0.3,
+  "range": 180,
+  "tracer": {
+   "color": 8454143,
+   "saturatedColor": 19967,
+   "width": 1.1,
+   "length": 1.4
+  }
+ },
+ {
+  "idString": "stoner_63_bullet",
+  "name": "Stoner 63 Bullet",
+  "defType": 5,
+  "damage": 14.25,
+  "obstacleMultiplier": 2,
+  "speed": 0.28,
+  "range": 180,
+  "tracer": {
+   "color": 8454016,
+   "saturatedColor": 59136,
+   "width": 1.1,
+   "length": 1.4
+  }
+ },
+ {
+  "idString": "mg5_bullet",
+  "name": "MG5 Bullet",
+  "defType": 5,
+  "damage": 16.5,
+  "obstacleMultiplier": 1.5,
+  "speed": 0.26,
+  "range": 180,
+  "tracer": {
+   "color": 8454143,
+   "saturatedColor": 19967,
+   "width": 1.1,
+   "length": 1.4
+  }
+ },
+ {
+  "idString": "negev_bullet",
+  "name": "Negev SF Bullet",
+  "defType": 5,
+  "damage": 13.25,
+  "obstacleMultiplier": 1.5,
+  "speed": 0.28,
+  "range": 160,
+  "tracer": {
+   "color": 8454016,
+   "saturatedColor": 59136,
+   "width": 1.1,
+   "length": 1.4
+  }
+ },
+ {
+  "idString": "mg36_bullet",
+  "name": "MG36 Bullet",
+  "defType": 5,
+  "damage": 11,
+  "obstacleMultiplier": 2,
+  "speed": 0.28,
+  "range": 160,
+  "tracer": {
+   "color": 8454016,
+   "saturatedColor": 59136
+  }
+ },
+ {
+  "idString": "pk61_bullet",
+  "name": "PK-61 Bullet",
+  "defType": 5,
+  "damage": 17,
+  "obstacleMultiplier": 2,
+  "speed": 0.32,
+  "range": 250,
+  "tracer": {
+   "color": 8454143,
+   "saturatedColor": 19967,
+   "width": 1.1,
+   "length": 1.4
+  }
+ },
+ {
+  "idString": "rpk74_bullet",
+  "name": "RPK-74 Bullet",
+  "defType": 5,
+  "damage": 14,
+  "obstacleMultiplier": 2,
+  "speed": 0.28,
+  "range": 180,
+  "tracer": {
+   "color": 16746567,
+   "saturatedColor": 16733440,
+   "width": 1.1,
+   "length": 1.4
+  }
+ },
+ {
+  "idString": "rpk16_bullet",
+  "name": "RPK-16 Bullet",
+  "defType": 5,
+  "damage": 13,
+  "obstacleMultiplier": 2.25,
+  "speed": 0.35,
+  "range": 180,
+  "tracer": {
+   "color": 16746567,
+   "saturatedColor": 16733440,
+   "width": 1.1,
+   "length": 1.4
+  }
+ },
+ {
+  "idString": "m3k_bullet",
+  "name": "M3K Bullet",
+  "defType": 5,
+  "damage": 9,
+  "obstacleMultiplier": 1,
+  "speed": 0.2,
+  "range": 80,
+  "tracer": {
+   "color": 16763080,
+   "saturatedColor": 16071997
+  }
+ },
+ {
+  "idString": "model_37_bullet",
+  "name": "Model 37 Bullet",
+  "defType": 5,
+  "damage": 10,
+  "obstacleMultiplier": 1,
+  "speed": 0.16,
+  "range": 48,
+  "tracer": {
+   "color": 16763080,
+   "saturatedColor": 16071997,
+   "length": 0.7
+  }
+ },
+ {
+  "idString": "hp18_bullet",
+  "name": "HP-18 Bullet",
+  "defType": 5,
+  "damage": 4,
+  "obstacleMultiplier": 1,
+  "speed": 0.12,
+  "range": 40,
+  "tracer": {
+   "color": 16763080,
+   "saturatedColor": 16071997,
+   "length": 0.5
+  }
+ },
+ {
+  "idString": "badlander_bullet",
+  "name": "Badlander Bullet",
+  "defType": 5,
+  "damage": 10,
+  "obstacleMultiplier": 1,
+  "speed": 0.16,
+  "range": 48,
+  "tracer": {
+   "color": 16763080,
+   "saturatedColor": 16071997,
+   "length": 0.5
+  }
+ },
+ {
+  "idString": "usas12_bullet",
+  "name": "USAS-12 Bullet",
+  "defType": 5,
+  "damage": 5,
+  "obstacleMultiplier": 1,
+  "speed": 0.22,
+  "range": 50,
+  "onHitExplosion": "usas_explosion",
+  "explodeOnImpact": true,
+  "allowRangeOverride": true,
+  "tracer": {
+   "color": 16711680,
+   "saturatedColor": 16079933,
+   "length": 0.5
+  }
+ },
+ {
+  "idString": "vepr12_bullet",
+  "name": "Vepr-12 Bullet",
+  "defType": 5,
+  "damage": 10,
+  "obstacleMultiplier": 1,
+  "speed": 0.16,
+  "range": 48,
+  "tracer": {
+   "color": 16763080,
+   "saturatedColor": 16071997,
+   "length": 0.5
+  }
+ },
+ {
+  "idString": "stevens_555_bullet",
+  "name": "Stevens 555 Bullet",
+  "defType": 5,
+  "damage": 9,
+  "obstacleMultiplier": 1,
+  "speed": 0.2,
+  "range": 80,
+  "tracer": {
+   "color": 16763080,
+   "saturatedColor": 16071997
+  }
+ },
+ {
+  "idString": "m590m_bullet",
+  "name": "M590M Bullet",
+  "defType": 5,
+  "damage": 5,
+  "obstacleMultiplier": 1,
+  "speed": 0.22,
+  "range": 50,
+  "onHitExplosion": "m590m_explosion",
+  "explodeOnImpact": true,
+  "allowRangeOverride": true,
+  "tracer": {
+   "color": 16711680,
+   "saturatedColor": 16079933,
+   "length": 0.5
+  }
+ },
+ {
+  "idString": "mp153_bullet",
+  "name": "MP-153 Bullet",
+  "defType": 5,
+  "damage": 78,
+  "obstacleMultiplier": 1,
+  "speed": 0.25,
+  "range": 120,
+  "tracer": {
+   "color": 16763080,
+   "saturatedColor": 16071997,
+   "width": 2,
+   "length": 1.3
+  }
+ },
+ {
+  "idString": "dp12_bullet",
+  "name": "DP-12 Bullet",
+  "defType": 5,
+  "damage": 10,
+  "obstacleMultiplier": 1,
+  "speed": 0.165,
+  "range": 50,
+  "tracer": {
+   "color": 16763080,
+   "saturatedColor": 16071997,
+   "length": 0.67
+  }
+ },
+ {
+  "idString": "mosin_nagant_bullet",
+  "name": "Mosin-Nagant Bullet",
+  "defType": 5,
+  "damage": 70,
+  "obstacleMultiplier": 1,
+  "speed": 0.33,
+  "range": 250,
+  "tracer": {
+   "color": 8454143,
+   "saturatedColor": 19967,
+   "width": 1.4,
+   "length": 2.5
+  }
+ },
+ {
+  "idString": "tango_51_bullet",
+  "name": "Tango 51 Bullet",
+  "defType": 5,
+  "damage": 79,
+  "obstacleMultiplier": 1,
+  "speed": 0.4,
+  "range": 280,
+  "tracer": {
+   "color": 8454143,
+   "saturatedColor": 19967,
+   "width": 1.6,
+   "length": 3.5
+  }
+ },
+ {
+  "idString": "cz600_bullet",
+  "name": "CZ-600 Bullet",
+  "defType": 5,
+  "damage": 55,
+  "obstacleMultiplier": 1,
+  "speed": 0.3,
+  "range": 250,
+  "tracer": {
+   "color": 8454016,
+   "saturatedColor": 59136,
+   "width": 1.3,
+   "length": 2.4
+  }
+ },
+ {
+  "idString": "l115a1_bullet",
+  "name": "L115A1 Bullet",
+  "defType": 5,
+  "damage": 150,
+  "obstacleMultiplier": 1,
+  "speed": 0.5,
+  "tracer": {
+   "color": 4227072,
+   "saturatedColor": 9622033,
+   "width": 2.5,
+   "length": 4
+  },
+  "range": 300
+ },
+ {
+  "idString": "rgs_bullet",
+  "name": "RG Scout Bullet",
+  "defType": 5,
+  "damage": 65,
+  "obstacleMultiplier": 1,
+  "speed": 0.33,
+  "range": 270,
+  "tracer": {
+   "color": 8454016,
+   "saturatedColor": 59136,
+   "width": 1.3,
+   "length": 2.4
+  },
+  "lastShotFX": true
+ },
+ {
+  "idString": "vks_bullet",
+  "name": "VKS Vykhlop Bullet",
+  "defType": 5,
+  "damage": 95,
+  "obstacleMultiplier": 1,
+  "speed": 0.27,
+  "range": 180,
+  "tracer": {
+   "color": 2105376,
+   "saturatedColor": 5526612,
+   "width": 2,
+   "length": 2,
+   "opacity": 0.3
+  }
+ },
+ {
+  "idString": "ulr338_bullet",
+  "name": "ULR-338 Bullet",
+  "defType": 5,
+  "damage": 185,
+  "obstacleMultiplier": 1.5,
+  "speed": 0.45,
+  "tracer": {
+   "color": 4227072,
+   "saturatedColor": 9622033,
+   "width": 2.5,
+   "length": 4
+  },
+  "range": 450
+ },
+ {
+  "idString": "ssg82_bullet",
+  "name": "SSG 82 Bullet",
+  "defType": 5,
+  "damage": 65,
+  "obstacleMultiplier": 1,
+  "speed": 0.45,
+  "range": 275,
+  "tracer": {
+   "color": 16746567,
+   "saturatedColor": 16733440,
+   "width": 1.3,
+   "length": 2.5
+  }
+ },
+ {
+  "idString": "vss_bullet",
+  "name": "VSS Vintorez Bullet",
+  "defType": 5,
+  "damage": 30,
+  "obstacleMultiplier": 1.5,
+  "speed": 0.25,
+  "range": 160,
+  "tracer": {
+   "color": 16777088,
+   "saturatedColor": 16771584,
+   "opacity": 0.15,
+   "length": 1.5
+  }
+ },
+ {
+  "idString": "sr25_bullet",
+  "name": "SR-25 Bullet",
+  "defType": 5,
+  "damage": 33,
+  "obstacleMultiplier": 1.5,
+  "speed": 0.3,
+  "range": 230,
+  "tracer": {
+   "color": 8454143,
+   "saturatedColor": 19967,
+   "length": 1.5
+  }
+ },
+ {
+  "idString": "mini14_bullet",
+  "name": "Mini-14 Bullet",
+  "defType": 5,
+  "damage": 25.5,
+  "obstacleMultiplier": 1.5,
+  "speed": 0.3,
+  "range": 230,
+  "tracer": {
+   "color": 8454016,
+   "saturatedColor": 59136,
+   "length": 1.5
+  }
+ },
+ {
+  "idString": "m1_garand_bullet",
+  "name": "M1 Garand Bullet",
+  "defType": 5,
+  "damage": 48,
+  "obstacleMultiplier": 1,
+  "speed": 0.35,
+  "range": 230,
+  "tracer": {
+   "color": 8454143,
+   "saturatedColor": 19967,
+   "length": 2,
+   "width": 1.5
+  },
+  "lastShotFX": true
+ },
+ {
+  "idString": "model_89_bullet",
+  "name": "Model 89 Bullet",
+  "defType": 5,
+  "damage": 55,
+  "obstacleMultiplier": 1.5,
+  "speed": 0.31,
+  "range": 250,
+  "tracer": {
+   "color": 2105376,
+   "saturatedColor": 5526612,
+   "width": 1.8,
+   "length": 1.5
+  }
+ },
+ {
+  "idString": "sks_bullet",
+  "name": "SKS Bullet",
+  "defType": 5,
+  "damage": 23,
+  "obstacleMultiplier": 1.5,
+  "speed": 0.27,
+  "range": 180,
+  "tracer": {
+   "color": 8454143,
+   "saturatedColor": 19967,
+   "length": 1.2
+  }
+ },
+ {
+  "idString": "blr_bullet",
+  "name": "BLR 556 Bullet",
+  "defType": 5,
+  "damage": 45,
+  "obstacleMultiplier": 1,
+  "speed": 0.32,
+  "range": 200,
+  "tracer": {
+   "color": 8454016,
+   "saturatedColor": 59136,
+   "width": 1.5,
+   "length": 1.3
+  }
+ },
+ {
+  "idString": "mk18_bullet",
+  "name": "Mk-18 Mjölnir Bullet",
+  "defType": 5,
+  "damage": 90,
+  "obstacleMultiplier": 1.5,
+  "speed": 0.4,
+  "tracer": {
+   "color": 4227072,
+   "saturatedColor": 9622033,
+   "width": 1.8,
+   "length": 3
+  },
+  "range": 250
+ },
+ {
+  "idString": "mk14_bullet",
+  "name": "Mk 14 EBR Bullet",
+  "defType": 5,
+  "damage": 25,
+  "obstacleMultiplier": 1.5,
+  "speed": 0.35,
+  "range": 200,
+  "tracer": {
+   "color": 8454143,
+   "saturatedColor": 19967,
+   "length": 1.4,
+   "opacity": 0.15
+  }
+ },
+ {
+  "idString": "m202_bullet",
+  "name": "M202-F Bullet",
+  "defType": 5,
+  "damage": 20,
+  "obstacleMultiplier": 1,
+  "speed": 0.15,
+  "range": 135,
+  "onHitExplosion": "m202_explosion",
+  "explodeOnImpact": true,
+  "tracer": {
+   "color": 16777215,
+   "saturatedColor": 16777215,
+   "image": "baby_plumpkin_trail",
+   "spinSpeed": 0.075
+  },
+  "trail": {
+   "frame": "small_gas",
+   "interval": 5,
+   "amount": 3,
+   "tint": 7368816,
+   "alpha": {
+    "min": 0.6,
+    "max": 0.85
+   },
+   "scale": {
+    "min": 0.1,
+    "max": 0.2
+   },
+   "spreadSpeed": {
+    "min": 1,
+    "max": 3
+   },
+   "lifetime": {
+    "min": 1500,
+    "max": 3000
+   }
+  },
+  "ignoreCoolerGraphics": true,
+  "infection": 100
+ },
+ {
+  "idString": "seedshot_bullet",
+  "name": "Seedshot Bullet",
+  "defType": 5,
+  "damage": 2,
+  "obstacleMultiplier": 1.5,
+  "speed": 0.22,
+  "range": 180,
+  "tracer": {
+   "color": 16777215,
+   "saturatedColor": 16777215,
+   "image": "seed_trail",
+   "length": 1.4
+  },
+  "noReflect": true,
+  "onHitProjectile": "proj_seed"
+ },
+ {
+  "idString": "vaccinator_bullet",
+  "name": "Vaccinator Bullet",
+  "defType": 5,
+  "damage": 11,
+  "teammateHeal": 2,
+  "obstacleMultiplier": 1,
+  "speed": 0.18,
+  "range": 70,
+  "tracer": {
+   "color": 16777215,
+   "saturatedColor": 16777215,
+   "image": "needle_trail",
+   "length": 1.4
+  },
+  "enemySpeedMultiplier": {
+   "duration": 1250,
+   "multiplier": 0.9
+  }
+ },
+ {
+  "idString": "firework_launcher_bullet",
+  "name": "Firework Launcher Bullet",
+  "defType": 5,
+  "damage": 20,
+  "obstacleMultiplier": 1,
+  "speed": 0.15,
+  "range": 120,
+  "onHitExplosion": "firework_launcher_explosion",
+  "explodeOnImpact": true,
+  "tracer": {
+   "color": 16777215,
+   "saturatedColor": 16777215,
+   "image": "firework_rocket_trail"
+  },
+  "trail": {
+   "frame": "small_gas",
+   "interval": 17,
+   "amount": 5,
+   "tint": -1,
+   "alpha": {
+    "min": 0.4,
+    "max": 0.8
+   },
+   "scale": {
+    "min": 0.1,
+    "max": 0.2
+   },
+   "spreadSpeed": {
+    "min": 1,
+    "max": 3
+   },
+   "lifetime": {
+    "min": 2500,
+    "max": 5000
+   }
+  }
+ },
+ {
+  "idString": "aged_seedshot_bullet",
+  "name": "booo very scary Bullet",
+  "defType": 5,
+  "damage": 8,
+  "obstacleMultiplier": 1.65,
+  "speed": 0.245,
+  "range": 180,
+  "tracer": {
+   "color": 16777215,
+   "saturatedColor": 16777215,
+   "image": "seed_trail",
+   "length": 1.4
+  },
+  "noReflect": true,
+  "onHitProjectile": "proj_seed"
+ },
+ {
+  "idString": "icicle_bow_bullet",
+  "name": "Icicle Bow Bullet",
+  "defType": 5,
+  "damage": 75,
+  "obstacleMultiplier": 0.5,
+  "speed": 0.39,
+  "range": 275,
+  "tracer": {
+   "color": 16777215,
+   "saturatedColor": 16777215,
+   "image": "icicle_trail",
+   "length": 1.4
+  },
+  "noReflect": true
+ },
+ {
+  "idString": "g17_scoped_bullet",
+  "name": "G17 (scoped) Bullet",
+  "defType": 5,
+  "damage": 2,
+  "obstacleMultiplier": 0.5,
+  "speed": 0.1,
+  "range": 70,
+  "tracer": {
+   "color": 16744448,
+   "saturatedColor": 16103485,
+   "width": 0.7,
+   "opacity": 0.85
+  }
+ },
+ {
+  "idString": "death_ray_bullet",
+  "name": "Death Ray Bullet",
+  "defType": 5,
+  "damage": 800,
+  "obstacleMultiplier": 2,
+  "speed": 4,
+  "range": 800,
+  "tracer": {
+   "color": 16777215,
+   "saturatedColor": 16777215,
+   "image": "power_cell_trail",
+   "length": 10
+  }
+ },
+ {
+  "idString": "revitalizer_bullet",
+  "name": "Revitalizer Bullet",
+  "defType": 5,
+  "damage": 10,
+  "obstacleMultiplier": 1,
+  "speed": 0.16,
+  "range": 48,
+  "tracer": {
+   "color": 16763080,
+   "saturatedColor": 16071997,
+   "length": 0.7
+  }
+ },
+ {
+  "idString": "barrel_explosion_bullet",
+  "name": "Barrel Bullet",
+  "defType": 5,
+  "shrapnel": true,
+  "damage": 2,
+  "obstacleMultiplier": 1,
+  "speed": 0.08,
+  "range": 20,
+  "rangeVariance": 1,
+  "tracer": {
+   "color": 1907997,
+   "saturatedColor": 3552822
+  }
+ },
+ {
+  "idString": "stove_explosion_bullet",
+  "name": "Stove Bullet",
+  "defType": 5,
+  "shrapnel": true,
+  "damage": 10,
+  "obstacleMultiplier": 1,
+  "speed": 0.08,
+  "range": 20,
+  "rangeVariance": 1,
+  "tracer": {
+   "color": 1907997,
+   "saturatedColor": 3552822
+  }
+ },
+ {
+  "idString": "fireplace_explosion_bullet",
+  "name": "Fireplace Bullet",
+  "defType": 5,
+  "shrapnel": true,
+  "damage": 5,
+  "obstacleMultiplier": 5,
+  "speed": 0.1,
+  "range": 20,
+  "rangeVariance": 1,
+  "tracer": {
+   "color": 1907997,
+   "saturatedColor": 3552822
+  }
+ },
+ {
+  "idString": "control_panel_explosion_bullet",
+  "name": "Control Panel Bullet",
+  "defType": 5,
+  "shrapnel": true,
+  "damage": 10,
+  "obstacleMultiplier": 1,
+  "speed": 0.08,
+  "range": 20,
+  "rangeVariance": 1,
+  "tracer": {
+   "color": 1907997,
+   "saturatedColor": 3552822
+  }
+ },
+ {
+  "idString": "super_barrel_explosion_bullet",
+  "name": "Super Barrel Bullet",
+  "defType": 5,
+  "shrapnel": true,
+  "damage": 4,
+  "obstacleMultiplier": 2,
+  "speed": 0.08,
+  "range": 30,
+  "rangeVariance": 1,
+  "tracer": {
+   "color": 1907997,
+   "saturatedColor": 3552822
+  }
+ },
+ {
+  "idString": "small_refinery_barrel_explosion_bullet",
+  "name": "Small Refinery Barrel Bullet",
+  "defType": 5,
+  "shrapnel": true,
+  "damage": 12,
+  "obstacleMultiplier": 2,
+  "speed": 0.08,
+  "range": 30,
+  "rangeVariance": 1,
+  "tracer": {
+   "color": 1907997,
+   "saturatedColor": 3552822
+  }
+ },
+ {
+  "idString": "large_refinery_barrel_explosion_bullet",
+  "name": "Large Refinery Barrel Bullet",
+  "defType": 5,
+  "shrapnel": true,
+  "damage": 15,
+  "obstacleMultiplier": 3,
+  "speed": 0.08,
+  "range": 60,
+  "rangeVariance": 1,
+  "tracer": {
+   "color": 1907997,
+   "saturatedColor": 3552822
+  }
+ },
+ {
+  "idString": "silo_explosion_bullet",
+  "name": "Silo Bullet",
+  "defType": 5,
+  "shrapnel": true,
+  "damage": 15,
+  "obstacleMultiplier": 9999,
+  "speed": 0.8,
+  "range": 60,
+  "rangeVariance": 1,
+  "tracer": {
+   "color": 1907997,
+   "saturatedColor": 3552822
+  }
+ },
+ {
+  "idString": "propane_tank_explosion_bullet",
+  "name": "Propane Tank Bullet",
+  "defType": 5,
+  "shrapnel": true,
+  "damage": 2,
+  "obstacleMultiplier": 1,
+  "speed": 0.08,
+  "range": 20,
+  "rangeVariance": 1,
+  "tracer": {
+   "color": 1907997,
+   "saturatedColor": 3552822
+  }
+ },
+ {
+  "idString": "usas_explosion_bullet",
+  "name": "USAS-12 Bullet",
+  "defType": 5,
+  "shrapnel": true,
+  "damage": 2,
+  "obstacleMultiplier": 1.5,
+  "speed": 0.06,
+  "range": 7,
+  "rangeVariance": 1,
+  "tracer": {
+   "color": 1907997,
+   "saturatedColor": 3552822
+  }
+ },
+ {
+  "idString": "m590m_explosion_bullet",
+  "name": "M590M Bullet",
+  "defType": 5,
+  "shrapnel": true,
+  "damage": 3,
+  "obstacleMultiplier": 1.5,
+  "speed": 0.06,
+  "range": 7,
+  "rangeVariance": 1,
+  "tracer": {
+   "color": 1907997,
+   "saturatedColor": 3552822
+  }
+ },
+ {
+  "idString": "firework_launcher_explosion_bullet",
+  "name": "Firework Launcher Bullet",
+  "defType": 5,
+  "shrapnel": true,
+  "damage": 3,
+  "obstacleMultiplier": 1.5,
+  "speed": 0.06,
+  "range": 10,
+  "rangeVariance": 1,
+  "tracer": {
+   "color": -1,
+   "saturatedColor": 16777215
+  }
+ },
+ {
+  "idString": "confetti_grenade_explosion_bullet",
+  "name": "Confetti Grenade Bullet",
+  "defType": 5,
+  "shrapnel": true,
+  "damage": 3,
+  "obstacleMultiplier": 1,
+  "speed": 0.08,
+  "range": 20,
+  "rangeVariance": 1,
+  "tracer": {
+   "color": -1,
+   "saturatedColor": 16777215
+  }
+ },
+ {
+  "idString": "seed_explosion_bullet",
+  "name": "Seedshot Bullet",
+  "defType": 5,
+  "shrapnel": true,
+  "damage": 1,
+  "obstacleMultiplier": 3,
+  "speed": 0.04,
+  "range": 8,
+  "rangeVariance": 1,
+  "tracer": {
+   "color": 14919776,
+   "saturatedColor": 16777215
+  }
+ },
+ {
+  "idString": "infected_seed_explosion_bullet",
+  "name": "Seed Bullet",
+  "defType": 5,
+  "shrapnel": true,
+  "damage": 1,
+  "obstacleMultiplier": 3,
+  "speed": 0.04,
+  "range": 8,
+  "rangeVariance": 1,
+  "tracer": {
+   "color": 9063536,
+   "saturatedColor": 16777215
+  }
+ },
+ {
+  "idString": "infected_seed_explosion_m202_bullet",
+  "name": "M202-F Bullet",
+  "defType": 5,
+  "shrapnel": true,
+  "damage": 1,
+  "obstacleMultiplier": 3,
+  "speed": 0.04,
+  "range": 8,
+  "rangeVariance": 1,
+  "tracer": {
+   "color": 9063536,
+   "saturatedColor": 16777215
+  }
+ },
+ {
+  "idString": "coal_explosion_bullet",
+  "name": "Coal Bullet",
+  "defType": 5,
+  "shrapnel": true,
+  "damage": 3,
+  "obstacleMultiplier": 1,
+  "speed": 0.08,
+  "range": 10,
+  "rangeVariance": 1,
+  "tracer": {
+   "color": 0,
+   "saturatedColor": 16777215
+  }
+ },
+ {
+  "idString": "frag_grenade_explosion_bullet",
+  "name": "Frag Grenade Bullet",
+  "defType": 5,
+  "shrapnel": true,
+  "damage": 15,
+  "obstacleMultiplier": 1,
+  "speed": 0.08,
+  "range": 20,
+  "rangeVariance": 1,
+  "tracer": {
+   "color": 1907997,
+   "saturatedColor": 3552822
+  }
+ },
+ {
+  "idString": "smoke_grenade_explosion_bullet",
+  "name": "Smoke Grenade Bullet",
+  "defType": 5,
+  "shrapnel": false,
+  "damage": 0,
+  "obstacleMultiplier": 0,
+  "speed": 0,
+  "range": 0,
+  "tracer": {
+   "color": 16777215,
+   "saturatedColor": 16777215
+  }
+ },
+ {
+  "idString": "c4_explosion_bullet",
+  "name": "C4 Bullet",
+  "defType": 5,
+  "shrapnel": true,
+  "damage": 15,
+  "obstacleMultiplier": 1,
+  "speed": 0.08,
+  "range": 20,
+  "rangeVariance": 1,
+  "tracer": {
+   "color": 1907997,
+   "saturatedColor": 3552822
+  }
+ },
+ {
+  "idString": "pumpkin_explosion_bullet",
+  "name": "Pumpkin Bullet",
+  "defType": 5,
+  "shrapnel": true,
+  "damage": 2,
+  "obstacleMultiplier": 1,
+  "speed": 0.08,
+  "range": 20,
+  "rangeVariance": 1,
+  "tracer": {
+   "color": 1907997,
+   "saturatedColor": 3552822
+  }
+ },
+ {
+  "idString": "m202_explosion_bullet",
+  "name": "M202-F Bullet",
+  "defType": 5,
+  "damage": 2,
+  "obstacleMultiplier": 2.1,
+  "speed": 0.1,
+  "range": 15,
+  "tracer": {
+   "color": 9063536,
+   "saturatedColor": 16777215,
+   "image": "seed_trail",
+   "length": 1.4
+  },
+  "onHitProjectile": "proj_seed_infected_m202"
+ },
+ {
+  "idString": "sm56_explosion_bullet",
+  "name": "S.E.E.D. Bullet",
+  "defType": 5,
+  "shrapnel": true,
+  "damage": 15,
+  "obstacleMultiplier": 1,
+  "speed": 0.08,
+  "range": 80,
+  "rangeVariance": 1,
+  "tracer": {
+   "color": 9063536,
+   "saturatedColor": 16777215,
+   "image": "seed_trail",
+   "length": 1.4
+  },
+  "onHitProjectile": "proj_seed_infected"
+ },
+ {
+  "idString": "corrupted_explosion_bullet",
+  "name": "corruption Bullet",
+  "defType": 5,
+  "damage": 0,
+  "obstacleMultiplier": 1,
+  "speed": 0.08,
+  "range": 20,
+  "tracer": {
+   "color": 16777215,
+   "saturatedColor": 16777215
+  }
+ }
+]

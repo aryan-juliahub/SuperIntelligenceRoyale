@@ -1,0 +1,354 @@
+[
+ {
+  "defType": 18,
+  "frame": "smoke_grenade_particle",
+  "scale": {
+   "start": {
+    "min": 1.5,
+    "max": 2
+   },
+   "end": {
+    "min": 1.75,
+    "max": 2.25
+   }
+  },
+  "alpha": {
+   "start": 1,
+   "end": 0,
+   "easing": "expoIn"
+  },
+  "angularVelocity": {
+   "min": -0.0005,
+   "max": 0.0005
+  },
+  "velocity": {
+   "min": {
+    "x": -0.0002,
+    "y": -0.0002
+   },
+   "max": {
+    "x": 0.0002,
+    "y": 0.0002
+   },
+   "duration": 4000,
+   "easing": "expoOut"
+  },
+  "lifetime": {
+   "min": 19000,
+   "max": 21000
+  },
+  "zIndex": 16,
+  "scopeOutPreMs": 3200,
+  "idString": "smoke_grenade_particle",
+  "name": "Smoke Grenade Particle",
+  "hitbox": {
+   "$hitbox": "circle",
+   "radius": 5,
+   "position": {
+    "x": 0,
+    "y": 0
+   }
+  },
+  "snapScopeTo": "1x_scope",
+  "spawner": {
+   "count": 10,
+   "radius": 15,
+   "staggering": {
+    "delay": 300,
+    "initialAmount": 2
+   }
+  }
+ },
+ {
+  "defType": 18,
+  "frame": "smoke_grenade_particle",
+  "scale": {
+   "start": {
+    "min": 1.5,
+    "max": 2
+   },
+   "end": {
+    "min": 1.75,
+    "max": 2.25
+   }
+  },
+  "alpha": {
+   "start": 1,
+   "end": 0,
+   "easing": "expoIn"
+  },
+  "angularVelocity": {
+   "min": -0.0005,
+   "max": 0.0005
+  },
+  "velocity": {
+   "min": {
+    "x": -0.0002,
+    "y": -0.0002
+   },
+   "max": {
+    "x": 0.0002,
+    "y": 0.0002
+   },
+   "duration": 4000,
+   "easing": "expoOut"
+  },
+  "lifetime": {
+   "min": 19000,
+   "max": 21000
+  },
+  "zIndex": 16,
+  "scopeOutPreMs": 3200,
+  "idString": "plumpkin_smoke_grenade_particle",
+  "name": "Plumpkin Smoke Grenade Particle",
+  "tint": 8734576,
+  "hitbox": {
+   "$hitbox": "circle",
+   "radius": 5,
+   "position": {
+    "x": 0,
+    "y": 0
+   }
+  },
+  "snapScopeTo": "1x_scope",
+  "spawner": {
+   "count": 10,
+   "radius": 15,
+   "staggering": {
+    "delay": 300,
+    "initialAmount": 2
+   }
+  }
+ },
+ {
+  "defType": 18,
+  "frame": "smoke_grenade_particle",
+  "scale": {
+   "start": {
+    "min": 1.5,
+    "max": 2
+   },
+   "end": {
+    "min": 1.75,
+    "max": 2.25
+   }
+  },
+  "alpha": {
+   "start": 0.5,
+   "end": 0,
+   "easing": "expoIn",
+   "creatorMult": 0.15
+  },
+  "angularVelocity": {
+   "min": -0.0005,
+   "max": 0.0005
+  },
+  "velocity": {
+   "min": {
+    "x": -0.0002,
+    "y": -0.0002
+   },
+   "max": {
+    "x": 0.0002,
+    "y": 0.0002
+   },
+   "duration": 1000,
+   "easing": "circOut"
+  },
+  "lifetime": {
+   "min": 1800,
+   "max": 2200
+  },
+  "zIndex": 16,
+  "scopeOutPreMs": 3200,
+  "idString": "shrouded_particle",
+  "name": "Shrouded Particle",
+  "tint": 11184810,
+  "hitbox": {
+   "$hitbox": "circle",
+   "radius": 5,
+   "position": {
+    "x": 0,
+    "y": 0
+   }
+  },
+  "snapScopeTo": "1x_scope",
+  "hasCreatorID": true
+ },
+ {
+  "defType": 18,
+  "frame": "smoke_grenade_particle",
+  "scale": {
+   "start": {
+    "min": 1.5,
+    "max": 2
+   },
+   "end": {
+    "min": 1.75,
+    "max": 2.25
+   }
+  },
+  "alpha": {
+   "start": 1,
+   "end": 0,
+   "easing": "expoIn"
+  },
+  "angularVelocity": {
+   "min": -0.0005,
+   "max": 0.0005
+  },
+  "velocity": {
+   "min": {
+    "x": -0.0002,
+    "y": -0.0002
+   },
+   "max": {
+    "x": 0.0002,
+    "y": 0.0002
+   },
+   "easing": "expoOut",
+   "duration": 4000
+  },
+  "lifetime": {
+   "min": 19000,
+   "max": 21000
+  },
+  "zIndex": 16,
+  "scopeOutPreMs": 3200,
+  "idString": "tear_gas_particle",
+  "name": "Tear Gas Particle",
+  "tint": 10544895,
+  "hitbox": {
+   "$hitbox": "circle",
+   "radius": 5,
+   "position": {
+    "x": 0,
+    "y": 0
+   }
+  },
+  "snapScopeTo": "1x_scope",
+  "depletePerMs": {
+   "adrenaline": 0.0055
+  },
+  "spawner": {
+   "count": 10,
+   "radius": 15,
+   "staggering": {
+    "delay": 300,
+    "initialAmount": 2
+   }
+  }
+ },
+ {
+  "defType": 18,
+  "frame": "smoke_grenade_particle",
+  "scale": {
+   "start": {
+    "min": 1.5,
+    "max": 2
+   },
+   "end": {
+    "min": 1.75,
+    "max": 2.25
+   }
+  },
+  "alpha": {
+   "start": 1,
+   "end": 0,
+   "easing": "expoIn"
+  },
+  "angularVelocity": {
+   "min": -0.0005,
+   "max": 0.0005
+  },
+  "velocity": {
+   "min": {
+    "x": -0.0002,
+    "y": -0.0002
+   },
+   "max": {
+    "x": 0.0002,
+    "y": 0.0002
+   },
+   "easing": "expoOut",
+   "duration": 4000
+  },
+  "lifetime": {
+   "min": 19000,
+   "max": 21000
+  },
+  "zIndex": 16,
+  "scopeOutPreMs": 3200,
+  "idString": "ash_particle",
+  "name": "Urn Ash Particle",
+  "tint": 9079413,
+  "hitbox": {
+   "$hitbox": "circle",
+   "radius": 5,
+   "position": {
+    "x": 0,
+    "y": 0
+   }
+  },
+  "snapScopeTo": "1x_scope",
+  "spawner": {
+   "count": 10,
+   "radius": 15,
+   "staggering": {
+    "delay": 300,
+    "initialAmount": 2
+   }
+  }
+ },
+ {
+  "defType": 18,
+  "frame": "smoke_grenade_particle",
+  "scale": {
+   "start": {
+    "min": 1.5,
+    "max": 2
+   },
+   "end": {
+    "min": 1.75,
+    "max": 2.25
+   }
+  },
+  "alpha": {
+   "start": 1,
+   "end": 0,
+   "easing": "expoIn"
+  },
+  "angularVelocity": {
+   "min": -0.0005,
+   "max": 0.0005
+  },
+  "velocity": {
+   "min": {
+    "x": -0.0002,
+    "y": -0.0002
+   },
+   "max": {
+    "x": 0.0002,
+    "y": 0.0002
+   },
+   "duration": 2000,
+   "easing": "circOut"
+  },
+  "lifetime": {
+   "min": 1500,
+   "max": 2500
+  },
+  "zIndex": 16,
+  "scopeOutPreMs": 3200,
+  "idString": "airdrop_smoke_particle",
+  "name": "Airdrop Smoke Particle",
+  "spawner": {
+   "count": 5,
+   "radius": 10,
+   "staggering": {
+    "delay": 100,
+    "initialAmount": 2
+   }
+  }
+ }
+]

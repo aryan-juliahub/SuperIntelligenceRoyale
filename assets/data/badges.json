@@ -1,0 +1,142 @@
+[
+ {
+  "idString": "bdg_developr",
+  "name": "Developr",
+  "defType": 3,
+  "roles": [
+   "developr",
+   "pap"
+  ]
+ },
+ {
+  "idString": "bdg_dev_managr",
+  "name": "Dev Managr",
+  "defType": 3,
+  "roles": [
+   "dev_managr"
+  ]
+ },
+ {
+  "idString": "bdg_designr",
+  "name": "Designr",
+  "defType": 3,
+  "roles": [
+   "designr"
+  ]
+ },
+ {
+  "idString": "bdg_vip_designr",
+  "name": "VIP Designr",
+  "defType": 3,
+  "roles": [
+   "vip_designr"
+  ]
+ },
+ {
+  "idString": "bdg_sound_designr",
+  "name": "Sound Designr",
+  "defType": 3,
+  "roles": [
+   "sound_designr"
+  ]
+ },
+ {
+  "idString": "bdg_moderatr",
+  "name": "Moderatr",
+  "defType": 3,
+  "roles": [
+   "moderatr"
+  ]
+ },
+ {
+  "idString": "bdg_administratr",
+  "name": "Administratr",
+  "defType": 3,
+  "roles": [
+   "administratr"
+  ]
+ },
+ {
+  "idString": "bdg_content_creatr",
+  "name": "Content Creatr",
+  "defType": 3,
+  "roles": [
+   "content_creatr",
+   "lead_content_creatr"
+  ]
+ },
+ {
+  "idString": "bdg_donatr",
+  "name": "Donatr",
+  "defType": 3,
+  "roles": [
+   "donatr"
+  ]
+ },
+ {
+  "idString": "bdg_marketr",
+  "name": "Marketr",
+  "defType": 3,
+  "roles": [
+   "marketr"
+  ]
+ },
+ {
+  "idString": "bdg_ownr",
+  "name": "Ownr",
+  "defType": 3,
+  "roles": [
+   "hasanger"
+  ]
+ },
+ {
+  "idString": "bdg_bleh",
+  "name": "Bleh",
+  "defType": 3
+ },
+ {
+  "idString": "bdg_froog",
+  "name": "Froog",
+  "defType": 3
+ },
+ {
+  "idString": "bdg_aegis_logo",
+  "name": "AEGIS Logo",
+  "defType": 3
+ },
+ {
+  "idString": "bdg_flint_logo",
+  "name": "Flint Logo",
+  "defType": 3
+ },
+ {
+  "idString": "bdg_nsd_logo",
+  "name": "NSD Logo",
+  "defType": 3
+ },
+ {
+  "idString": "bdg_suroi_logo",
+  "name": "Suroi Logo",
+  "defType": 3
+ },
+ {
+  "idString": "bdg_duel",
+  "name": "Duel",
+  "defType": 3
+ },
+ {
+  "idString": "bdg_fire",
+  "name": "Fire",
+  "defType": 3
+ },
+ {
+  "idString": "bdg_colon_three",
+  "name": "Colon Three",
+  "defType": 3
+ },
+ {
+  "idString": "bdg_suroi_general_chat",
+  "name": "Suroi General Chat",
+  "defType": 3
+ }
+]

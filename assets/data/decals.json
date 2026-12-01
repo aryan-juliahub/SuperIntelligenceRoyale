@@ -1,0 +1,95 @@
+[
+ {
+  "idString": "explosion_decal",
+  "name": "Explosion Decal",
+  "defType": 6,
+  "rotationMode": 0
+ },
+ {
+  "idString": "frag_explosion_decal",
+  "name": "Frag Explosion Decal",
+  "defType": 6,
+  "rotationMode": 0
+ },
+ {
+  "idString": "smoke_explosion_decal",
+  "name": "Smoke Explosion Decal",
+  "defType": 6,
+  "rotationMode": 0
+ },
+ {
+  "idString": "seed_decal",
+  "name": "Seed Decal",
+  "defType": 6,
+  "rotationMode": 0
+ },
+ {
+  "idString": "seed_explosion_decal",
+  "name": "Seed Explosion Decal",
+  "defType": 6,
+  "rotationMode": 0
+ },
+ {
+  "idString": "used_flare_decal",
+  "name": "Used Flare Decal",
+  "defType": 6,
+  "rotationMode": 0
+ },
+ {
+  "idString": "used_flare_decal_halloween",
+  "name": "Used Flare Decal",
+  "defType": 6,
+  "rotationMode": 0
+ },
+ {
+  "idString": "seed_explosion_decal_infected",
+  "name": "Infected Seed Explosion Decal",
+  "defType": 6,
+  "rotationMode": 0
+ },
+ {
+  "idString": "vomit_pool",
+  "name": "Vomit Pool",
+  "defType": 6,
+  "rotationMode": 0
+ },
+ {
+  "idString": "vomit_pool_wtr",
+  "name": "Vomit Pool",
+  "defType": 6,
+  "rotationMode": 0,
+  "alpha": 0.5,
+  "zIndex": 0,
+  "image": "vomit_pool"
+ },
+ {
+  "idString": "gauze_residue",
+  "name": "Gauze Residue",
+  "defType": 6,
+  "rotationMode": 0
+ },
+ {
+  "idString": "medikit_residue",
+  "name": "Medikit Residue",
+  "defType": 6,
+  "rotationMode": 0
+ },
+ {
+  "idString": "cola_residue",
+  "name": "Cola Residue",
+  "defType": 6,
+  "rotationMode": 0
+ },
+ {
+  "idString": "tablets_residue",
+  "name": "Tablets Residue",
+  "defType": 6,
+  "rotationMode": 0
+ },
+ {
+  "idString": "vaccine_syringe_residue",
+  "name": "Vaccine Syringe Residue",
+  "defType": 6,
+  "rotationMode": 0
+ }
+]

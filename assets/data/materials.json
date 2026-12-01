@@ -1,0 +1,747 @@
+{
+ "Materials": [
+  "tree",
+  "stone",
+  "bush",
+  "crate",
+  "metal_light",
+  "metal_heavy",
+  "wood",
+  "pumpkin",
+  "glass",
+  "porcelain",
+  "cardboard",
+  "appliance",
+  "sand",
+  "fence",
+  "iron",
+  "piano",
+  "trash_bag",
+  "ice"
+ ],
+ "MaterialSounds": {
+  "cardboard": {
+   "hit": "stone",
+   "destroyed": "crate"
+  },
+  "iron": {
+   "hit": "metal_light",
+   "destroyed": "appliance"
+  },
+  "ice": {
+   "hit": "glass",
+   "destroyed": "glass"
+  },
+  "crate": {
+   "hit": "wood"
+  },
+  "pumpkin": {
+   "hit": "stone"
+  },
+  "trash_bag": {
+   "hit": "sand"
+  }
+ },
+ "TintedParticles": {
+  "cabin_wall_particle": {
+   "base": "wood_particle",
+   "tint": 6112802
+  },
+  "cabin_particle": {
+   "base": "wood_particle",
+   "tint": 4798237
+  },
+  "metal_particle": {
+   "base": "metal_particle_1",
+   "tint": 6250335
+  },
+  "wine_barrel_particle": {
+   "base": "metal_particle_1",
+   "tint": 6113327
+  },
+  "cargo_ship_particle": {
+   "base": "metal_particle_1",
+   "tint": 2568512
+  },
+  "metal_column_particle": {
+   "base": "metal_particle_1",
+   "tint": 9408399
+  },
+  "super_barrel_particle": {
+   "base": "metal_particle_1",
+   "tint": 13511465
+  },
+  "propane_tank_particle": {
+   "base": "metal_particle_1",
+   "tint": 11569983
+  },
+  "dumpster_particle": {
+   "base": "metal_particle_1",
+   "tint": 3960883
+  },
+  "solid_crate_particle": {
+   "base": "wood_particle",
+   "tint": 5855577
+  },
+  "washing_machine_particle": {
+   "base": "metal_particle_1",
+   "tint": 11776947
+  },
+  "small_lamp_particle": {
+   "base": "window_particle",
+   "tint": 11776947
+  },
+  "fridge_particle": {
+   "base": "metal_particle_1",
+   "tint": 6710886
+  },
+  "tv_particle": {
+   "base": "metal_particle_1",
+   "tint": 3355443
+  },
+  "smokestack_particle": {
+   "base": "metal_particle_1",
+   "tint": 11908533
+  },
+  "distillation_column_particle": {
+   "base": "metal_particle_1",
+   "tint": 1793688
+  },
+  "ship_oil_tank_particle": {
+   "base": "metal_particle_1",
+   "tint": 21391
+  },
+  "forklift_particle": {
+   "base": "metal_particle_1",
+   "tint": 11293497
+  },
+  "bollard_particle": {
+   "base": "metal_particle_1",
+   "tint": 10907168
+  },
+  "m1117_particle": {
+   "base": "metal_particle_1",
+   "tint": 3094309
+  },
+  "file_cart_particle": {
+   "base": "metal_particle_1",
+   "tint": 4210752
+  },
+  "filing_cabinet_particle": {
+   "base": "metal_particle_2",
+   "tint": 8352077
+  },
+  "briefcase_particle": {
+   "base": "metal_particle_2",
+   "tint": 13619151
+  },
+  "aegis_crate_particle": {
+   "base": "wood_particle",
+   "tint": 2525145
+  },
+  "log_particle": {
+   "base": "stone_particle_1",
+   "tint": 5979684
+  },
+  "pumpkin_airdrop_particle": {
+   "base": "pumpkin_particle_base",
+   "tint": 12077844
+  },
+  "chest_particle": {
+   "base": "wood_particle",
+   "tint": 11042394
+  },
+  "cooler_particle": {
+   "base": "wood_particle",
+   "tint": 3505561
+  },
+  "crate_particle": {
+   "base": "wood_particle",
+   "tint": 10384439
+  },
+  "memorial_crate_particle": {
+   "base": "wood_particle",
+   "tint": 7747584
+  },
+  "flint_crate_particle": {
+   "base": "wood_particle",
+   "tint": 14313995
+  },
+  "nsd_crate_particle": {
+   "base": "wood_particle",
+   "tint": 4023094
+  },
+  "lansirama_crate_particle": {
+   "base": "wood_particle",
+   "tint": 7493952
+  },
+  "reinforced_crate_particle": {
+   "base": "metal_particle_1",
+   "tint": 3026478
+  },
+  "furniture_particle": {
+   "base": "wood_particle",
+   "tint": 7887406
+  },
+  "couch_part_particle": {
+   "base": "wood_particle",
+   "tint": 6959883
+  },
+  "grenade_crate_particle": {
+   "base": "wood_particle",
+   "tint": 4999203
+  },
+  "gun_case_particle": {
+   "base": "wood_particle",
+   "tint": 4084016
+  },
+  "hazel_crate_particle": {
+   "base": "wood_particle",
+   "tint": 7054193
+  },
+  "lux_crate_particle": {
+   "base": "wood_particle",
+   "tint": 5135421
+  },
+  "melee_crate_particle": {
+   "base": "wood_particle",
+   "tint": 2307916
+  },
+  "tango_crate_particle": {
+   "base": "wood_particle",
+   "tint": 4148281
+  },
+  "wall_particle": {
+   "base": "wood_particle",
+   "tint": 11509900
+  },
+  "port_office_wall_particle": {
+   "base": "wood_particle",
+   "tint": 12159558
+  },
+  "flint_lockbox_particle_1": {
+   "base": "stone_particle_1",
+   "tint": 2500396
+  },
+  "flint_lockbox_particle_2": {
+   "base": "stone_particle_2",
+   "tint": 2500396
+  },
+  "gold_rock_particle_1": {
+   "base": "stone_particle_1",
+   "tint": 11175220
+  },
+  "gold_rock_particle_2": {
+   "base": "stone_particle_2",
+   "tint": 13870144
+  },
+  "rock_particle_1": {
+   "base": "stone_particle_1",
+   "tint": 9342606
+  },
+  "rock_particle_2": {
+   "base": "stone_particle_2",
+   "tint": 9342606
+  },
+  "river_rock_particle_1": {
+   "base": "stone_particle_1",
+   "tint": 6448241
+  },
+  "river_rock_particle_2": {
+   "base": "stone_particle_2",
+   "tint": 6448241
+  },
+  "clearing_boulder_particle_1": {
+   "base": "stone_particle_1",
+   "tint": 5921370
+  },
+  "clearing_boulder_particle_2": {
+   "base": "stone_particle_2",
+   "tint": 5921370
+  },
+  "sandbags_particle": {
+   "base": "stone_particle_2",
+   "tint": 13999438
+  },
+  "igloo_wall_particle": {
+   "base": "stone_particle_2",
+   "tint": 15066597
+  },
+  "fire_pit_particle_1": {
+   "base": "stone_particle_1",
+   "tint": 5984062
+  },
+  "fire_pit_particle_2": {
+   "base": "stone_particle_2",
+   "tint": 5984062
+  },
+  "door2_particle": {
+   "base": "plastic_particle",
+   "tint": 16120317
+  },
+  "porta_potty_toilet_particle": {
+   "base": "plastic_particle",
+   "tint": 6184542
+  },
+  "porta_potty_wall_particle": {
+   "base": "plastic_particle",
+   "tint": 1864152
+  },
+  "porta_potty_particle_fall": {
+   "base": "plastic_particle",
+   "tint": 7887163
+  },
+  "porta_potty_particle": {
+   "base": "ceiling_particle",
+   "tint": 15198183
+  },
+  "outhouse_particle": {
+   "base": "ceiling_particle",
+   "tint": 7887163
+  },
+  "outhouse_wall_particle": {
+   "base": "wood_particle",
+   "tint": 7228719
+  },
+  "mobile_home_particle": {
+   "base": "ceiling_particle",
+   "tint": 11053224
+  },
+  "large_warehouse_particle": {
+   "base": "ceiling_particle",
+   "tint": 3095631
+  },
+  "grey_office_chair_particle": {
+   "base": "wood_particle",
+   "tint": 6381921
+  },
+  "office_chair_particle": {
+   "base": "wood_particle",
+   "tint": 8203051
+  },
+  "hq_stone_wall_particle_1": {
+   "base": "stone_particle_1",
+   "tint": 5839129
+  },
+  "hq_stone_wall_particle_2": {
+   "base": "stone_particle_2",
+   "tint": 5839129
+  },
+  "desk_particle": {
+   "base": "wood_particle",
+   "tint": 6370330
+  },
+  "headquarters_c_desk_particle": {
+   "base": "wood_particle",
+   "tint": 7231544
+  },
+  "gold_aegis_case_particle": {
+   "base": "wood_particle",
+   "tint": 1710618
+  },
+  "hq_tp_wall_particle": {
+   "base": "wood_particle",
+   "tint": 7636363
+  },
+  "white_small_couch_particle": {
+   "base": "wood_particle",
+   "tint": 13615535
+  },
+  "red_small_couch_particle": {
+   "base": "wood_particle",
+   "tint": 8532771
+  },
+  "planted_bushes_particle": {
+   "base": "toilet_particle",
+   "tint": 11184810
+  },
+  "barn_wall_particle_1": {
+   "base": "stone_particle_1",
+   "tint": 6884364
+  },
+  "barn_wall_particle_2": {
+   "base": "stone_particle_2",
+   "tint": 6884364
+  },
+  "lodge_particle": {
+   "base": "wood_particle",
+   "tint": 4798237
+  },
+  "lodge_wall_particle": {
+   "base": "wood_particle",
+   "tint": 5915424
+  },
+  "gun_mount_dual_rsh12_particle": {
+   "base": "wood_particle",
+   "tint": 5855577
+  },
+  "square_desk_particle": {
+   "base": "wood_particle",
+   "tint": 5062184
+  },
+  "bunker_particle": {
+   "base": "metal_particle_1",
+   "tint": 2500134
+  },
+  "metal_auto_door_particle": {
+   "base": "metal_particle_1",
+   "tint": 4210752
+  },
+  "red_metal_auto_door_particle": {
+   "base": "metal_particle_1",
+   "tint": 4200986
+  },
+  "blue_metal_auto_door_particle": {
+   "base": "metal_particle_1",
+   "tint": 1710656
+  },
+  "pink_metal_auto_door_particle": {
+   "base": "metal_particle_1",
+   "tint": 9781439
+  },
+  "rsh_case_particle": {
+   "base": "wood_particle",
+   "tint": 5781800
+  },
+  "river_hut_wall_particle": {
+   "base": "wood_particle",
+   "tint": 7563096
+  },
+  "buoy_particle": {
+   "base": "metal_particle_1",
+   "tint": 10762039
+  },
+  "lighthouse_crate_particle": {
+   "base": "wood_particle",
+   "tint": 7950634
+  },
+  "loot_tree_particle": {
+   "base": "oak_tree_particle",
+   "tint": 10066329
+  },
+  "red_gift_particle": {
+   "base": "toilet_particle",
+   "tint": 9840166
+  },
+  "green_gift_particle": {
+   "base": "toilet_particle",
+   "tint": 3633456
+  },
+  "blue_gift_particle": {
+   "base": "toilet_particle",
+   "tint": 2509718
+  },
+  "purple_gift_particle": {
+   "base": "toilet_particle",
+   "tint": 6892905
+  },
+  "black_gift_particle": {
+   "base": "toilet_particle",
+   "tint": 1776411
+  },
+  "pumpkin_particle": {
+   "base": "pumpkin_particle_base",
+   "tint": 16747521
+  },
+  "plumpkin_particle": {
+   "base": "pumpkin_particle_base",
+   "tint": 9063536
+  },
+  "diseased_plumpkin_particle": {
+   "base": "pumpkin_particle_base",
+   "tint": 6637126
+  },
+  "golden_pumpkin_particle": {
+   "base": "pumpkin_particle_base",
+   "tint": 16766720
+  },
+  "container_particle_white": {
+   "base": "metal_particle_1",
+   "tint": 12632256
+  },
+  "container_particle_red": {
+   "base": "metal_particle_1",
+   "tint": 10695209
+  },
+  "container_particle_green": {
+   "base": "metal_particle_1",
+   "tint": 4300334
+  },
+  "container_particle_blue": {
+   "base": "metal_particle_1",
+   "tint": 3042974
+  },
+  "container_particle_yellow": {
+   "base": "metal_particle_1",
+   "tint": 12694037
+  },
+  "container_particle_gas_can": {
+   "base": "metal_particle_1",
+   "tint": 14042419
+  },
+  "container_particle_nsd": {
+   "base": "metal_particle_1",
+   "tint": 2764068
+  },
+  "tent_particle_1": {
+   "base": "ceiling_particle",
+   "tint": 11684940
+  },
+  "tent_particle_2": {
+   "base": "ceiling_particle",
+   "tint": 9482828
+  },
+  "tent_particle_3": {
+   "base": "ceiling_particle",
+   "tint": 5013426
+  },
+  "tent_particle_4": {
+   "base": "ceiling_particle",
+   "tint": 13005880
+  },
+  "tent_particle_5": {
+   "base": "ceiling_particle",
+   "tint": 10046642
+  },
+  "tent_ceiling_particle_red_1": {
+   "base": "tent_ceiling_particle_1",
+   "tint": 11684940
+  },
+  "tent_ceiling_particle_red_2": {
+   "base": "tent_ceiling_particle_2",
+   "tint": 11684940
+  },
+  "tent_ceiling_particle_red_3": {
+   "base": "tent_ceiling_particle_3",
+   "tint": 11684940
+  },
+  "tent_ceiling_particle_green_1": {
+   "base": "tent_ceiling_particle_1",
+   "tint": 9482828
+  },
+  "tent_ceiling_particle_green_2": {
+   "base": "tent_ceiling_particle_2",
+   "tint": 9482828
+  },
+  "tent_ceiling_particle_green_3": {
+   "base": "tent_ceiling_particle_3",
+   "tint": 9482828
+  },
+  "tent_ceiling_particle_blue_1": {
+   "base": "tent_ceiling_particle_1",
+   "tint": 5013426
+  },
+  "tent_ceiling_particle_blue_2": {
+   "base": "tent_ceiling_particle_2",
+   "tint": 5013426
+  },
+  "tent_ceiling_particle_blue_3": {
+   "base": "tent_ceiling_particle_3",
+   "tint": 5013426
+  },
+  "tent_ceiling_particle_orange_1": {
+   "base": "tent_ceiling_particle_1",
+   "tint": 13005880
+  },
+  "tent_ceiling_particle_orange_2": {
+   "base": "tent_ceiling_particle_2",
+   "tint": 13005880
+  },
+  "tent_ceiling_particle_orange_3": {
+   "base": "tent_ceiling_particle_3",
+   "tint": 13005880
+  },
+  "tent_ceiling_particle_purple_1": {
+   "base": "tent_ceiling_particle_1",
+   "tint": 10046642
+  },
+  "tent_ceiling_particle_purple_2": {
+   "base": "tent_ceiling_particle_2",
+   "tint": 10046642
+  },
+  "tent_ceiling_particle_purple_3": {
+   "base": "tent_ceiling_particle_3",
+   "tint": 10046642
+  },
+  "abandoned_warehouse_1_particle_1": {
+   "base": "stone_particle_1",
+   "tint": 5904665
+  },
+  "abandoned_warehouse_1_particle_2": {
+   "base": "stone_particle_1",
+   "tint": 5904665
+  },
+  "abandoned_warehouse_col_particle": {
+   "base": "metal_particle_1",
+   "tint": 3947580
+  },
+  "sawmill_office_particle": {
+   "base": "wood_particle",
+   "tint": 7229234
+  },
+  "sawmill_warehouse_particle_1": {
+   "base": "stone_particle_1",
+   "tint": 5904665
+  },
+  "sawmill_warehouse_particle_2": {
+   "base": "stone_particle_2",
+   "tint": 5904665
+  },
+  "sawmill_warehouse_wall_particle": {
+   "base": "wood_particle",
+   "tint": 7750691
+  },
+  "warehouse_hunted_particle": {
+   "base": "wood_particle",
+   "tint": 7229234
+  },
+  "hunting_stand_particle": {
+   "base": "wood_particle",
+   "tint": 7750691
+  },
+  "tavern_bar_particle": {
+   "base": "wood_particle",
+   "tint": 6306598
+  },
+  "tavern_wall_particle": {
+   "base": "wood_particle",
+   "tint": 7493418
+  },
+  "humvee_particle": {
+   "base": "metal_particle_1",
+   "tint": 4348734
+  },
+  "lansirama_log_particle": {
+   "base": "stone_particle_1",
+   "tint": 7099453
+  },
+  "toolbox_particle": {
+   "base": "metal_particle_1",
+   "tint": 3099528
+  },
+  "garage_door_particle": {
+   "base": "metal_particle_1",
+   "tint": 10657433
+  },
+  "research_desk_particle": {
+   "base": "wood_particle",
+   "tint": 8938543
+  },
+  "nsd_wall_particle": {
+   "base": "wood_particle",
+   "tint": 4084016
+  },
+  "carport_particle_1": {
+   "base": "stone_particle_1",
+   "tint": 11513775
+  },
+  "carport_particle_2": {
+   "base": "stone_particle_2",
+   "tint": 11513775
+  },
+  "pickup_truck_particle": {
+   "base": "metal_particle_1",
+   "tint": 7549478
+  },
+  "hollow_log_wall_particle_1": {
+   "base": "stone_particle_1",
+   "tint": 4402976
+  },
+  "hollow_log_wall_particle_2": {
+   "base": "stone_particle_2",
+   "tint": 4402976
+  },
+  "decayed_bridge_storage_particle_1": {
+   "base": "stone_particle_1",
+   "tint": 8421504
+  },
+  "decayed_bridge_storage_particle_2": {
+   "base": "stone_particle_2",
+   "tint": 8421504
+  },
+  "decayed_bridge_wall_particle": {
+   "base": "metal_particle_1",
+   "tint": 6107939
+  },
+  "decayed_bridge_lmr_office_particle": {
+   "base": "wood_particle",
+   "tint": 5389093
+  },
+  "train_engine_collider_particle": {
+   "base": "metal_particle_1",
+   "tint": 9902361
+  },
+  "wood_train_particle_1": {
+   "base": "stone_particle_1",
+   "tint": 9115929
+  },
+  "wood_train_particle_2": {
+   "base": "stone_particle_2",
+   "tint": 9115929
+  },
+  "container_train_particle": {
+   "base": "metal_particle_1",
+   "tint": 1993571
+  },
+  "graveyard_basement_particle": {
+   "base": "wood_particle",
+   "tint": 5191972
+  },
+  "small_coffin_particle": {
+   "base": "wood_particle",
+   "tint": 9849372
+  },
+  "large_coffin_particle": {
+   "base": "wood_particle",
+   "tint": 8803616
+  },
+  "seedshot_case_particle": {
+   "base": "wood_particle",
+   "tint": 7753226
+  },
+  "graveyard_particle_1": {
+   "base": "stone_particle_1",
+   "tint": 5131854
+  },
+  "graveyard_particle_2": {
+   "base": "stone_particle_2",
+   "tint": 5131854
+  },
+  "graveyard_basement_entrance_particle": {
+   "base": "wood_particle",
+   "tint": 5585700
+  },
+  "medical_camp_particle_1": {
+   "base": "stone_particle_1",
+   "tint": 10526880
+  },
+  "medical_camp_particle_2": {
+   "base": "stone_particle_2",
+   "tint": 10526880
+  },
+  "medical_camp_passage_particle": {
+   "base": "metal_particle_1",
+   "tint": 2253167
+  },
+  "infected_wall_particle": {
+   "base": "wood_particle",
+   "tint": 5587541
+  },
+  "mansion_gate_particle_1": {
+   "base": "stone_particle_1",
+   "tint": 2171169
+  },
+  "mansion_gate_particle_2": {
+   "base": "stone_particle_2",
+   "tint": 2171169
+  },
+  "mansion_particle": {
+   "base": "wood_particle",
+   "tint": 5585969
+  },
+  "mansion_wall_particle": {
+   "base": "wood_particle",
+   "tint": 2891798
+  }
+ }
+}

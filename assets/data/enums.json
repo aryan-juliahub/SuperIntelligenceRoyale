@@ -1,0 +1,191 @@
+{
+ "DefinitionType": {
+  "Ammo": 0,
+  "Armor": 1,
+  "Backpack": 2,
+  "Badge": 3,
+  "Building": 4,
+  "Bullet": 5,
+  "Decal": 6,
+  "Emote": 7,
+  "Explosion": 8,
+  "Gun": 9,
+  "HealingItem": 10,
+  "MapPing": 11,
+  "MapIndicator": 12,
+  "Melee": 13,
+  "Obstacle": 14,
+  "Perk": 15,
+  "Scope": 16,
+  "Skin": 17,
+  "SyncedParticle": 18,
+  "Throwable": 19
+ },
+ "HitboxType": {
+  "Circle": 0,
+  "Rect": 1,
+  "Group": 2,
+  "Polygon": 3
+ },
+ "Tier": {
+  "S": 0,
+  "A": 1,
+  "B": 2,
+  "C": 3,
+  "D": 4
+ },
+ "ArmorType": {
+  "Helmet": 0,
+  "Vest": 1
+ },
+ "HealType": {
+  "Health": 0,
+  "Adrenaline": 1,
+  "Special": 2
+ },
+ "PerkCategories": {
+  "Normal": 0,
+  "Halloween": 1,
+  "Hunted": 2,
+  "Infection": 3
+ },
+ "EmoteCategory": {
+  "People": 0,
+  "Text": 1,
+  "Memes": 2,
+  "Icons": 3,
+  "Misc": 4,
+  "Team": 5,
+  "Weapon": 6
+ },
+ "AnimationType": {
+  "None": 0,
+  "Melee": 1,
+  "Downed": 2,
+  "ThrowableCook": 3,
+  "ThrowableThrow": 4,
+  "GunFire": 5,
+  "GunFireAlt": 6,
+  "GunClick": 7,
+  "Revive": 8
+ },
+ "FireMode": {
+  "Single": 0,
+  "Burst": 1,
+  "Auto": 2
+ },
+ "FlyoverPref": {
+  "Always": 0,
+  "Sometimes": 1,
+  "Never": 2
+ },
+ "GasState": {
+  "Inactive": 0,
+  "Waiting": 1,
+  "Advancing": 2
+ },
+ "InputActions": {
+  "EquipItem": 0,
+  "EquipLastItem": 1,
+  "EquipOtherWeapon": 2,
+  "DropWeapon": 3,
+  "DropItem": 4,
+  "SwapGunSlots": 5,
+  "LockSlot": 6,
+  "UnlockSlot": 7,
+  "ToggleSlotLock": 8,
+  "Interact": 9,
+  "Reload": 10,
+  "Cancel": 11,
+  "UseItem": 12,
+  "Emote": 13,
+  "MapPing": 14,
+  "Loot": 15,
+  "ExplodeC4": 16
+ },
+ "InventoryMessages": {
+  "NotEnoughSpace": 0,
+  "ItemAlreadyEquipped": 1,
+  "BetterItemEquipped": 2,
+  "CannotUseFlare": 3
+ },
+ "Layer": {
+  "Basement": -2,
+  "ToBasement": -1,
+  "Ground": 0,
+  "ToUpstairs": 1,
+  "Upstairs": 2
+ },
+ "Layers": {
+  "All": 0,
+  "Adjacent": 1,
+  "Equal": 2
+ },
+ "MapObjectSpawnMode": {
+  "Grass": 0,
+  "GrassAndSand": 1,
+  "River": 2,
+  "Beach": 3,
+  "Trail": 4,
+  "Ring": 5
+ },
+ "ObjectCategory": {
+  "Player": 0,
+  "Obstacle": 1,
+  "DeathMarker": 2,
+  "Loot": 3,
+  "Building": 4,
+  "Decal": 5,
+  "Parachute": 6,
+  "Projectile": 7,
+  "SyncedParticle": 8
+ },
+ "PlayerActions": {
+  "None": 0,
+  "Reload": 1,
+  "UseItem": 2,
+  "Revive": 3
+ },
+ "RotationMode": {
+  "Full": 0,
+  "Limited": 1,
+  "Binary": 2,
+  "None": 3
+ },
+ "SpectateActions": {
+  "BeginSpectating": 0,
+  "SpectatePrevious": 1,
+  "SpectateNext": 2,
+  "SpectateSpecific": 3,
+  "SpectateKillLeader": 4,
+  "Report": 5
+ },
+ "TeamMode": {
+  "Solo": 1,
+  "Duo": 2,
+  "Squad": 4
+ },
+ "ZIndexes": {
+  "Ground": 0,
+  "BuildingsFloor": 1,
+  "Decals": 2,
+  "DeadObstacles": 3,
+  "DeathMarkers": 4,
+  "Explosions": 5,
+  "ObstaclesLayer1": 6,
+  "Loot": 7,
+  "GroundedThrowables": 8,
+  "ObstaclesLayer2": 9,
+  "TeammateName": 10,
+  "Bullets": 11,
+  "DownedPlayers": 12,
+  "Players": 13,
+  "ObstaclesLayer3": 14,
+  "AirborneThrowables": 15,
+  "ObstaclesLayer4": 16,
+  "BuildingsCeiling": 17,
+  "ObstaclesLayer5": 18,
+  "Emotes": 19,
+  "Gas": 20
+ }
+}

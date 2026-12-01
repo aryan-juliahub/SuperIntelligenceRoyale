@@ -1,0 +1,92 @@
+{
+ "protocolVersion": 77,
+ "tps": 40,
+ "gridSize": 32,
+ "maxPosition": 1924,
+ "objectMinScale": 0.15,
+ "objectMaxScale": 3,
+ "defaultMode": "normal",
+ "player": {
+  "radius": 2.25,
+  "baseSpeed": 0.03,
+  "defaultHealth": 100,
+  "maxAdrenaline": 100,
+  "maxShield": 100,
+  "maxInfection": 100,
+  "inventorySlotTypings": [
+   9,
+   9,
+   13,
+   19
+  ],
+  "maxWeapons": 4,
+  "nameMaxLength": 16,
+  "defaultName": "Player",
+  "defaultSkin": "hazel_jumpsuit",
+  "killLeaderMinKills": 3,
+  "maxMouseDist": 256,
+  "reviveTime": 8,
+  "maxReviveDist": 5,
+  "bleedOutDPMs": 0.002,
+  "maxPerkCount": 1,
+  "maxPerks": 4,
+  "buildingVisionSize": 20,
+  "rateLimitPunishmentTrigger": 10,
+  "emotePunishmentTime": 5000,
+  "rateLimitInterval": 1000,
+  "combatLogTimeoutMs": 12000,
+  "defaultModifiers": {
+   "$function": "defaultModifiers"
+  },
+  "ice": {
+   "acceleration": 2.5,
+   "friction": 0.2,
+   "movingFriction": 0.45
+  }
+ },
+ "gas": {
+  "damageScaleFactor": 0.005,
+  "unscaledDamageDist": 12
+ },
+ "lootSpawnMaxJitter": 0.7,
+ "loot": {
+  "drag": 0.003,
+  "iceDrag": 0.0008
+ },
+ "lootRadius": {
+  "0": 2,
+  "1": 3,
+  "2": 3,
+  "9": 3.4,
+  "10": 2.5,
+  "13": 3,
+  "15": 3,
+  "16": 3,
+  "17": 3,
+  "19": 3
+ },
+ "defaultSpeedModifiers": {
+  "9": 0.88,
+  "13": 1,
+  "19": 0.92
+ },
+ "airdrop": {
+  "fallTime": 8000,
+  "flyTime": 30000,
+  "damage": 300
+ },
+ "projectiles": {
+  "maxHeight": 5,
+  "gravity": 10,
+  "distanceToMouseMultiplier": 1.5,
+  "drag": {
+   "air": 0.7,
+   "ground": 3,
+   "ice": 1,
+   "water": 5
+  }
+ },
+ "explosionMaxDistSquared": 16384,
+ "trailPadding": 384,
+ "explosionRayDistance": 2
+}
